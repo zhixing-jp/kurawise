@@ -13,7 +13,7 @@
         },
         {
           "t": "note",
-          "text": "KuraPhoto（macOS・iOS・iPadOS アプリ）／ 制定日：2026年10月18日　最終更新日：2026年11月12日",
+          "text": "KuraPhoto（macOS・iOS・iPadOS アプリ）／ 制定日：2026年10月18日　最終更新日：2026年11月24日",
           "only": "ios"
         },
         {
@@ -64,7 +64,7 @@
             ],
             [
               "撮影場所の位置情報（緯度・経度）",
-              "「撮影場所の地名もフォルダ名に付ける」を利用者がオンにした場合のみ、地名を調べるため",
+              "「撮影場所の地名もフォルダ名に付ける」を利用者がオンにした場合、または「撮影地ごと」のフォルダの分け方を選んだ場合のみ、地名を調べるため",
               "地名の取得のため、緯度・経度が Apple の地図サービス（<!--mac-only-->macOS<!--/mac-only--><!--ios-->macOS・iOS<!--/ios--> 標準の機能）へ送信されます。当方には送信されません"
             ],
             [
@@ -187,7 +187,7 @@
         },
         {
           "t": "note",
-          "text": "KuraPhoto (macOS, iOS, and iPadOS app) / Effective: October 18, 2026 · Last updated: November 12, 2026",
+          "text": "KuraPhoto (macOS, iOS, and iPadOS app) / Effective: October 18, 2026 · Last updated: November 24, 2026",
           "only": "ios"
         },
         {
@@ -245,7 +245,7 @@
             ],
             [
               "Location where photos were taken (latitude and longitude)",
-              "Only when you turn on “Also add the place name to folder names”, to look up place names",
+              "Only when you turn on “Also add the place name to folder names” or choose the “By Place” folder layout, to look up place names",
               "Latitude and longitude are sent to Apple’s map service (a standard macOS feature) to get place names. Nothing is sent to us"
             ],
             [
@@ -377,7 +377,7 @@
         },
         {
           "t": "note",
-          "text": "KuraPhoto (App für macOS, iOS und iPadOS) / Gültig ab: 18. Oktober 2026 · Zuletzt aktualisiert: 12. November 2026",
+          "text": "KuraPhoto (App für macOS, iOS und iPadOS) / Gültig ab: 18. Oktober 2026 · Zuletzt aktualisiert: 24. November 2026",
           "only": "ios"
         },
         {
@@ -435,7 +435,7 @@
             ],
             [
               "Aufnahmeort (Breiten- und Längengrad)",
-              "Nur wenn Sie „Ortsnamen auch an Ordnernamen anfügen“ aktivieren, um Ortsnamen abzufragen",
+              "Nur wenn Sie „Ortsnamen auch an Ordnernamen anfügen“ aktivieren oder die Ordnerstruktur „Nach Aufnahmeort“ wählen, um Ortsnamen abzufragen",
               "Breiten- und Längengrad werden an Apples Kartendienst (eine Standardfunktion von macOS) gesendet. An uns wird nichts gesendet"
             ],
             [
@@ -567,7 +567,7 @@
         },
         {
           "t": "note",
-          "text": "KuraPhoto (app macOS, iOS et iPadOS) / En vigueur le 18 octobre 2026 · Mise à jour : 12 novembre 2026",
+          "text": "KuraPhoto (app macOS, iOS et iPadOS) / En vigueur le 18 octobre 2026 · Mise à jour : 24 novembre 2026",
           "only": "ios"
         },
         {
@@ -625,7 +625,7 @@
             ],
             [
               "Lieu de prise de vue (latitude et longitude)",
-              "Uniquement si vous activez « Ajouter aussi le nom du lieu aux dossiers », pour rechercher les noms de lieux",
+              "Uniquement si vous activez « Ajouter aussi le nom du lieu aux dossiers » ou choisissez l’organisation « Par lieu », pour rechercher les noms de lieux",
               "La latitude et la longitude sont envoyées au service de cartes d’Apple (fonction standard de macOS). Rien ne nous est envoyé"
             ],
             [
@@ -757,7 +757,7 @@
         },
         {
           "t": "note",
-          "text": "KuraPhoto(macOS·iOS·iPadOS 앱) / 시행일: 2026년 10월 18일 · 최종 수정일: 2026년 11월 12일",
+          "text": "KuraPhoto(macOS·iOS·iPadOS 앱) / 시행일: 2026년 10월 18일 · 최종 수정일: 2026년 11월 24일",
           "only": "ios"
         },
         {
@@ -815,7 +815,7 @@
             ],
             [
               "촬영 장소의 위치 정보(위도·경도)",
-              "이용자가 ‘촬영 장소의 지명도 폴더 이름에 붙이기’를 켠 경우에만 지명을 조회하기 위해",
+              "이용자가 ‘촬영 장소의 지명도 폴더 이름에 붙이기’를 켜거나 폴더 구분 방식으로 ‘촬영지별’을 선택한 경우에만 지명을 조회하기 위해",
               "지명 조회를 위해 위도·경도가 Apple의 지도 서비스(macOS 기본 기능)로 전송됩니다. 당사로는 전송되지 않습니다"
             ],
             [
@@ -947,7 +947,7 @@
         },
         {
           "t": "note",
-          "text": "KuraPhoto（macOS、iOS 和 iPadOS App）／ 生效日期：2026 年 10 月 18 日　最近更新日期：2026 年 11 月 12 日",
+          "text": "KuraPhoto（macOS、iOS 和 iPadOS App）／ 生效日期：2026 年 10 月 18 日　最近更新日期：2026 年 11 月 24 日",
           "only": "ios"
         },
         {
@@ -1005,7 +1005,7 @@
             ],
             [
               "拍摄地点的位置信息（纬度、经度）",
-              "仅在用户开启“在文件夹名称中添加拍摄地点”时，用于查询地名",
+              "仅在用户开启“在文件夹名称中添加拍摄地点”或选择“按拍摄地”的文件夹分类方式时，用于查询地名",
               "为查询地名，纬度和经度会发送到 Apple 的地图服务（macOS 标准功能）。不会发送给我们"
             ],
             [
@@ -1137,7 +1137,7 @@
         },
         {
           "t": "note",
-          "text": "KuraPhoto（macOS、iOS 和 iPadOS App）／ 生效日期：2026 年 10 月 18 日　最近更新日期：2026 年 11 月 12 日",
+          "text": "KuraPhoto（macOS、iOS 和 iPadOS App）／ 生效日期：2026 年 10 月 18 日　最近更新日期：2026 年 11 月 24 日",
           "only": "ios"
         },
         {
@@ -1195,7 +1195,7 @@
             ],
             [
               "拍攝地點的位置資訊（緯度、經度）",
-              "僅在使用者開啟「在資料夾名稱中加上拍攝地點」時，用於查詢地名",
+              "僅在使用者開啟「在資料夾名稱中加上拍攝地點」或選擇「依拍攝地」的資料夾分類方式時，用於查詢地名",
               "為查詢地名，緯度和經度會傳送到 Apple 的地圖服務（macOS 標準功能）。不會傳送給我們"
             ],
             [
