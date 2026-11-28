@@ -1,0 +1,574 @@
+{
+  "id": "tax-free-airport-rejected",
+  "checked": "2026-11-28",
+  "title_ja": "空港で、免税できないと言われたときの対処法",
+  "description_ja": "出発ロビーの免税端末や税関で「1つ足りないからこのレシート全部が返金不可」と言われたときの現場判断。預け荷物に入れた場合、友人にあげた場合、100万円以上の保証書がない場合の切り分けと、窓口でそのまま見せる日本語をまとめました。",
+  "sections_ja": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "出発ロビーの免税手続端末でパスポートをかざしたあと、画面が「レッド」になり、税関の係員にこう言われる。「このレシートに載っている商品のうち、1つ見当たりませんね。1つでも欠けると、このレシートの全部が返金対象外になります。」"
+        },
+        {
+          "t": "lead",
+          "label": "結論",
+          "text": "<strong>チェックインで荷物を預ける前なら、取り戻せる余地があります。</strong>まず手荷物や同行者のバッグを探してください。すでに荷物を預けた後・保安検査を通過した後・日本国内で人にあげた場合は、<strong>そのレシート全体の返金は原則不可</strong>ですが、<strong>別のレシートの商品は対象外になりません</strong>。"
+        }
+      ]
+    },
+    {
+      "heading": "状況別の切り分け表",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "いま自分の状況はどれ？",
+            "まだ間に合うか",
+            "その場でやること"
+          ],
+          "rows": [
+            [
+              "チェックイン前。別のバッグや同行者の荷物に入っている",
+              "<strong>間に合う</strong>",
+              "全員の手荷物から該当の1品を出して、係員に揃えて見せる"
+            ],
+            [
+              "すでに航空会社に荷物を預けてしまった",
+              "<strong>不可</strong>",
+              "預けた荷物の中の商品は、税関の確認を受けられません。そのレシート分は返金なし。手元にある別のレシートの分だけ確認を受ける"
+            ],
+            [
+              "保安検査・出国審査を通過してしまった",
+              "<strong>不可</strong>",
+              "通過後は税関確認ができないルール。搭乗を優先する"
+            ],
+            [
+              "友人に渡した／ホテルに忘れた／日本で開封して使った",
+              "<strong>不可</strong>",
+              "「1つ欠けると同一レシート全体が対象外」のため返金なし。別のレシート分だけ確認を受ける"
+            ],
+            [
+              "税抜100万円以上の指輪・時計で「鑑定書・保証書」がない",
+              "<strong>確認が必要</strong>",
+              "100万円以上の品は鑑定書や保証書の提示を求められることがある。スマホの写真や控えがあれば見せ、係員の指示に従う"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "2026年11月からのリファンド方式では「レシート単位」で持ち出しを確認します。1枚のレシートに5点載っていて4点しか手元にないと、そのレシート全体が未確認扱いになります。"
+        }
+      ]
+    },
+    {
+      "heading": "空港でそのまま見せる日本語",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>どの商品が足りないか確かめるとき</strong><br>「このレシートの、どの商品が足りないか教えていただけますか？」",
+            "<strong>別のレシートの分だけ確認してもらうとき</strong><br>「この別のレシートの商品は全部あります。こちらだけ確認をお願いできますか？」"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "2026年11月からの免税：空港での3ステップと返金されない7つの例",
+              "href": "/ja/kurashi/tax-free-refund-2026/"
+            },
+            {
+              "text": "観光庁：旅行者向け よくある質問（リファンド方式）",
+              "href": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00023.html"
+            },
+            {
+              "text": "国税庁：輸出物品販売場制度のリファンド方式への見直し",
+              "href": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/format/002.htm"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "出典：観光庁「旅行者向け よくある質問（リファンド方式）」、国税庁「輸出物品販売場制度のリファンド方式への見直し」。確認日：2026-11-28。"
+        }
+      ]
+    }
+  ],
+  "title_zh": "在机场被告知无法退税怎么办？",
+  "description_zh": "在机场免税手续机或海关被告知“少了一件商品，整张小票都无法退税”时怎么办？分清行李已托运、送人了、还是100万日元以上缺少保证书，附现场可直接出示的日语。",
+  "sections_zh": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "在出发大厅的免税手续机扫完护照，屏幕跳出“红色”，海关工作人员看着清单说：“这张收据上的商品少了一件。只要少一件，整张收据都不能退税。”"
+        },
+        {
+          "t": "lead",
+          "label": "结论",
+          "text": "<strong>只要还没托运行李，就还有挽回余地</strong>，立刻翻找随身包和同行人的行李。如果已经托运、过了安检、或者东西已经留在日本／送了人，<strong>这张收据原则上无法退款</strong>，但<strong>另一张收据上的商品不受影响</strong>。"
+        }
+      ]
+    },
+    {
+      "heading": "现场情况对照表",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "你现在的情况",
+            "还来得及吗",
+            "当场怎么处理"
+          ],
+          "rows": [
+            [
+              "还没值机托运，只是装在另一个包或同行人行李里",
+              "<strong>来得及</strong>",
+              "立刻从所有随身行李里翻出来，凑齐给工作人员核对"
+            ],
+            [
+              "已经把行李托运给航空公司",
+              "<strong>无法退</strong>",
+              "托运行李里的商品无法接受海关确认，那张收据不能退税。只确认你手头其他完整的收据"
+            ],
+            [
+              "已经过了安检和出境审查",
+              "<strong>来不及</strong>",
+              "过安检后无法补办海关确认，优先保证赶上航班"
+            ],
+            [
+              "送给朋友了／忘在酒店／在日本拆开用了",
+              "<strong>无法退</strong>",
+              "同一张收据少一件即整单作废，只确认你手头其他完整的收据"
+            ],
+            [
+              "税前100万日元以上的戒指或手表，没带鉴定书・保证书",
+              "<strong>需配合核对</strong>",
+              "100万日元以上商品海关可能要求出示鉴定书或保证书，有手机照片或凭证先出示"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "2026年11月起实施的退款方式按“整张收据”核对出境携带情况。一张小票买5件但只带4件在身边，整张小票都会被判为未确认。"
+        }
+      ]
+    },
+    {
+      "heading": "在机场直接出示的日语",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>在海关问清楚究竟少了哪一件</strong><br>「このレシートの、どの商品が足りないか教えていただけますか？」",
+            "<strong>请工作人员先确认另一张完整的收据</strong><br>「この別のレシートの商品は全部あります。こちらだけ確認をお願いできますか？」"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "日本退税2026年11月起变了：3步流程与拿不回钱的7种情况",
+              "href": "/zh/kurashi/tax-free-refund-2026/"
+            },
+            {
+              "text": "日本观光厅：旅客常见问题（退款方式・日语）",
+              "href": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00023.html"
+            },
+            {
+              "text": "日本国税厅：免税店制度改为退款方式（日语）",
+              "href": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/format/002.htm"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "出处：日本观光厅《旅行者向け よくある質問（リファンド方式）》、日本国税厅《輸出物品販売場制度のリファンド方式への見直し》。确认日：2026-11-28。"
+        }
+      ]
+    }
+  ],
+  "title_zh-TW": "在機場被告知無法退稅怎麼辦？",
+  "description_zh-TW": "在機場免稅手續機或海關被告知「少了一件商品，整張收據都無法退稅」時怎麼辦？分清行李已託運、送人了、還是100萬日圓以上缺少保證書，附現場可直接出示的日語。",
+  "sections_zh-TW": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "在出發大廳的免稅手續機掃完護照，螢幕跳出「紅色」，海關人員看著清單說：「這張收據上的商品少了一件。只要少一件，整張收據都不能退稅。」"
+        },
+        {
+          "t": "lead",
+          "label": "結論",
+          "text": "<strong>只要還沒託運行李，就還有挽回餘地</strong>，立刻翻找隨身包和同行人的行李。如果已經託運、過了安檢、或者東西已經留在日本／送了人，<strong>這張收據原則上無法退款</strong>，但<strong>另一張收據上的商品不受影響</strong>。"
+        }
+      ]
+    },
+    {
+      "heading": "現場情況對照表",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "你現在的情況",
+            "還來得及嗎",
+            "當場怎麼處理"
+          ],
+          "rows": [
+            [
+              "還沒報到託運，只是裝在另一個包或同行人行李裡",
+              "<strong>來得及</strong>",
+              "立刻從所有隨身行李裡翻出來，湊齊給工作人員核對"
+            ],
+            [
+              "已經把行李託運給航空公司",
+              "<strong>無法退</strong>",
+              "託運行李裡的商品無法接受海關確認，那張收據不能退稅。只確認你手頭其他完整的收據"
+            ],
+            [
+              "已經過了安檢和出境審查",
+              "<strong>來不及</strong>",
+              "過安檢後無法補辦海關確認，優先保證趕上航班"
+            ],
+            [
+              "送給朋友了／忘在飯店／在日本拆開用了",
+              "<strong>無法退</strong>",
+              "同一張收據少一件即整單作廢，只確認你手頭其他完整的收據"
+            ],
+            [
+              "稅前100萬日圓以上的戒指或手錶，沒帶鑑定書・保證書",
+              "<strong>需配合核對</strong>",
+              "100萬日圓以上商品海關可能要求出示鑑定書或保證書，有手機照片或憑證先出示"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "2026年11月起實施的退款方式按「整張收據」核對出境攜帶情況。一張收據買5件但只帶4件在身邊，整張收據都會被判為未確認。"
+        }
+      ]
+    },
+    {
+      "heading": "在機場直接出示的日語",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>在海關問清楚究竟少了哪一件</strong><br>「このレシートの、どの商品が足りないか教えていただけますか？」",
+            "<strong>請工作人員先確認另一張完整的收據</strong><br>「この別のレシートの商品は全部あります。こちらだけ確認をお願いできますか？」"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "日本退稅2026年11月起變了：3步流程與拿不回錢的7種情況",
+              "href": "/zh-TW/kurashi/tax-free-refund-2026/"
+            },
+            {
+              "text": "日本觀光廳：旅客常見問題（退款方式・日語）",
+              "href": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00023.html"
+            },
+            {
+              "text": "日本國稅廳：免稅店制度改為退款方式（日語）",
+              "href": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/format/002.htm"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "出處：日本觀光廳《旅行者向け よくある質問（リファンド方式）》、日本國稅廳《輸出物品販売場制度のリファンド方式への見直し》。確認日：2026-11-28。"
+        }
+      ]
+    }
+  ],
+  "title_en": "Told You Can’t Get Your Tax-Free Refund at the Airport? What to Do",
+  "description_en": "At the airport tax-free kiosk or customs desk and told “one item is missing, so this entire receipt is ineligible”? What you can still fix before check-in, what is non-refundable, and Japanese phrases to show at the counter.",
+  "sections_en": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "You scan your passport at the departure lobby kiosk, get a “Red” screen, and the customs officer tells you: “One item on this receipt is missing. If even one item is missing, nothing on this receipt can be refunded.”"
+        },
+        {
+          "t": "lead",
+          "label": "Bottom line",
+          "text": "<strong>Before checking in your bags, you may still be able to recover it</strong>—search all carry-ons and your companions’ bags right away. Once bags are checked in, you have passed security, or an item was given away in Japan, <strong>that receipt cannot be refunded</strong>, though <strong>other separate receipts are unaffected</strong>."
+        }
+      ]
+    },
+    {
+      "heading": "What you can do right now",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Your situation",
+            "Still possible?",
+            "What to do on the spot"
+          ],
+          "rows": [
+            [
+              "Before check-in; item is in another bag or a companion’s luggage",
+              "<strong>Yes</strong>",
+              "Pull the missing item out of all hand luggage and show the complete set"
+            ],
+            [
+              "Already checked the bag in",
+              "<strong>No</strong>",
+              "Items in checked baggage can’t be confirmed by customs, so that receipt won’t be refunded. Ask them to confirm your other complete receipts"
+            ],
+            [
+              "Already passed security or passport control",
+              "<strong>No</strong>",
+              "Customs confirmation cannot be done after security. Prioritize making your flight"
+            ],
+            [
+              "Gave it away, left it at the hotel, or used/opened it in Japan",
+              "<strong>No</strong>",
+              "One missing item voids that receipt only. Ask them to confirm your other complete receipts"
+            ],
+            [
+              "Ring or watch ¥1,000,000+ (before tax) without certificate/warranty",
+              "<strong>Check needed</strong>",
+              "Customs may ask for an appraisal certificate or warranty on ¥1M+ items; show any photo/copy you have and follow staff instructions"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Under Japan’s November 2026 refund system, departure confirmation is processed per receipt. If 4 out of 5 items on one receipt are present, the entire receipt is marked unconfirmed."
+        }
+      ]
+    },
+    {
+      "heading": "Japanese phrases to show at the airport",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Ask which item on the receipt is missing</strong><br>「このレシートの、どの商品が足りないか教えていただけますか？」",
+            "<strong>Ask to confirm another complete receipt</strong><br>「この別のレシートの商品は全部あります。こちらだけ確認をお願いできますか？」"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "Japan’s Tax-Free Shopping Changed in Nov 2026: 3 Steps & 7 Ways to Lose Your Refund",
+              "href": "/en/kurashi/tax-free-refund-2026/"
+            },
+            {
+              "text": "Japan Tourism Agency: Traveler FAQ (Refund Method, Japanese)",
+              "href": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00023.html"
+            },
+            {
+              "text": "National Tax Agency: Refund Method Overview (Japanese)",
+              "href": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/format/002.htm"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Sources: Japan Tourism Agency Traveler FAQ (Refund Method), National Tax Agency tax-free refund overview. Checked: 2026-11-28."
+        }
+      ]
+    }
+  ],
+  "title_vi": "Bị báo không được hoàn thuế miễn thuế ở sân bay: Cần làm gì?",
+  "description_vi": "Quét hộ chiếu ở sân bay bị báo Đỏ và nhân viên nói thiếu 1 món nên cả hóa đơn không được hoàn thuế: xử lý khi lỡ ký gửi hành lý, tặng bạn, thiếu giấy bảo hành trên 1 triệu yên, kèm câu tiếng Nhật đưa xem tại quầy.",
+  "sections_vi": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Bạn quét hộ chiếu ở máy làm thủ tục miễn thuế tại sảnh khởi hành, màn hình báo “Đỏ” và nhân viên hải quan nói: “Hóa đơn này thiếu 1 món. Thiếu dù chỉ 1 món thì cả hóa đơn sẽ không được hoàn thuế.”"
+        },
+        {
+          "t": "lead",
+          "label": "Kết luận",
+          "text": "<strong>Nếu chưa ký gửi hành lý thì vẫn còn cơ hội xử lý</strong>—hãy tìm ngay trong túi xách tay và hành lý của người đi cùng. Nếu đã ký gửi, đã qua an ninh, hoặc đã tặng người khác ở Nhật thì <strong>hóa đơn đó không được hoàn</strong>, nhưng <strong>các hóa đơn khác vẫn bình thường</strong>."
+        }
+      ]
+    },
+    {
+      "heading": "Phân loại tình huống tại chỗ",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Tình huống hiện tại",
+            "Còn kịp không?",
+            "Việc cần làm ngay"
+          ],
+          "rows": [
+            [
+              "Chưa ký gửi hành lý; món hàng nằm ở túi khác hoặc vali người đi cùng",
+              "<strong>Còn kịp</strong>",
+              "Lấy món đó ra từ hành lý xách tay để đưa đủ cho nhân viên kiểm tra"
+            ],
+            [
+              "Đã ký gửi vali cho hãng bay",
+              "<strong>Không được</strong>",
+              "Hàng trong vali đã ký gửi không được hải quan xác nhận, nên hóa đơn đó không được hoàn. Nhờ xác nhận các hóa đơn đầy đủ khác"
+            ],
+            [
+              "Đã qua cửa an ninh hoặc xuất cảnh",
+              "<strong>Không được</strong>",
+              "Qua an ninh rồi không thể xác nhận hải quan. Ưu tiên kịp chuyến bay"
+            ],
+            [
+              "Đã tặng bạn, bỏ quên ở khách sạn, hoặc mở dùng tại Nhật",
+              "<strong>Không được</strong>",
+              "Hóa đơn đó mất quyền hoàn thuế; nhờ xác nhận các hóa đơn đầy đủ khác"
+            ],
+            [
+              "Nhẫn/đồng hồ từ 1 triệu yên chưa thuế thiếu giấy giám định/bảo hành",
+              "<strong>Cần đối chiếu</strong>",
+              "Hàng từ 1 triệu yên có thể bị hỏi giấy giám định hoặc bảo hành; đưa ảnh chụp/bản sao nếu có"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Theo cơ chế hoàn tiền từ tháng 11/2026, hải quan xác nhận theo từng hóa đơn. Nếu một hóa đơn có 5 món mà chỉ mang 4 món, cả hóa đơn đó sẽ không được xác nhận."
+        }
+      ]
+    },
+    {
+      "heading": "Câu tiếng Nhật đưa xem tại sân bay",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Hỏi xem thiếu món nào trên hóa đơn</strong><br>「このレシートの、どの商品が足りないか教えていただけますか？」",
+            "<strong>Nhờ xác nhận hóa đơn khác còn đủ hàng</strong><br>「この別のレシートの商品は全部あります。こちらだけ確認をお願いできますか？」"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "Miễn thuế ở Nhật thay đổi từ 11/2026: 3 bước và 7 trường hợp mất tiền hoàn",
+              "href": "/vi/kurashi/tax-free-refund-2026/"
+            },
+            {
+              "text": "Cục Du lịch Nhật Bản: Hỏi đáp cho du khách (tiếng Nhật)",
+              "href": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00023.html"
+            },
+            {
+              "text": "Cục Thuế Quốc gia Nhật Bản: Chuyển sang hình thức hoàn tiền (tiếng Nhật)",
+              "href": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/format/002.htm"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Nguồn: Cục Du lịch Nhật Bản (FAQ cho du khách), Cục Thuế Quốc gia Nhật Bản. Ngày kiểm tra: 2026-11-28."
+        }
+      ]
+    }
+  ],
+  "title_ko": "공항에서 면세가 안 된다고 할 때 대처법",
+  "description_ko": "공항 면세 단말기나 세관에서 ‘1개 부족해서 이 영수증 전체가 환급 불가’라고 들었을 때 현장 대처법. 수하물 위탁 전·후, 지인에게 준 경우, 100만 엔 이상 보증서 누락 시 대처와 창구 일본어 표현을 정리했습니다.",
+  "sections_ko": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "출발 로비 면세 단말기에서 여권을 스캔했는데 ‘레드’가 뜨고, 세관 직원이 이렇게 말합니다. “이 영수증의 상품 중 1개가 보이지 않네요. 하나라도 빠지면 이 영수증 전체가 환급 대상에서 제외됩니다.”"
+        },
+        {
+          "t": "lead",
+          "label": "결론",
+          "text": "<strong>수하물을 부치기 전이라면 되돌릴 여지가 있습니다.</strong> 즉시 휴대 가방과 동행자 짐을 찾아보세요. 이미 짐을 부쳤거나 보안 검색을 통과한 뒤, 또는 일본에서 남에게 준 경우에는 <strong>해당 영수증 전체 환급이 원칙적으로 불가</strong>하지만 <strong>다른 영수증은 영향을 받지 않습니다</strong>."
+        }
+      ]
+    },
+    {
+      "heading": "상황별 대처표",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "현재 상황",
+            "가능 여부",
+            "현장에서 할 일"
+          ],
+          "rows": [
+            [
+              "체크인 전. 다른 가방이나 동행자 짐에 들어 있음",
+              "<strong>가능</strong>",
+              "모든 휴대 수하물에서 해당 물건을 꺼내 함께 보여 주기"
+            ],
+            [
+              "이미 항공사에 짐을 위탁함",
+              "<strong>불가</strong>",
+              "위탁한 짐 속 물건은 세관 확인을 받을 수 없어 해당 영수증은 환급 불가. 손에 있는 다른 온전한 영수증만 확인받기"
+            ],
+            [
+              "보안 검색·출국 심사를 이미 통과함",
+              "<strong>불가</strong>",
+              "통과 후에는 세관 확인 불가. 탑승을 우선하기"
+            ],
+            [
+              "지인에게 줬거나 호텔에 두고 옴, 일본에서 개봉·사용함",
+              "<strong>불가</strong>",
+              "1개라도 빠지면 해당 영수증 전체 무효. 다른 온전한 영수증만 확인받기"
+            ],
+            [
+              "세전 100만 엔 이상 반지·시계인데 감정서·보증서가 없음",
+              "<strong>확인 필요</strong>",
+              "100만 엔 이상은 감정서·보증서 제시를 요구받을 수 있음. 사진·사본이라도 있으면 보여 주고 안내에 따르기"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "2026년 11월 리펀드 방식은 ‘영수증 단위’로 반출을 확인합니다. 한 영수증에 5개가 있는데 4개만 있으면 영수증 전체가 미확인 처리됩니다."
+        }
+      ]
+    },
+    {
+      "heading": "공항에서 그대로 보여 주는 일본어",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>어떤 상품이 빠졌는지 확인할 때</strong><br>「このレシートの、どの商品が足りないか教えていただけますか？」",
+            "<strong>다른 온전한 영수증만 확인해 달라고 할 때</strong><br>「この別のレシートの商品は全部あります。こちらだけ確認をお願いできますか？」"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "2026년 11월부터 일본 면세가 바뀌었다: 3단계와 환급 안 되는 7가지 경우",
+              "href": "/ko/kurashi/tax-free-refund-2026/"
+            },
+            {
+              "text": "일본 관광청: 여행자 FAQ(리펀드 방식·일본어)",
+              "href": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00023.html"
+            },
+            {
+              "text": "일본 국세청: 면세점 제도의 리펀드 방식 전환(일본어)",
+              "href": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/format/002.htm"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "출처: 일본 관광청 ‘여행자 FAQ(리펀드 방식)’, 일본 국세청 리펀드 방식 안내. 확인일: 2026-11-28."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "articles": [
+    {
+      "id": "tax-free-airport-rejected",
+      "langs": [
+        "ja",
+        "zh",
+        "zh-TW",
+        "en",
+        "vi",
+        "ko"
+      ],
+      "icon": "🛃",
+      "url": "/rescue/a/tax-free-airport-rejected/",
+      "updated": "2026-11-28",
+      "title_ja": "空港で、免税できないと言われたときの対処法",
+      "sub_ja": "1つ足りない・先に預けた・保証書がないときの切り分けと窓口の日本語",
+      "title_zh": "在机场被告知无法退税怎么办？",
+      "sub_zh": "少带一件・先托运了・缺少保证书时的现场判断与日语求助",
+      "title_zh-TW": "在機場被告知無法退稅怎麼辦？",
+      "sub_zh-TW": "少帶一件・先託運了・缺少保證書時的現場判斷與日語求助",
+      "title_en": "Told You Can’t Get Your Tax-Free Refund at the Airport? What to Do",
+      "sub_en": "Missing 1 item, bags already checked, no warranty—on-the-spot triage & phrases",
+      "title_vi": "Bị báo không được hoàn thuế miễn thuế ở sân bay: Cần làm gì?",
+      "sub_vi": "Thiếu 1 món, lỡ ký gửi hành lý, thiếu bảo hành và câu tiếng Nhật tại quầy",
+      "title_ko": "공항에서 면세가 안 된다고 할 때 대처법",
+      "sub_ko": "1개 부족·먼저 위탁 수하물·보증서 없을 때 현장 대처와 일본어 표현"
+    }
+  ]
+}

@@ -244,6 +244,31 @@
       "description_vi": "Bảng mức trần, cách chỉ trả đến mức trần ở quầy, hoàn tiền",
       "title_ko": "고액요양비",
       "description_ko": "상한 조견표·창구에서 상한까지만 내는 방법·환급"
+    },
+    {
+      "id": "insurance-card-forgotten-100",
+      "group": "reference",
+      "url": "/medical/insurance-card-forgotten-100/",
+      "langs": [
+        "zh",
+        "zh-TW",
+        "en",
+        "vi",
+        "ko",
+        "ja"
+      ],
+      "title": "忘带保险证全额付款退费",
+      "description": "当月回医院结算・跨月申请疗养费・2年内",
+      "title_ja": "保険証忘れ・全額払いの返金",
+      "description_ja": "月内なら病院で精算・月をまたいだら療養費・期限は2年",
+      "title_zh-TW": "忘帶保險證全額付款退費",
+      "description_zh-TW": "當月回醫院結算・跨月申請療養費・2年內",
+      "title_en": "100% bill refund guide",
+      "description_en": "Same month: settle at the clinic · later: claim “ryoyohi” · within 2 years",
+      "title_vi": "Hoàn tiền trả 100% viện phí",
+      "description_vi": "Trong tháng: quyết toán tại bệnh viện · sang tháng: xin “ryoyohi” · trong 2 năm",
+      "title_ko": "전액 부담 환급 방법",
+      "description_ko": "같은 달엔 병원에서 정산·달이 바뀌면 요양비 신청·2년 이내"
     }
   ]
 }

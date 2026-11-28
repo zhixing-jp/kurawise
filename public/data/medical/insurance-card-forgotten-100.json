@@ -1,0 +1,550 @@
+{
+  "id": "insurance-card-forgotten-100",
+  "checked": "2026-11-28",
+  "title_ja": "保険証を忘れて病院で全額払ったときの返金方法",
+  "description_ja": "マイナ保険証や資格確認書を忘れて病院の窓口で10割負担（全額）を支払ったあと、自己負担以外の7割を払い戻す方法。領収書・診療明細書の保管、同月内の病院精算と保険者への療養費申請（期限2年）、窓口で見せる日本語をまとめました。",
+  "crumb_ja": "保険証忘れ・全額払いの返金",
+  "sections_ja": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "急な体調不良で病院に行ったものの、マイナ保険証も資格確認書も忘れてしまい、受付で「今日は保険が使えないので、いったん全額（10割）お支払いになります」と言われた。数万円を払ったあと、「これ、戻ってくるの？」と焦ったときのまとめです。"
+        },
+        {
+          "t": "lead",
+          "label": "結論",
+          "text": "<strong>その日にもらった「領収書（原本）」と「診療明細書」を絶対に捨てないでください。</strong>同じ月のうちなら病院窓口で差額を返金してもらえることが多く、月をまたいだ場合でも加入している健康保険へ<strong>「療養費（りょうようひ）」</strong>を申請すれば、<strong>受診日の翌日から2年以内</strong>は払い戻しが受けられます。"
+        }
+      ]
+    },
+    {
+      "heading": "どこへ請求するか（状況別の切り分け表）",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "あなたの状況",
+            "請求する場所",
+            "必要なもの（主な例）"
+          ],
+          "rows": [
+            [
+              "同じ月のうちに、その病院へ戻れる",
+              "<strong>受診した病院・薬局の窓口</strong>",
+              "マイナ保険証（または資格確認書）、領収書（原本）、診察券（※事前電話が安心）"
+            ],
+            [
+              "月をまたいだ／病院で返金できないと言われた（会社員）",
+              "<strong>職場の総務・協会けんぽ・健康保険組合</strong>",
+              "療養費支給申請書、<strong>領収書（原本）</strong>、診療明細書（レセプト）、本人確認・振込先口座"
+            ],
+            [
+              "月をまたいだ／自営業・留学生など（国民健康保険）",
+              "<strong>住んでいる市区町村役場の国保窓口</strong>",
+              "療養費支給申請書、<strong>領収書（原本）</strong>、診療明細書、資格確認書等、振込先口座"
+            ],
+            [
+              "そもそも日本の健康保険に入っていない（短期滞在など）",
+              "<strong>加入している海外旅行保険</strong>",
+              "領収書、診療明細書、診断書など（日本の公的保険からの還付はありません）"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "戻るのは「日本の保険診療の基準で計算した額から自己負担分（原則3割）を引いた額」です。自由診療や予防接種など保険外の費用は対象外になります。また病院と薬局は別々の領収書になるため、薬局分もあわせて保管してください。"
+        }
+      ]
+    },
+    {
+      "heading": "病院・区役所でそのまま見せる日本語",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>同じ月内に病院へ戻って返金してもらえるか聞くとき</strong><br>「先日、保険証を忘れて10割負担で支払いました。今月中にマイナ保険証と領収書を持ってくれば、窓口で差額を返金してもらえますか？」",
+            "<strong>月をまたいで、区役所や保険窓口で手続きするとき</strong><br>「マイナ保険証を忘れて医療費を全額（10割）支払いました。療養費の払い戻しを申請したいので、必要な書類を教えてください。」"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "マイナ保険証と資格確認書：窓口で出すもの・忘れたとき",
+              "href": "/ja/medical/myna-insurance/"
+            },
+            {
+              "text": "協会けんぽ：医療費の立替（療養費）",
+              "href": "https://www.kyoukaikenpo.or.jp/benefit/medical_expenses/001/index.html"
+            },
+            {
+              "text": "協会けんぽ：立替えで医療費を全額負担したとき（FAQ）",
+              "href": "https://www.kyoukaikenpo.or.jp/faq/benefit/005/index.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "出典：全国健康保険協会（協会けんぽ）「医療費の立替」「立替えで医療費を全額負担したとき（FAQ）」、岡山市「病院でマイナ保険証等を忘れて医療費の全額を自己負担したとき」。確認日：2026-11-28。"
+        }
+      ]
+    }
+  ],
+  "title_zh": "忘带保险证在医院付了全款，怎么退回70%？",
+  "description_zh": "看病忘带マイナ保险证或资格确认书，窗口被要求先付100%全款怎么办？绝不能扔掉收据原件，分清同月内回医院退费还是向保险机构申请「疗养费」（期限2年），附日语对照。",
+  "crumb_zh": "忘带保险证全额付款退费",
+  "sections_zh": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "急着去医院看病，却忘了带マイナ保险证或资格确认书，窗口说：“今天只能先按100%全额自费结账。”刷完两三万日元后心里发慌：这钱还能退回来吗？"
+        },
+        {
+          "t": "lead",
+          "label": "结论",
+          "text": "<strong>当天拿到的「领收书（原件）」和「诊疗明细书」绝对不能扔。</strong>只要还在同一个自然月内，带着证件和收据回医院大多可以直接退还70%；就算跨了月，向自己加入的健康保险申请<strong>「療養費」</strong>，在<strong>就诊次日起2年内</strong>都能把自付以外的部分退回来。"
+        }
+      ]
+    },
+    {
+      "heading": "该找谁退钱（情况对照表）",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "你的情况",
+            "去哪里申请退费",
+            "需要带的东西"
+          ],
+          "rows": [
+            [
+              "还在同一个自然月内，方便再去一趟该医院",
+              "<strong>就诊医院・药局的窗口</strong>",
+              "マイナ保险证（或资格确认书）、领收书（原件）、诊察券（※先打电话确认更稳）"
+            ],
+            [
+              "已经跨月／医院说不能直接退（公司职员）",
+              "<strong>公司总务・协会けんぽ・健康保险组合</strong>",
+              "疗养费支给申请书、<strong>领收书（原件）</strong>、诊疗明细书（レセプト）、本人确认与收款账户"
+            ],
+            [
+              "已经跨月／自营业・留学生等（国民健康保险）",
+              "<strong>居住地市区町村役所的国保窗口</strong>",
+              "疗养费支给申请书、<strong>领收书（原件）</strong>、诊疗明细书、资格确认书等、收款账户"
+            ],
+            [
+              "没有加入日本健康保险（短期旅游等）",
+              "<strong>自己购买的海外旅行保险</strong>",
+              "领收书、诊疗明细书、诊断书等（日本公费保险不退还）"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "退还金额按日本医保基准计算后扣除自付比例（通常30%），医保外项目（如预防接种、自费检查）不退。医院和药局的收据是分开的，都要保存好。"
+        }
+      ]
+    },
+    {
+      "heading": "在医院・区役所直接出示的日语",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>同月内问医院能不能窗口退差额</strong><br>「先日、保険証を忘れて10割負担で支払いました。今月中にマイナ保険証と領収書を持ってくれば、窓口で差額を返金してもらえますか？」",
+            "<strong>跨月后去区役所或保险窗口申请</strong><br>「マイナ保険証を忘れて医療費を全額（10割）支払いました。療養費の払い戻しを申請したいので、必要な書類を教えてください。」"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "マイナ保险证和资格确认书：窗口出示什么・忘带时怎么办",
+              "href": "/zh/medical/myna-insurance/"
+            },
+            {
+              "text": "协会けんぽ：医疗费垫付（疗养费・日语）",
+              "href": "https://www.kyoukaikenpo.or.jp/benefit/medical_expenses/001/index.html"
+            },
+            {
+              "text": "协会けんぽ：全额垫付时的FAQ（日语）",
+              "href": "https://www.kyoukaikenpo.or.jp/faq/benefit/005/index.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "出处：全国健康保险协会（协会けんぽ）《医療費の立替》《立替えで医療費を全額負担したとき（FAQ）》、冈山市官网。确认日：2026-11-28。"
+        }
+      ]
+    }
+  ],
+  "title_zh-TW": "忘帶保險證在醫院付了全款，怎麼退回70%？",
+  "description_zh-TW": "看病忘帶マイナ保險證或資格確認書，窗口被要求先付100%全款怎麼辦？絕不能扔掉收據原件，分清同月內回醫院退費還是向保險機構申請「療養費」（期限2年），附日語對照。",
+  "crumb_zh-TW": "忘帶保險證全額付款退費",
+  "sections_zh-TW": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "急著去醫院看病，卻忘了帶マイナ保險證或資格確認書，窗口說：「今天只能先按100%全額自費結帳。」刷完兩三萬日圓後心裡發慌：這錢還能退回來嗎？"
+        },
+        {
+          "t": "lead",
+          "label": "結論",
+          "text": "<strong>當天拿到的「領收書（原件）」和「診療明細書」絕對不能扔。</strong>只要還在同一個自然月內，帶著證件和收據回醫院大多可以直接退還70%；就算跨了月，向自己加入的健康保險申請<strong>「療養費」</strong>，在<strong>就診次日起2年內</strong>都能把自付以外的部分退回來。"
+        }
+      ]
+    },
+    {
+      "heading": "該找誰退錢（情況對照表）",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "你的情況",
+            "去哪裡申請退費",
+            "需要帶的東西"
+          ],
+          "rows": [
+            [
+              "還在同一個自然月內，方便再去一趟該醫院",
+              "<strong>就診醫院・藥局的窗口</strong>",
+              "マイナ保險證（或資格確認書）、領收書（原件）、診察券（※先打電話確認更穩）"
+            ],
+            [
+              "已經跨月／醫院說不能直接退（公司職員）",
+              "<strong>公司總務・協會けんぽ・健康保險組合</strong>",
+              "療養費支給申請書、<strong>領收書（原件）</strong>、診療明細書（レセプト）、本人確認與收款帳戶"
+            ],
+            [
+              "已經跨月／自營業・留學生等（國民健康保險）",
+              "<strong>居住地市區町村役所的國保窗口</strong>",
+              "療養費支給申請書、<strong>領收書（原件）</strong>、診療明細書、資格確認書等、收款帳戶"
+            ],
+            [
+              "沒有加入日本健康保險（短期旅遊等）",
+              "<strong>自己購買的海外旅行保險</strong>",
+              "領收書、診療明細書、診斷書等（日本公費保險不退還）"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "退還金額按日本健保基準計算後扣除自付比例（通常30%），健保外項目（如預防接種、自費檢查）不退。醫院和藥局的收據是分開的，都要保存好。"
+        }
+      ]
+    },
+    {
+      "heading": "在醫院・區役所直接出示的日語",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>同月內問醫院能不能窗口退差額</strong><br>「先日、保険証を忘れて10割負担で支払いました。今月中にマイナ保険証と領収書を持ってくれば、窓口で差額を返金してもらえますか？」",
+            "<strong>跨月後去區役所或保險窗口申請</strong><br>「マイナ保険証を忘れて医療費を全額（10割）支払いました。療養費の払い戻しを申請したいので、必要な書類を教えてください。」"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "マイナ保險證和資格確認書：窗口出示什麼・忘帶時怎麼辦",
+              "href": "/zh-TW/medical/myna-insurance/"
+            },
+            {
+              "text": "協會けんぽ：醫療費墊付（療養費・日語）",
+              "href": "https://www.kyoukaikenpo.or.jp/benefit/medical_expenses/001/index.html"
+            },
+            {
+              "text": "協會けんぽ：全額墊付時的FAQ（日語）",
+              "href": "https://www.kyoukaikenpo.or.jp/faq/benefit/005/index.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "出處：全國健康保險協會（協會けんぽ）《医療費の立替》《立替えで医療費を全額負担したとき（FAQ）》、岡山市官網。確認日：2026-11-28。"
+        }
+      ]
+    }
+  ],
+  "title_en": "Forgot Your Insurance Card and Paid 100% at a Japanese Hospital? How to Get Your 70% Refund",
+  "description_en": "Had to pay the full 100% bill because you forgot your My Number insurance card or certificate? Keep the original receipt and itemized statement, check whether to return to the clinic within the same month or claim Ryoyohi within 2 years, and use these Japanese phrases.",
+  "crumb_en": "100% bill refund guide",
+  "sections_en": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "You rush to a clinic, realize you forgot your My Number insurance card and eligibility certificate, and the counter says: “Today you will have to pay 100% out of pocket.” Here is how to get that extra 70% back."
+        },
+        {
+          "t": "lead",
+          "label": "Bottom line",
+          "text": "<strong>Never throw away the original receipt (領収書) or itemized statement (診療明細書).</strong> If you return to the same clinic within the same calendar month, they can often refund the difference at the counter. If the month has passed, claim <strong>Ryoyohi (療養費)</strong> from your health insurer within <strong>2 years</strong>."
+        }
+      ]
+    },
+    {
+      "heading": "Where to claim your refund",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Your situation",
+            "Where to apply",
+            "What to bring"
+          ],
+          "rows": [
+            [
+              "Same calendar month, can revisit the clinic",
+              "<strong>The clinic or pharmacy counter</strong>",
+              "My Number insurance card (or certificate), original receipt, clinic card (call ahead first)"
+            ],
+            [
+              "Month has passed / clinic can’t refund (employee)",
+              "<strong>Employer HR / Kyokai Kenpo / Health Insurance Union</strong>",
+              "Ryoyohi claim form, <strong>original receipt</strong>, itemized statement, ID & bank details"
+            ],
+            [
+              "Month has passed (National Health Insurance / students / self-employed)",
+              "<strong>Your city/ward office NHI counter</strong>",
+              "Ryoyohi claim form, <strong>original receipt</strong>, itemized statement, certificate & bank details"
+            ],
+            [
+              "Not enrolled in Japanese health insurance (short-term visitor)",
+              "<strong>Your travel insurance provider</strong>",
+              "Receipts, itemized statement, medical certificate (no refund from Japanese public insurance)"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Refunds are calculated based on Japan’s insured medical fee schedule minus your copay (usually 30%). Non-insured services (vaccines, cosmetic/elective tests) are excluded. Keep pharmacy receipts separate from hospital receipts."
+        }
+      ]
+    },
+    {
+      "heading": "Japanese phrases to show at the counter",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Ask the clinic if they can refund within the same month</strong><br>「先日、保険証を忘れて10割負担で支払いました。今月中にマイナ保険証と領収書を持ってくれば、窓口で差額を返金してもらえますか？」",
+            "<strong>Apply at city hall or your insurer after the month ends</strong><br>「マイナ保険証を忘れて医療費を全額（10割）支払いました。療養費の払い戻しを申請したいので、必要な書類を教えてください。」"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "My Number Insurance Card: What to Show & What to Do If You Forget It",
+              "href": "/en/medical/myna-insurance/"
+            },
+            {
+              "text": "Kyokai Kenpo: Reimbursing 100% Medical Bills (Japanese)",
+              "href": "https://www.kyoukaikenpo.or.jp/benefit/medical_expenses/001/index.html"
+            },
+            {
+              "text": "Kyokai Kenpo: Full-Payment Refund FAQ (Japanese)",
+              "href": "https://www.kyoukaikenpo.or.jp/faq/benefit/005/index.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Sources: Japan Health Insurance Association (Kyokai Kenpo), Okayama City NHI FAQ. Checked: 2026-11-28."
+        }
+      ]
+    }
+  ],
+  "title_vi": "Quên thẻ bảo hiểm phải trả 100% viện phí ở Nhật: Cách lấy lại 70%",
+  "description_vi": "Quên thẻ bảo hiểm My Number hoặc giấy xác nhận tư cách nên phải tự trả 100% viện phí ở Nhật? Hãy giữ lại hóa đơn gốc và bảng kê chi tiết, quay lại bệnh viện trong tháng hoặc nộp hồ sơ Ryoyohi trong vòng 2 năm.",
+  "crumb_vi": "Hoàn tiền trả 100% viện phí",
+  "sections_vi": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Vội đi khám bệnh mà quên mang thẻ bảo hiểm My Number hay giấy xác nhận, quầy tiếp nhận báo phải tự trả toàn bộ 100% chi phí. Đừng lo—bạn vẫn lấy lại được phần 70%."
+        },
+        {
+          "t": "lead",
+          "label": "Kết luận",
+          "text": "<strong>Tuyệt đối không vứt hóa đơn gốc (領収書) và bảng kê chi tiết (診療明細書).</strong> Nếu còn trong cùng tháng, quay lại quầy bệnh viện thường được hoàn chênh lệch ngay; nếu sang tháng mới, hãy xin <strong>Ryoyohi (療養費)</strong> tại bảo hiểm của bạn trong vòng <strong>2 năm</strong>."
+        }
+      ]
+    },
+    {
+      "heading": "Nộp yêu cầu hoàn tiền ở đâu?",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Tình huống của bạn",
+            "Nơi nộp hồ sơ",
+            "Giấy tờ cần mang"
+          ],
+          "rows": [
+            [
+              "Còn trong cùng tháng dương lịch, quay lại được bệnh viện",
+              "<strong>Quầy bệnh viện / nhà thuốc đã khám</strong>",
+              "Thẻ bảo hiểm My Number (hoặc giấy xác nhận), hóa đơn gốc, thẻ khám bệnh"
+            ],
+            [
+              "Đã sang tháng mới / bệnh viện không hoàn trực tiếp (nhân viên công ty)",
+              "<strong>Nhân sự công ty / Kyokai Kenpo / Nghiệp đoàn bảo hiểm</strong>",
+              "Đơn xin Ryoyohi, <strong>hóa đơn gốc</strong>, bảng kê chi tiết, giấy tờ tùy thân & tài khoản ngân hàng"
+            ],
+            [
+              "Đã sang tháng mới (Bảo hiểm quốc dân / du học sinh)",
+              "<strong>Quầy bảo hiểm quốc dân ở ủy ban địa phương</strong>",
+              "Đơn xin Ryoyohi, <strong>hóa đơn gốc</strong>, bảng kê chi tiết, giấy xác nhận & tài khoản"
+            ],
+            [
+              "Chưa tham gia bảo hiểm y tế Nhật (du lịch ngắn hạn)",
+              "<strong>Bảo hiểm du lịch của bạn</strong>",
+              "Hóa đơn, bảng kê chi tiết, giấy chẩn đoán"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Số tiền hoàn tính theo biểu giá bảo hiểm Nhật trừ đi phần tự trả (thường 30%). Các mục ngoài bảo hiểm (tiêm phòng…) không được hoàn. Giữ cả hóa đơn của nhà thuốc."
+        }
+      ]
+    },
+    {
+      "heading": "Câu tiếng Nhật đưa xem tại quầy",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Hỏi bệnh viện hoàn tiền trong cùng tháng</strong><br>「先日、保険証を忘れて10割負担で支払いました。今月中にマイナ保険証と領収書を持ってくれば、窓口で差額を返金してもらえますか？」",
+            "<strong>Xin hoàn tiền tại ủy ban hoặc cơ quan bảo hiểm khi đã sang tháng</strong><br>「マイナ保険証を忘れて医療費を全額（10割）支払いました。療養費の払い戻しを申請したいので、必要な書類を教えてください。」"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "Thẻ bảo hiểm My Number: đưa gì ở quầy và khi quên thẻ",
+              "href": "/vi/medical/myna-insurance/"
+            },
+            {
+              "text": "Kyokai Kenpo: Hoàn tiền viện phí trả trước (tiếng Nhật)",
+              "href": "https://www.kyoukaikenpo.or.jp/benefit/medical_expenses/001/index.html"
+            },
+            {
+              "text": "Kyokai Kenpo: Hỏi đáp trả 100% viện phí (tiếng Nhật)",
+              "href": "https://www.kyoukaikenpo.or.jp/faq/benefit/005/index.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Nguồn: Hiệp hội Bảo hiểm Y tế Quốc gia Nhật Bản (Kyokai Kenpo), FAQ TP Okayama. Ngày kiểm tra: 2026-11-28."
+        }
+      ]
+    }
+  ],
+  "title_ko": "보험증 없이 병원에서 전액(10할) 냈을 때 환급받는 법",
+  "description_ko": "마이나 보험증이나 자격확인서를 깜빡해 일본 병원에서 100% 전액을 결제했을 때 나머지 70%를 돌려받는 법. 영수증·진료명세서 보관, 같은 달 내 병원 정산과 2년 이내 요양비 신청 방법, 창구 일본어를 정리했습니다.",
+  "crumb_ko": "전액 부담 환급 방법",
+  "sections_ko": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "급하게 병원에 갔는데 마이나 보험증도 자격확인서도 집에 두고 와서 창구에서 ‘오늘 전액(10할) 결제하셔야 합니다’라는 말을 들었습니다. 수만 엔을 내고도 돌려받을 수 있는지 걱정될 때의 정리입니다."
+        },
+        {
+          "t": "lead",
+          "label": "결론",
+          "text": "<strong>그날 받은 ‘영수증(원본)’과 ‘진료명세서’를 절대 버리지 마세요.</strong> 같은 달 안이라면 병원에 다시 가져가 차액을 환급받는 경우가 많고, 달이 넘어갔더라도 가입한 건강보험에 <strong>‘요양비(療養費)’</strong>를 신청하면 <strong>진료일 다음 날부터 2년 이내</strong>에 환급받을 수 있습니다."
+        }
+      ]
+    },
+    {
+      "heading": "어디에 청구해야 할까",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "현재 상황",
+            "신청할 곳",
+            "준비물"
+          ],
+          "rows": [
+            [
+              "같은 달 안에 그 병원에 다시 갈 수 있음",
+              "<strong>진료받은 병원·약국 창구</strong>",
+              "마이나 보험증(또는 자격확인서), 영수증(원본), 진찰권(사전 전화 권장)"
+            ],
+            [
+              "달이 넘어감 / 병원에서 불가라고 함(회사원)",
+              "<strong>회사 총무·협회건포·건강보험조합</strong>",
+              "요양비 지급신청서, <strong>영수증(원본)</strong>, 진료명세서, 신분증·입금 계좌"
+            ],
+            [
+              "달이 넘어감(국민건강보험·유학생·자영업)",
+              "<strong>거주지 시구정촌 국보 창구</strong>",
+              "요양비 지급신청서, <strong>영수증(원본)</strong>, 진료명세서, 자격확인서 등, 계좌"
+            ],
+            [
+              "일본 건강보험 미가입(단기 체류 등)",
+              "<strong>가입한 해외여행자보험</strong>",
+              "영수증, 진료명세서, 진단서 등(일본 공적보험 환급 없음)"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "환급액은 일본 보험진료 기준 금액에서 본인 부담분(원칙 3할)을 뺀 금액입니다. 비급여 항목(예방접종 등)은 제외되며 약국 영수증도 별도 보관해야 합니다."
+        }
+      ]
+    },
+    {
+      "heading": "창구에서 보여 주는 일본어",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>같은 달 안에 병원에 환급 가능 여부를 물을 때</strong><br>「先日、保険証を忘れて10割負担で支払いました。今月中にマイナ保険証と領収書を持ってくれば、窓口で差額を返金してもらえますか？」",
+            "<strong>달이 넘어 시구정촌·보험 창구에 신청할 때</strong><br>「マイナ保険証を忘れて医療費を全額（10割）支払いました。療養費の払い戻しを申請したいので、必要な書類を教えてください。」"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "마이나 보험증과 자격확인서: 창구에서 낼 것·잊었을 때",
+              "href": "/ko/medical/myna-insurance/"
+            },
+            {
+              "text": "협회건포: 의료비 대납 환급(요양비·일본어)",
+              "href": "https://www.kyoukaikenpo.or.jp/benefit/medical_expenses/001/index.html"
+            },
+            {
+              "text": "협회건포: 전액 부담 시 FAQ(일본어)",
+              "href": "https://www.kyoukaikenpo.or.jp/faq/benefit/005/index.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "출처: 전국건강보험협회(협회건포), 오카야마시 국보 안내. 확인일: 2026-11-28."
+        }
+      ]
+    }
+  ]
+}

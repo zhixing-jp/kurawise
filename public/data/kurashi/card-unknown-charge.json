@@ -1,0 +1,668 @@
+{
+  "id": "card-unknown-charge",
+  "checked": "2026-11-28",
+  "title_ja": "クレカに身に覚えのない請求が来たときの止め方",
+  "description_ja": "クレジットカードの明細に見覚えのない英語の社名や月額引き落としがあるときの止め方。Apple・Google・海外サイト直契約・不正利用の切り分け表、そのまま使える英語の解約メール文例、カード会社と消費者ホットライン188への連絡手順をまとめました。",
+  "sections_ja": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "月末にクレジットカードの明細を開いたら、見たこともない英語の社名で毎月1,500円や4,800円が引き落とされていた。「いつ契約した？」「サイトを開いても英語ばかりで解約ボタンが見つからない」——こうした海外事業者とのサブスク契約トラブルは国民生活センターへの相談も増えています。"
+        },
+        {
+          "t": "lead",
+          "label": "結論",
+          "text": "<strong>いきなりカード丸ごとの解約は急がず、まず明細の表記から「①Apple／Google経由」「②海外サイトの直接契約」「③完全な不正利用」のどれかを切り分けます。</strong>サイトで解約できないときは、<strong>カード会社へ「継続課金の停止（または不正利用調査）」を依頼</strong>するのが一番確実です。"
+        }
+      ]
+    },
+    {
+      "heading": "明細の表記から正体を特定する切り分け表",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "明細に載っている表記の例",
+            "正体",
+            "今すぐどこから止めるか"
+          ],
+          "rows": [
+            [
+              "<code>APPLE.COM/BILL</code>",
+              "iPhone・iPad のアプリ内課金（無料トライアルの自動更新が多い）",
+              "iPhoneの「設定」→ 一番上の自分の名前 →「サブスクリプション」からキャンセル"
+            ],
+            [
+              "<code>GOOGLE *〇〇</code>",
+              "Android・Google Play 経由の課金",
+              "Google Play アプリ → 右上アイコン →「お支払いと定期購入」→「定期購入」から解約"
+            ],
+            [
+              "見知らぬ英語の社名・URL（例：<code>PDF-〇〇</code>・<code>〇〇.COM</code>）",
+              "海外サイトの直接契約（100円お試し・PDF変換・診断サイトなどから自動更新）",
+              "メール受信箱を社名で検索して解約。見つからない・止まらない場合はカード会社と消費生活センターへ"
+            ],
+            [
+              "1回だけの高額請求／海外店舗名",
+              "サブスクではなく、カード番号流出による<strong>不正利用</strong>の可能性",
+              "カード会社へすぐ連絡し、利用停止と再発行・補償手続きをとる"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "アプリをスマホから削除しただけでは課金は止まりません。また「初回100円お試し」から数日後に高額な月額へ切り替わる仕組みも多いため、メールの受信履歴を社名で検索すると手がかりが見つかります。"
+        }
+      ]
+    },
+    {
+      "heading": "解約できないときの文例・相談先",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "カード会社に「解約を申し出たが止まらなかった」と説明できるよう、海外サイトにはまず1通メールを送って送信画面をスクリーンショットしておきます。"
+        },
+        {
+          "t": "quote",
+          "label": "英語の解約メール文例",
+          "text": "Subject: Cancellation Request - [登録メールアドレス]<br><br>Hello,<br>Please cancel my subscription immediately and stop any future recurring charges.<br>Account Email: [登録メールアドレス]<br>Last 4 digits of card: [カード番号の下4桁]<br>Please send a confirmation email once this is processed.<br>Thank you."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "<strong>カード会社へ連絡する</strong>：アプリまたはカード裏面の電話番号から「身に覚えのない海外の継続課金を止めたい（調査・チャージバックの相談をしたい）」と伝えます。",
+            "<strong>消費者ホットライン 188（いやや！）へ相談する</strong>：全国どこからでも最寄りの消費生活センターにつながります。相手と連絡がつかないときの対応を相談できます。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "同じ目に遭わないための次の一手",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "海外サイトや初めて使うサービスに生活費引き落とし用のメインカードを登録すると、止めたいときに家賃や携帯代の引き落としまで巻き込んでカードを止めざるを得なくなります。"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>ネット決済・サブスク専用の「サブカード」を1枚分ける</strong>：使った瞬間にスマホへリアルタイム通知が届き、アプリから「海外利用・ネット決済」だけをワンタップで制限できるカード（例：三井住友カード（NL）のVpassアプリなど）をネット専用にしておくと、初月の請求で即気づいて止められます。"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "クレジットカードの不正利用・フィッシング：気づいたら最初にやること",
+              "href": "/ja/kurashi/card-fraud/"
+            },
+            {
+              "text": "国民生活センター：海外事業者とのサブスク契約だったなんて！",
+              "href": "https://www.kokusen.go.jp/news/data/n-20250422_2.html"
+            },
+            {
+              "text": "政府広報オンライン：消費者ホットライン188番",
+              "href": "https://www.gov-online.go.jp/article/201807/entry-8222.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "出典：国民生活センター「海外事業者とのサブスク契約だったなんて！」、政府広報オンライン「消費者ホットライン188番」。確認日：2026-11-28。"
+        }
+      ]
+    }
+  ],
+  "title_zh": "信用卡出现不明扣款怎么停？",
+  "description_zh": "信用卡账单里突然多出陌生的英文月费（海外订阅）怎么办？分清 Apple/Google 应用内购、海外网站直接订阅还是盗刷，附英文取消邮件模板、联系发卡行与日本消费者热线 188 的步骤。",
+  "sections_zh": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "月底看信用卡账单，突然发现一笔没见过的英文商户名称，每个月自动扣 1,500 或 4,800 日元。打开网站全是英文找不到取消按钮——这类海外订阅扣款纠纷在日本国民生活中心也越来越多。"
+        },
+        {
+          "t": "lead",
+          "label": "结论",
+          "text": "<strong>先别急着把整张卡注销</strong>，先看账单上的英文名称，分清「①Apple/Google 内购」「②海外网站直接扣款」「③盗刷」哪一种。如果网站上找不到取消入口，直接联系<strong>发卡行申请停止连续扣款（或盗刷调查）</strong>最稳妥。"
+        }
+      ]
+    },
+    {
+      "heading": "看账单英文名，30秒定位扣款源头",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "账单上的英文",
+            "真实来源",
+            "立刻去哪里停"
+          ],
+          "rows": [
+            [
+              "<code>APPLE.COM/BILL</code>",
+              "iPhone / iPad 应用内购（常为免费试用自动续费）",
+              "打开 iPhone「设置」→ 顶部自己的名字 →「订阅」里取消"
+            ],
+            [
+              "<code>GOOGLE *〇〇</code>",
+              "Android / Google Play 扣款",
+              "打开 Google Play → 右上角头像 →「付款和订阅」→「订阅」里取消"
+            ],
+            [
+              "陌生英文公司或网址（如 <code>PDF-〇〇</code>、<code>〇〇.COM</code>）",
+              "海外网站直接签约（常见100日元试用、PDF转换、测试网站自动续费）",
+              "先在邮箱里搜该名称找登录/退订链接；停不掉就联系发卡行和消费生活中心"
+            ],
+            [
+              "单笔大额消费／海外实体商户",
+              "不是订阅，可能是卡号泄露导致的<strong>盗刷</strong>",
+              "立刻联系发卡行停卡、补发并申请盗刷赔付"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "只把手机里的 App 删掉不会停止扣款。邮箱里按英文商户名搜索，往往能找到当初试用时的确认邮件。"
+        }
+      ]
+    },
+    {
+      "heading": "找不到取消按钮时的邮件模板与求助电话",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "为了向发卡行证明“已经联系对方要求解约”，先发一封英文取消邮件并截图留存。"
+        },
+        {
+          "t": "quote",
+          "label": "英文取消订阅邮件模板",
+          "text": "Subject: Cancellation Request - [你的注册邮箱]<br><br>Hello,<br>Please cancel my subscription immediately and stop any future recurring charges.<br>Account Email: [你的注册邮箱]<br>Last 4 digits of card: [信用卡后4位]<br>Please send a confirmation email once this is processed.<br>Thank you."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "<strong>联系信用卡公司</strong>：通过 App 或卡背面电话说明「身に覚えのない海外の継続課金を止めたい」（想停止不明海外连续扣款／申请调查）。",
+            "<strong>拨打消费者热线 188</strong>：日本全国都能接通当地消费生活中心，遇到海外网站不回应时可咨询如何处理。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "下次不再被坑的做法",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "如果用平时交房租、交水电的主卡去绑陌生海外网站，出事时停卡会连带影响所有日常扣款。"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>单独分出一张专门网购・绑订阅的副卡</strong>：优先选刷卡即时弹窗通知、且能在 App 里一键关闭「海外消费／网络支付」的卡片（如三井住友卡 NL 的 Vpass App），第一笔异常扣款就能立刻发现并锁住。"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "信用卡被盗刷・钓鱼诈骗：发现后第一时间要做的事",
+              "href": "/zh/kurashi/card-fraud/"
+            },
+            {
+              "text": "国民生活中心：海外事業者とのサブスク契約だったなんて！（日语）",
+              "href": "https://www.kokusen.go.jp/news/data/n-20250422_2.html"
+            },
+            {
+              "text": "政府广报在线：消费者热线 188（日语）",
+              "href": "https://www.gov-online.go.jp/article/201807/entry-8222.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "出处：日本国民生活中心《海外事業者とのサブスク契約だったなんて！》、日本政府广报在线《消費者ホットライン188番》。确认日：2026-11-28。"
+        }
+      ]
+    }
+  ],
+  "title_zh-TW": "信用卡出現不明扣款怎麼停？",
+  "description_zh-TW": "信用卡帳單裡突然多出陌生的英文月費（海外訂閱）怎麼辦？分清 Apple/Google 內購、海外網站直接訂閱還是盜刷，附英文取消郵件範本、聯繫發卡行與日本消費者熱線 188 的步驟。",
+  "sections_zh-TW": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "月底看信用卡帳單，突然發現一筆沒見過的英文商戶名稱，每個月自動扣 1,500 或 4,800 日圓。打開網站全是英文找不到取消按鈕——這類海外訂閱扣款糾紛在日本國民生活中心也越來越多。"
+        },
+        {
+          "t": "lead",
+          "label": "結論",
+          "text": "<strong>先別急著把整張卡註銷</strong>，先看帳單上的英文名稱，分清「①Apple/Google 內購」「②海外網站直接扣款」「③盜刷」哪一種。如果網站上找不到取消入口，直接聯繫<strong>發卡行申請停止連續扣款（或盜刷調查）</strong>最穩妥。"
+        }
+      ]
+    },
+    {
+      "heading": "看帳單英文名，30秒定位扣款源頭",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "帳單上的英文",
+            "真實來源",
+            "立刻去哪裡停"
+          ],
+          "rows": [
+            [
+              "<code>APPLE.COM/BILL</code>",
+              "iPhone / iPad 應用內購（常為免費試用自動續費）",
+              "打開 iPhone「設定」→ 頂部自己的名字 →「訂閱項目」裡取消"
+            ],
+            [
+              "<code>GOOGLE *〇〇</code>",
+              "Android / Google Play 扣款",
+              "打開 Google Play → 右上角頭像 →「付款與訂閱」→「訂閱」裡取消"
+            ],
+            [
+              "陌生英文公司或網址（如 <code>PDF-〇〇</code>、<code>〇〇.COM</code>）",
+              "海外網站直接簽約（常見100日圓試用、PDF轉換、測試網站自動續費）",
+              "先在信箱裡搜該名稱找登入/退訂連結；停不掉就聯繫發卡行和消費生活中心"
+            ],
+            [
+              "單筆大額消費／海外實體商戶",
+              "不是訂閱，可能是卡號外洩導致的<strong>盜刷</strong>",
+              "立刻聯繫發卡行停卡、補發並申請盜刷賠付"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "只把手機裡的 App 刪掉不會停止扣款。信箱裡按英文商戶名搜尋，往往能找到當初試用時的確認郵件。"
+        }
+      ]
+    },
+    {
+      "heading": "找不到取消按鈕時的郵件範本與求助電話",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "為了向發卡行證明「已經聯繫對方要求解約」，先發一封英文取消郵件並截圖留存。"
+        },
+        {
+          "t": "quote",
+          "label": "英文取消訂閱郵件範本",
+          "text": "Subject: Cancellation Request - [你的註冊信箱]<br><br>Hello,<br>Please cancel my subscription immediately and stop any future recurring charges.<br>Account Email: [你的註冊信箱]<br>Last 4 digits of card: [信用卡後4位]<br>Please send a confirmation email once this is processed.<br>Thank you."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "<strong>聯繫信用卡公司</strong>：透過 App 或卡背面電話說明「身に覚えのない海外の継続課金を止めたい」（想停止不明海外連續扣款／申請調查）。",
+            "<strong>撥打消費者熱線 188</strong>：日本全國都能接通當地消費生活中心，遇到海外網站不回應時可諮詢如何處理。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "下次不再被坑的做法",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "如果用平時繳房租、繳水電的主卡去綁陌生海外網站，出事時停卡會連帶影響所有日常扣款。"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "<strong>單獨分出一張專門網購・綁訂閱的副卡</strong>：優先選刷卡即時彈窗通知、且能在 App 裡一鍵關閉「海外消費／網路支付」的卡片（如三井住友卡 NL 的 Vpass App），第一筆異常扣款就能立刻發現並鎖住。"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "信用卡被盜刷・釣魚詐騙：發現後第一時間要做的事",
+              "href": "/zh-TW/kurashi/card-fraud/"
+            },
+            {
+              "text": "國民生活中心：海外事業者とのサブスク契約だったなんて！（日語）",
+              "href": "https://www.kokusen.go.jp/news/data/n-20250422_2.html"
+            },
+            {
+              "text": "政府廣報在線：消費者熱線 188（日語）",
+              "href": "https://www.gov-online.go.jp/article/201807/entry-8222.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "出處：日本國民生活中心《海外事業者とのサブスク契約だったなんて！》、日本政府廣報在線《消費者ホットライン188番》。確認日：2026-11-28。"
+        }
+      ]
+    }
+  ],
+  "title_en": "How to Stop an Unknown Charge on Your Japanese Credit Card",
+  "description_en": "See an unfamiliar English company name charging your Japanese credit card every month? Tell apart Apple/Google billing, overseas web subscriptions, and fraud, use an English cancellation email template, and contact your card issuer or Japan’s Consumer Hotline 188.",
+  "sections_en": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "You open your credit card statement and see ¥1,500 or ¥4,800 charged every month by an unfamiliar English company. Japan’s Consumer Affairs Center reports rising trouble with overseas web subscriptions that are hard to cancel."
+        },
+        {
+          "t": "lead",
+          "label": "Bottom line",
+          "text": "<strong>Don’t cancel your whole card right away.</strong> Check the merchant name first to see whether it is ① Apple/Google billing, ② a direct overseas website subscription, or ③ card fraud. If the site won’t let you cancel, ask your <strong>card issuer to block recurring charges or investigate fraud</strong>."
+        }
+      ]
+    },
+    {
+      "heading": "Identify the charge from your statement",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Statement label",
+            "What it is",
+            "Where to stop it now"
+          ],
+          "rows": [
+            [
+              "<code>APPLE.COM/BILL</code>",
+              "iPhone / iPad in-app subscription (often a free trial auto-renewal)",
+              "iPhone Settings → Your Name → Subscriptions → Cancel"
+            ],
+            [
+              "<code>GOOGLE *...</code>",
+              "Android / Google Play billing",
+              "Google Play → Profile icon → Payments & subscriptions → Subscriptions"
+            ],
+            [
+              "Unknown English company/URL (e.g., <code>PDF-...</code>)",
+              "Direct overseas web subscription (often ¥100 trials or PDF/quiz sites)",
+              "Search your email inbox for the name; if you can’t cancel, contact your card issuer and 188"
+            ],
+            [
+              "One-off large charge / foreign merchant",
+              "Likely <strong>card fraud</strong> rather than a subscription",
+              "Call your card issuer immediately to freeze, reissue, and dispute"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Deleting an app from your phone does not cancel a subscription. Searching your email inbox for the merchant name often reveals the original sign-up receipt."
+        }
+      ]
+    },
+    {
+      "heading": "Cancellation email & who to call",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Send one cancellation email first and screenshot it so you have proof for your card issuer:"
+        },
+        {
+          "t": "quote",
+          "label": "Cancellation email template",
+          "text": "Subject: Cancellation Request - [Your Email]<br><br>Hello,<br>Please cancel my subscription immediately and stop any future recurring charges.<br>Account Email: [Your Email]<br>Last 4 digits of card: [Last 4 digits]<br>Please send a confirmation email once this is processed.<br>Thank you."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "<strong>Call your card issuer</strong>: Use the app or number on the back of your card and say you want to stop an unauthorized or uncancellable overseas recurring charge.",
+            "<strong>Call the Consumer Hotline 188</strong>: Connects you to your local consumer center in Japan for advice when an overseas merchant won’t respond."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Prevent it next time",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Keep a separate sub-card for online payments</strong>: Use a card with instant push alerts and one-tap app toggles to block overseas/online charges (e.g., SMBC Card NL’s Vpass app) so you don’t have to cancel the main card tied to your rent and phone bill."
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "Credit Card Fraud and Phishing: What to Do First",
+              "href": "/en/kurashi/card-fraud/"
+            },
+            {
+              "text": "National Consumer Affairs Center: Overseas Subscription Trouble (Japanese)",
+              "href": "https://www.kokusen.go.jp/news/data/n-20250422_2.html"
+            },
+            {
+              "text": "Government Online: Consumer Hotline 188 (Japanese)",
+              "href": "https://www.gov-online.go.jp/article/201807/entry-8222.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Sources: National Consumer Affairs Center of Japan, Government Online (Consumer Hotline 188). Checked: 2026-11-28."
+        }
+      ]
+    }
+  ],
+  "title_vi": "Cách chặn khoản trừ tiền lạ trên thẻ tín dụng Nhật",
+  "description_vi": "Sao kê thẻ tín dụng ở Nhật bỗng xuất hiện tên công ty tiếng Anh lạ trừ tiền hàng tháng? Cách phân biệt Apple/Google, gói đăng ký web nước ngoài hay lộ thẻ, mẫu email hủy bằng tiếng Anh và cách gọi tổng đài 188.",
+  "sections_vi": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Cuối tháng xem sao kê thẻ tín dụng thấy tên công ty tiếng Anh lạ trừ đều đặn 1.500 hoặc 4.800 yên mỗi tháng—tình trạng vướng gói đăng ký tự động gia hạn từ trang web nước ngoài đang tăng lên tại Nhật."
+        },
+        {
+          "t": "lead",
+          "label": "Kết luận",
+          "text": "<strong>Đừng vội hủy cả thẻ ngay.</strong> Hãy xem tên trên sao kê để phân biệt ① Apple/Google, ② đăng ký trực tiếp trên web nước ngoài, hay ③ bị dùng trộm thẻ. Nếu web không cho hủy, hãy yêu cầu <strong>công ty thẻ chặn trừ tiền định kỳ hoặc điều tra</strong>."
+        }
+      ]
+    },
+    {
+      "heading": "Xác định nguồn trừ tiền qua sao kê",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Tên trên sao kê",
+            "Nguồn thực tế",
+            "Chỗ hủy ngay"
+          ],
+          "rows": [
+            [
+              "<code>APPLE.COM/BILL</code>",
+              "Mua trong ứng dụng iPhone/iPad (thường là tự gia hạn sau dùng thử)",
+              "Cài đặt iPhone → Tên của bạn → Đăng ký (Subscriptions) → Hủy"
+            ],
+            [
+              "<code>GOOGLE *...</code>",
+              "Thanh toán qua Google Play",
+              "Google Play → Ảnh đại diện → Thanh toán và gói thuê bao → Gói thuê bao"
+            ],
+            [
+              "Tên tiếng Anh/URL lạ (ví dụ <code>PDF-...</code>)",
+              "Đăng ký trực tiếp trên web nước ngoài (dùng thử 100 yên, chuyển PDF…)",
+              "Tìm tên đó trong hộp thư email để hủy; nếu không được hãy gọi công ty thẻ và 188"
+            ],
+            [
+              "Khoản lớn trừ 1 lần / cửa hàng nước ngoài",
+              "Có thể là <strong>dùng trộm thẻ</strong> chứ không phải gói tháng",
+              "Gọi ngay công ty thẻ để khóa, cấp lại thẻ và khiếu nại"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Xóa ứng dụng trên điện thoại không làm ngừng trừ tiền. Hãy thử tìm tên tiếng Anh đó trong hộp thư email để thấy biên nhận đăng ký ban đầu."
+        }
+      ]
+    },
+    {
+      "heading": "Mẫu email hủy và nơi liên hệ",
+      "blocks": [
+        {
+          "t": "quote",
+          "label": "Mẫu email hủy bằng tiếng Anh",
+          "text": "Subject: Cancellation Request - [Email đăng ký]<br><br>Hello,<br>Please cancel my subscription immediately and stop any future recurring charges.<br>Account Email: [Email đăng ký]<br>Last 4 digits of card: [4 số cuối thẻ]<br>Please send a confirmation email once this is processed.<br>Thank you."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "<strong>Gọi công ty thẻ</strong>: Báo muốn dừng khoản trừ định kỳ nước ngoài không rõ nguồn gốc.",
+            "<strong>Gọi đường dây nóng người tiêu dùng 188</strong>: Kết nối trung tâm bảo vệ người tiêu dùng địa phương tại Nhật."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Phòng tránh cho lần sau",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Tách riêng 1 thẻ phụ cho thanh toán online</strong>: Dùng thẻ có thông báo tức thì và nút bật/tắt giao dịch nước ngoài/online trên app (như SMBC Card NL qua app Vpass) để không ảnh hưởng thẻ chính trả tiền nhà, điện thoại."
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "Thẻ tín dụng bị dùng trái phép: việc cần làm đầu tiên",
+              "href": "/vi/kurashi/card-fraud/"
+            },
+            {
+              "text": "Trung tâm Tiêu dùng Quốc gia Nhật Bản (tiếng Nhật)",
+              "href": "https://www.kokusen.go.jp/news/data/n-20250422_2.html"
+            },
+            {
+              "text": "Đường dây nóng người tiêu dùng 188 (tiếng Nhật)",
+              "href": "https://www.gov-online.go.jp/article/201807/entry-8222.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Nguồn: Trung tâm Tiêu dùng Quốc gia Nhật Bản, Cổng thông tin Chính phủ (Hotline 188). Ngày kiểm tra: 2026-11-28."
+        }
+      ]
+    }
+  ],
+  "title_ko": "신용카드에 모르는 청구가 찍혔을 때 막는 법",
+  "description_ko": "일본 신용카드 명세서에 낯선 영어 회사명으로 매달 자동 결제가 찍힐 때 멈추는 법. 애플·구글 인앱결제, 해외 사이트 직접 구독, 부정 사용 구분과 영어 해지 메일 예문, 카드사·소비자 핫라인 188 상담 순서를 정리했습니다.",
+  "sections_ko": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "월말에 카드 명세서를 열었는데 본 적도 없는 영어 회사명으로 매달 1,500엔이나 4,800엔이 빠져나가고 있습니다. 이런 해외 사업자와의 구독 해지 분쟁이 일본 국민생활센터에서도 늘고 있습니다."
+        },
+        {
+          "t": "lead",
+          "label": "결론",
+          "text": "<strong>무작정 카드 전체 해지부터 하지 말고</strong>, 명세서 표기로 ① 애플/구글 인앱결제, ② 해외 사이트 직접 계약, ③ 부정 사용 중 무엇인지부터 가려내세요. 사이트에서 해지가 안 되면 <strong>카드사에 정기 결제 정지(또는 부정 사용 조사)를 요청</strong>하는 것이 가장 확실합니다."
+        }
+      ]
+    },
+    {
+      "heading": "명세서 표기로 정체 파악하기",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "명세서 표기 예",
+            "정체",
+            "지금 바로 어디서 막을까"
+          ],
+          "rows": [
+            [
+              "<code>APPLE.COM/BILL</code>",
+              "아이폰·아이패드 인앱결제(무료 체험 자동 갱신 다수)",
+              "아이폰 ‘설정’ → 상단 이름 → ‘구독’에서 취소"
+            ],
+            [
+              "<code>GOOGLE *...</code>",
+              "안드로이드·구글 플레이 결제",
+              "Google Play → 오른쪽 위 아이콘 → ‘결제 및 정기 결제’ → ‘정기 결제’에서 해지"
+            ],
+            [
+              "낯선 영어 회사명·URL(예: <code>PDF-...</code>)",
+              "해외 사이트 직접 계약(100엔 체험, PDF 변환 사이트 등 자동 갱신)",
+              "이메일 받은편지함에서 회사명 검색 후 해지. 안 멈추면 카드사·소비생활센터 상담"
+            ],
+            [
+              "1회성 고액 결제 / 해외 가맹점",
+              "구독이 아니라 카드 번호 유출에 의한 <strong>부정 사용</strong> 가능성",
+              "즉시 카드사에 연락해 이용 정지·재발급·보상 접수"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "앱을 스마트폰에서 지우기만 해서는 결제가 멈추지 않습니다. 이메일함에서 영어 회사명을 검색하면 처음 가입 확인 메일이 나오는 경우가 많습니다."
+        }
+      ]
+    },
+    {
+      "heading": "해지가 안 될 때 쓰는 영어 메일과 상담처",
+      "blocks": [
+        {
+          "t": "quote",
+          "label": "영어 해지 메일 예문",
+          "text": "Subject: Cancellation Request - [가입 이메일]<br><br>Hello,<br>Please cancel my subscription immediately and stop any future recurring charges.<br>Account Email: [가입 이메일]<br>Last 4 digits of card: [카드 번호 뒤 4자리]<br>Please send a confirmation email once this is processed.<br>Thank you."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "<strong>카드사 고객센터 연락</strong>: 앱이나 카드 뒷면 번호로 전화해 ‘알지 못하는 해외 정기 결제를 막고 싶다’고 전달합니다.",
+            "<strong>소비자 핫라인 188</strong>: 일본 전국 어디서나 가까운 소비생활센터로 연결되어 해외 사이트 대응을 상담할 수 있습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "같은 피해를 막는 다음 한 수",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>온라인 결제 전용 서브 카드 분리하기</strong>: 결제 즉시 알림이 오고 앱에서 ‘해외 이용·온라인 결제’를 원터치로 잠글 수 있는 카드(예: 미쓰이스미토모 카드 NL의 Vpass 앱)를 인터넷 전용으로 써 두면 월세·통신비 카드까지 정지할 필요가 없습니다."
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "신용카드 부정 사용·피싱: 알아차렸을 때 가장 먼저 할 일",
+              "href": "/ko/kurashi/card-fraud/"
+            },
+            {
+              "text": "일본 국민생활센터: 해외 사업자 구독 계약 주의(일본어)",
+              "href": "https://www.kokusen.go.jp/news/data/n-20250422_2.html"
+            },
+            {
+              "text": "정부 홍보 온라인: 소비자 핫라인 188(일본어)",
+              "href": "https://www.gov-online.go.jp/article/201807/entry-8222.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "출처: 일본 국민생활센터, 일본 정부 홍보 온라인(소비자 핫라인 188). 확인일: 2026-11-28."
+        }
+      ]
+    }
+  ]
+}

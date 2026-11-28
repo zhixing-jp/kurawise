@@ -5,6 +5,7 @@ import Base from '../../../layouts/Base.astro';
 import rescueIndex from '../../../../public/data/rescue/index.json';
 import config from '../../../../public/config.json';
 import { readFile } from 'node:fs/promises';
+import rescueArticles from '../../../../public/data/rescue/articles/index.json';
 
 export async function getStaticPaths() {
   const SUPPORTED_LANGS = ['zh', 'zh-TW', 'en', 'vi', 'ko', 'ja'];
@@ -74,6 +75,9 @@ const shadowingLabels: Record<string, { title: string; body: string }> = {
   ja:     { title: 'シャドーイング練習', body: '🎧 連続再生、3秒待って復唱、5秒待って復唱——相手のセリフも自分のセリフも、両方口に出して練習できます。' }
 };
 const shadowing = shadowingLabels[lang] || shadowingLabels.zh;
+// 困ったときの読みもの（2026-11-28）：場面の会話集の上に、記事の一覧を出す（訳のある言語だけ）
+const articles = (rescueArticles as any).articles.filter((x: any) => x.langs.includes(lang));
+const articleHead: Record<string, string> = { ja: '困ったときに読む', zh: '遇到问题时看这里', 'zh-TW': '遇到問題時看這裡', en: 'When things go wrong', vi: 'Khi gặp sự cố', ko: '곤란할 때 읽기' };
 ---
 
 <Base title={title} description={description} rescueCss={true} skipReadTracking={true}>
@@ -108,6 +112,21 @@ const shadowing = shadowingLabels[lang] || shadowingLabels.zh;
     </div>
     <a href="/about/" class="banner-about-link">{aboutLinkLabel}</a>
   </div>
+
+{articles.length > 0 && (
+  <section class="cblock rescue-articles">
+    <h2 class="cblock-head"><span aria-hidden="true">📖</span>{articleHead[lang] || articleHead.ja}</h2>
+    <div class="ios-list">
+      {articles.map((x: any) => (
+        <a class="ios-row ios-tone--blue" href={`/${lang}${x.url}`}>
+          <span class="ios-ico" aria-hidden="true">{x.icon}</span>
+          <span class="ios-text"><span class="ios-title">{x[`title_${lang}`]}</span><span class="ios-sub">{x[`sub_${lang}`]}</span></span>
+          <span class="ios-chev" aria-hidden="true">›</span>
+        </a>
+      ))}
+    </div>
+  </section>
+)}
 
 {(() => {
   const categories = [

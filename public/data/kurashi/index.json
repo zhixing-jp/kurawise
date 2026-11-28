@@ -217,6 +217,33 @@
       "sub_ko": "처음 5단계·보상 조건·흔한 수법·예방법"
     },
     {
+      "id": "card-unknown-charge",
+      "langs": [
+        "zh",
+        "zh-TW",
+        "en",
+        "vi",
+        "ko",
+        "ja"
+      ],
+      "group": "card",
+      "icon": "🔎",
+      "url": "/kurashi/card-unknown-charge/",
+      "updated": "2026-11-28",
+      "title_ja": "クレカに身に覚えのない請求が来たときの止め方",
+      "sub_ja": "明細の表記で正体を見分ける・解約メールの文例・止まらないときの連絡先",
+      "title_zh": "信用卡出现不明扣款怎么停？",
+      "sub_zh": "从账单写法判断来源・英文解约邮件范例・停不下来时找谁",
+      "title_zh-TW": "信用卡出現不明扣款怎麼停？",
+      "sub_zh-TW": "從帳單寫法判斷來源・英文解約郵件範例・停不下來時找誰",
+      "title_en": "How to Stop an Unknown Charge on Your Japanese Credit Card",
+      "sub_en": "Identify the charge from your statement · cancellation email · who to contact if it won’t stop",
+      "title_vi": "Cách chặn khoản trừ tiền lạ trên thẻ tín dụng Nhật",
+      "sub_vi": "Nhận diện khoản trừ qua sao kê · mẫu email hủy · liên hệ ai khi không dừng được",
+      "title_ko": "신용카드에 모르는 청구가 찍혔을 때 막는 법",
+      "sub_ko": "명세서 표기로 정체 파악·해지 메일 예문·안 멈출 때 연락처"
+    },
+    {
       "id": "tax-free-refund-2026",
       "langs": [
         "zh",

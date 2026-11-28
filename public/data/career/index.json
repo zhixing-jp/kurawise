@@ -277,6 +277,35 @@
       "description_ko": "정부는 2027년부터 국민건강보험·국민연금 미납을 비자(재류자격) 갱신·변경 심사에 활용합니다. 일정, 미납이 되기 쉬운 사람, 미납이 있을 때 분할·면제를 상담하는 순서를 정리했습니다."
     },
     {
+      "id": "resignation-company-reason",
+      "group": "visa",
+      "updated": "2026-11-28",
+      "url": "/career/resignation-company-reason/",
+      "situations": [
+        "change"
+      ],
+      "langs": [
+        "zh",
+        "zh-TW",
+        "en",
+        "vi",
+        "ko",
+        "ja"
+      ],
+      "title": "公司劝退却让我签「自己都合」怎么办？",
+      "description": "明明是公司要求离职或合同到期，人事却递来写着「一身上の都合（个人原因）」的辞职信让签字怎么办？怎么拒绝和带回家看、对失业保险和签证续签的影响、留证据方法，以及离职后14天内入管申报。",
+      "title_ja": "会社都合なのに「自己都合」と書かされそうなときの対処法",
+      "description_ja": "退職勧奨や契約終了なのに、人事から「一身上の都合（自己都合）」の退職届にサインを求められたときの断り方・持ち帰り方。失業保険やビザ更新への影響、証拠の残し方、退職後14日以内の入管届出とマイナ保険証時代の返却ルールをまとめました。",
+      "title_zh-TW": "公司勸退卻讓我簽「自己都合」怎麼辦？",
+      "description_zh-TW": "明明是公司要求離職或合約到期，人事卻遞來寫著「一身上の都合（個人原因）」的辭職信讓簽字怎麼辦？怎麼拒絕和帶回家看、對失業保險和簽證續簽的影響、留證據方法，以及離職後14天內入管申報。",
+      "title_en": "Company Asked You to Leave, Now Wants You to Sign “Personal Reasons”? What to Do",
+      "description_en": "Your Japanese employer asked you to leave, yet HR hands you a resignation form saying “personal reasons” (自己都合). How to refuse politely and take it home, how it affects unemployment benefits and visa renewal, and 14-day immigration deadlines.",
+      "title_vi": "Công ty cho nghỉ nhưng bắt ký “lý do cá nhân”: Cách từ chối và giữ quyền lợi",
+      "description_vi": "Công ty yêu cầu nghỉ việc nhưng nhân sự lại đưa giấy ghi “lý do cá nhân” (一身上の都合) bắt ký? Cách từ chối khéo để mang về xem, ảnh hưởng đến trợ cấp thất nghiệp và gia hạn visa, cùng hạn 14 ngày khai báo cục xuất nhập cảnh.",
+      "title_ko": "회사 사정인데 ‘개인 사정(자기 사정)’으로 서명하라고 할 때 대처법",
+      "description_ko": "회사 권고사직·계약 종료인데 인사팀이 ‘일신상의 사정(자기 사정)’ 퇴직계 서명을 요구할 때 정중히 거절하고 가져오는 법, 실업급여·비자 영향, 증거 남기기, 퇴사 후 14일 이내 입관 신고를 정리했습니다."
+    },
+    {
       "id": "year-end-adjustment-2026",
       "group": "onboard",
       "updated": "2026-11-05",

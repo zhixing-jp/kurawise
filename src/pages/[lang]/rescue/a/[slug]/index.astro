@@ -1,0 +1,46 @@
+---
+// 日常会話（日常日本語）の読みもの記事（2026-11-28）：/{lang}/rescue/a/{id}/
+// 記事の一覧は public/data/rescue/articles/index.json（langs にある言語だけページを作る）。
+// 本文は public/data/rescue/articles/{id}.json（CareerBlocks の形）。場面（[scene]）の会話集とは別の、困ったときの読みもの。
+import Base from '../../../../../layouts/Base.astro';
+import CareerBlocks from '../../../../../components/CareerBlocks.astro';
+import { SECTION_NAMES } from '../../../../../data/sectionNames';
+import { readFileSync, existsSync } from 'node:fs';
+
+export function getStaticPaths() {
+  const idx = JSON.parse(readFileSync('public/data/rescue/articles/index.json', 'utf-8'));
+  const out: any[] = [];
+  for (const a of idx.articles) {
+    const f = `public/data/rescue/articles/${a.id}.json`;
+    if (!existsSync(f)) continue;
+    const d = JSON.parse(readFileSync(f, 'utf-8'));
+    for (const lang of a.langs) if (d[`sections_${lang}`]) out.push({ params: { lang, slug: a.id }, props: { lang, a, d } });
+  }
+  return out;
+}
+const { lang, a, d } = Astro.props as any;
+const title: string = d[`title_${lang}`];
+const desc: string = d[`description_${lang}`];
+const sections: any[] = d[`sections_${lang}`];
+const name = (SECTION_NAMES.rescue as Record<string, string>)[lang] || SECTION_NAMES.rescue.ja;
+const CHECKED: Record<string, string> = { ja: '確認日', zh: '确认日', 'zh-TW': '確認日', en: 'Checked', vi: 'Ngày kiểm tra', ko: '확인일' };
+const sep = ['en', 'vi', 'ko'].includes(lang) ? ': ' : '：';
+const alternates = [
+  ...a.langs.map((l: string) => ({ hreflang: l === 'zh' ? 'zh-CN' : l, href: `https://kurawise.com/${l}${a.url}` })),
+  { hreflang: 'x-default', href: `https://kurawise.com/${a.langs.includes('ja') ? 'ja' : a.langs[0]}${a.url}` }
+];
+---
+<Base title={`${title} | Kurawise`} description={desc} articleCss={true} alternates={alternates}
+  breadcrumbs={[{ name, url: `https://kurawise.com/${lang}/rescue/` }, { name: title }]}>
+  <nav class="career-breadcrumb" aria-label="breadcrumb">
+    <a href={`/${lang}/rescue/`}>{name}</a>
+    <span aria-hidden="true">›</span>
+    <span aria-current="page">{title}</span>
+  </nav>
+  <div class="career-article-page">
+    <h1 class="career-article-title">{title}</h1>
+    <p class="career-article-checked">{CHECKED[lang] || CHECKED.en}{sep}{d.checked}</p>
+    <CareerBlocks sections={sections} lang={lang} />
+  </div>
+  <div data-pagefind-body style="display:none">{title} {desc}</div>
+</Base>

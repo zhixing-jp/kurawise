@@ -1,0 +1,662 @@
+{
+  "title_ja": "会社都合なのに「自己都合」と書かされそうなときの対処法",
+  "description_ja": "退職勧奨や契約終了なのに、人事から「一身上の都合（自己都合）」の退職届にサインを求められたときの断り方・持ち帰り方。失業保険やビザ更新への影響、証拠の残し方、退職後14日以内の入管届出とマイナ保険証時代の返却ルールをまとめました。",
+  "checked_ja": "内容の確認日：2026年11月28日",
+  "sections_ja": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "会社から「今月末で契約終了にしてほしい」「会社として厳しいので辞めてもらえないか」と言われたのに、最終出社日に人事から渡された紙には「一身上の都合により退職します」と書かれている。その場でサインしていいのか迷う場面です。"
+        },
+        {
+          "t": "lead",
+          "label": "結論",
+          "text": "<strong>納得できない退職届や退職合意書に、その場でサインする義務はありません。</strong>「一度持ち帰って確認します」と言ってかまいません。会社から辞めるよう求められたのに「自己都合」にされると、<strong>失業保険や次のビザ更新の説明で不利になる</strong>ことがあります。"
+        }
+      ]
+    },
+    {
+      "heading": "一、「会社都合」と「自己都合」で変わること",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "項目",
+            "会社都合（解雇・退職勧奨など）",
+            "自己都合（一身上の都合）"
+          ],
+          "rows": [
+            [
+              "失業保険をもらい始める時期",
+              "待機期間（7日）のあと、すぐ給付手続きが進む",
+              "原則として給付制限期間があり、もらえるまで時間がかかる"
+            ],
+            [
+              "失業保険をもらえる日数",
+              "加入期間や年齢によって長くなりやすい",
+              "会社都合より短くなることが多い"
+            ],
+            [
+              "次のビザ更新での説明",
+              "「会社の経営事情・契約終了」として客観的に説明しやすい",
+              "「なぜ短期で辞めたのか」を自分で説明する場面が増える"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "「退職合意書」を渡された場合も、中に「自己都合扱い」「今後一切の請求をしない（清算条項）」「同業他社への転職禁止」が入っていないか確認してから判断してください。"
+        }
+      ]
+    },
+    {
+      "heading": "二、角を立てずに持ち帰る日本語と、証拠の残し方",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>その場でサインを断って持ち帰るとき</strong><br>「内容が難しい日本語なので、すぐには判断できません。一度家に持ち帰って確認してからお返事します。」",
+            "<strong>『一身上の都合』へのサインを断るとき</strong><br>「退職の理由が私の希望ではなく会社からの打診だったので、『一身上の都合』の書類にはサインできません。」"
+          ]
+        },
+        {
+          "t": "ol",
+          "items": [
+            "<strong>やり取りの記録を残す</strong>：口頭で「辞めてほしい」と言われた日・相手・内容をメモし、可能ならメールで「本日お話いただいた〇月〇日での退職勧奨について、条件を書面でいただけますか」と確認しておきます。",
+            "<strong>窓口に相談する</strong>：困ったときは、最寄りの労働基準監督署（総合労働相談コーナー）やハローワークへ相談できます。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "三、退職後14日以内の手続き（ビザ・保険）",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>入管への「所属機関に関する届出」（退職日から14日以内）</strong>：就労ビザの人は必ず提出が必要です。出入国在留管理庁の電子届出システムからオンラインでも出せます。",
+            "<strong>国民健康保険・国民年金への切り替え（退職日の翌日から14日以内）</strong>：次の会社まで1日でも間が空く場合は市区町村の窓口へ。",
+            "<strong>保険証の返却ルール（2025年12月2日以降の退職）</strong>：従来のプラスチックの健康保険証は返却不要になっています。会社から<strong>「資格確認書」</strong>を受け取っていた場合のみ返却してください。"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "健康保険・年金の未納がビザの更新に響く（2027年〜）",
+              "href": "/ja/career/insurance-arrears-visa/"
+            },
+            {
+              "text": "出入国在留管理庁：電子届出システムポータル",
+              "href": "https://www.moj.go.jp/isa/applications/online/i-ens_index.html"
+            },
+            {
+              "text": "出入国在留管理庁：所属機関等に関する届出Q&A",
+              "href": "https://www.moj.go.jp/isa/applications/procedures/shozokunikansuru_00001.html"
+            },
+            {
+              "text": "協会けんぽ：健康保険証等の返却について",
+              "href": "https://www.kyoukaikenpo.or.jp/shibu/ishikawa/public_relations/010/index.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "出典：出入国在留管理庁「所属機関等に関する届出Q&A」「電子届出システム」、協会けんぽ「健康保険証等の返却について」。確認日：2026-11-28。"
+        }
+      ]
+    }
+  ],
+  "title": "公司劝退却让我签「自己都合」怎么办？",
+  "description": "明明是公司要求离职或合同到期，人事却递来写着「一身上の都合（个人原因）」的辞职信让签字怎么办？怎么拒绝和带回家看、对失业保险和签证续签的影响、留证据方法，以及离职后14天内入管申报。",
+  "checked": "内容确认日期：2026年11月28日",
+  "sections": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "公司口头通知“这个月底合同结束”或“公司经营困难希望你离职”，可最后一天上班时，人事递来的文件上却写着「一身上の都合により退職します」（因个人原因辞职）。这种时候能不能直接签字？"
+        },
+        {
+          "t": "lead",
+          "label": "结论",
+          "text": "<strong>不认同的辞职信或离职协议，没有义务当场签字。</strong>完全可以说“带回去确认一下”。明明是公司原因却被写成“自己都合”，会直接影响<strong>失业保险的领取时间和天数，以及下次续签时的解释</strong>。"
+        }
+      ]
+    },
+    {
+      "heading": "一、「会社都合」和「自己都合」差在哪里？",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "项目",
+            "会社都合（公司原因・劝退等）",
+            "自己都合（个人原因）"
+          ],
+          "rows": [
+            [
+              "失业保险开始领的时间",
+              "过7天等待期后即可进入发放流程",
+              "原则上有给付限制期，要等较久才能领"
+            ],
+            [
+              "失业保险能领的天数",
+              "根据参保年数和年龄，通常更长",
+              "通常比公司原因更短"
+            ],
+            [
+              "下次续签签证的说明",
+              "客观属于公司经营或终止雇佣，容易说明",
+              "容易被问“为什么短期自己辞职”，需要自证理由"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "如果拿到的是「退職合意書」，也要看清里面有没有写“按个人原因处理”“今后不再追讨（清算条款）”或“禁止跳槽到同行”等限制。"
+        }
+      ]
+    },
+    {
+      "heading": "二、不伤和气带回去看的日语，和留证据方法",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>想先带回家看再决定</strong><br>「内容が難しい日本語なので、すぐには判断できません。一度家に持ち帰って確認してからお返事します。」",
+            "<strong>拒绝签“个人原因（一身上の都合）”</strong><br>「退職の理由が私の希望ではなく会社からの打診だったので、『一身上の都合』の書類にはサインできません。」"
+          ]
+        },
+        {
+          "t": "ol",
+          "items": [
+            "<strong>留下书面记录</strong>：记下口头被劝退的日期、谈话对象和内容，最好发邮件确认：“关于今天沟通的〇月〇日离职事宜，能否提供书面条件？”",
+            "<strong>向官方窗口求助</strong>：遇到施压可带证据咨询当地劳动基准监督署（综合劳动咨询窗口）或 Hello Work。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "三、离职后14天内的手续（签证・保险）",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>向入管提交「所属機関に関する届出」（离职起14天内）</strong>：拿工作签证必须申报，可通过入管电子申报系统在线办理。",
+            "<strong>切换国民健康保险与国民年金（离职次日起14天内）</strong>：只要离职到入职新公司间哪怕空一天，都要去市区町村窗口办理。",
+            "<strong>保险证交回规则（2025年12月2日后离职）</strong>：旧塑料健康保险证已不需要寄回；只有公司发过<strong>「資格確認書」</strong>时才需要退还。"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "健康保险・年金未缴，会影响签证更新（2027年起）",
+              "href": "/zh/career/insurance-arrears-visa/"
+            },
+            {
+              "text": "出入国在留管理厅：电子申报系统（日语）",
+              "href": "https://www.moj.go.jp/isa/applications/online/i-ens_index.html"
+            },
+            {
+              "text": "出入国在留管理厅：所属机构申报Q&A（日语）",
+              "href": "https://www.moj.go.jp/isa/applications/procedures/shozokunikansuru_00001.html"
+            },
+            {
+              "text": "协会けんぽ：保险证退还规则（日语）",
+              "href": "https://www.kyoukaikenpo.or.jp/shibu/ishikawa/public_relations/010/index.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "出处：出入国在留管理厅《所属機関等に関する届出Q&A》《电子申报系统》、全国健康保险协会（協会けんぽ）。确认日：2026-11-28。"
+        }
+      ]
+    }
+  ],
+  "title_zh-TW": "公司勸退卻讓我簽「自己都合」怎麼辦？",
+  "description_zh-TW": "明明是公司要求離職或合約到期，人事卻遞來寫著「一身上の都合（個人原因）」的辭職信讓簽字怎麼辦？怎麼拒絕和帶回家看、對失業保險和簽證續簽的影響、留證據方法，以及離職後14天內入管申報。",
+  "checked_zh-TW": "內容確認日期：2026年11月28日",
+  "sections_zh-TW": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "公司口頭通知「這個月底合約結束」或「公司經營困難希望你離職」，可最後一天上班時，人事遞來的檔案上卻寫著「一身上の都合により退職します」（因個人原因辭職）。這種時候能不能直接簽字？"
+        },
+        {
+          "t": "lead",
+          "label": "結論",
+          "text": "<strong>不認同的辭職信或離職協議，沒有義務當場簽字。</strong>完全可以說「帶回去確認一下」。明明是公司原因卻被寫成「自己都合」，會直接影響<strong>失業保險的領取時間和天數，以及下次續簽時的解釋</strong>。"
+        }
+      ]
+    },
+    {
+      "heading": "一、「会社都合」和「自己都合」差在哪裡？",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "項目",
+            "会社都合（公司原因・勸退等）",
+            "自己都合（個人原因）"
+          ],
+          "rows": [
+            [
+              "失業保險開始領的時間",
+              "過7天等待期後即可進入發放流程",
+              "原則上有給付限制期，要等較久才能領"
+            ],
+            [
+              "失業保險能領的天數",
+              "根據參保年數和年齡，通常更長",
+              "通常比公司原因更短"
+            ],
+            [
+              "下次續簽簽證的說明",
+              "客觀屬於公司經營或終止僱用，容易說明",
+              "容易被問「為什麼短期自己辭職」，需要自證理由"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "如果拿到的是「退職合意書」，也要看清裡面有沒有寫「按個人原因處理」「今後不再追討（清算條款）」或「禁止跳槽到同行」等限制。"
+        }
+      ]
+    },
+    {
+      "heading": "二、不傷和氣帶回去看的日語，和留證據方法",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>想先帶回家看再決定</strong><br>「内容が難しい日本語なので、すぐには判断できません。一度家に持ち帰って確認してからお返事します。」",
+            "<strong>拒絕簽「個人原因（一身上の都合）」</strong><br>「退職の理由が私の希望ではなく会社からの打診だったので、『一身上の都合』の書類にはサインできません。」"
+          ]
+        },
+        {
+          "t": "ol",
+          "items": [
+            "<strong>留下書面記錄</strong>：記下口頭被勸退的日期、談話對象和內容，最好發郵件確認：「關於今天溝通的〇月〇日離職事宜，能否提供書面條件？」",
+            "<strong>向官方窗口求助</strong>：遇到施壓可帶證據諮詢當地勞動基準監督署（綜合勞動諮詢窗口）或 Hello Work。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "三、離職後14天內的手續（簽證・保險）",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>向入管提交「所属機関に関する届出」（離職起14天內）</strong>：拿工作簽證必須申報，可透過入管電子申報系統線上辦理。",
+            "<strong>切換國民健康保險與國民年金（離職次日起14天內）</strong>：只要離職到入職新公司間哪怕空一天，都要去市區町村窗口辦理。",
+            "<strong>保險證交回規則（2025年12月2日後離職）</strong>：舊塑膠健康保險證已不需要寄回；只有公司發過<strong>「資格確認書」</strong>時才需要退還。"
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "健康保險・年金未繳，會影響簽證更新（2027年起）",
+              "href": "/zh-TW/career/insurance-arrears-visa/"
+            },
+            {
+              "text": "出入國在留管理廳：電子申報系統（日語）",
+              "href": "https://www.moj.go.jp/isa/applications/online/i-ens_index.html"
+            },
+            {
+              "text": "出入國在留管理廳：所屬機構申報Q&A（日語）",
+              "href": "https://www.moj.go.jp/isa/applications/procedures/shozokunikansuru_00001.html"
+            },
+            {
+              "text": "協會けんぽ：保險證退還規則（日語）",
+              "href": "https://www.kyoukaikenpo.or.jp/shibu/ishikawa/public_relations/010/index.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "出處：出入國在留管理廳《所属機関等に関する届出Q&A》《電子申報系統》、全國健康保險協會（協會けんぽ）。確認日：2026-11-28。"
+        }
+      ]
+    }
+  ],
+  "title_en": "Company Asked You to Leave, Now Wants You to Sign “Personal Reasons”? What to Do",
+  "description_en": "Your Japanese employer asked you to leave, yet HR hands you a resignation form saying “personal reasons” (自己都合). How to refuse politely and take it home, how it affects unemployment benefits and visa renewal, and 14-day immigration deadlines.",
+  "checked_en": "Content checked: November 28, 2026",
+  "sections_en": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Your company told you to leave or not renew your contract, yet on your last day HR hands you a paper reading “Resigning for personal reasons” (一身上の都合). Should you sign it just to finish smoothly?"
+        },
+        {
+          "t": "lead",
+          "label": "Bottom line",
+          "text": "<strong>You have no legal obligation to sign a resignation form or separation agreement on the spot.</strong> Ask to take it home and review it. Signing “personal reasons” when the company initiated it can hurt your <strong>unemployment benefits and visa renewal explanation</strong>."
+        }
+      ]
+    },
+    {
+      "heading": "1. Company reasons vs. personal reasons",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Item",
+            "Company reasons (会社都合)",
+            "Personal reasons (自己都合)"
+          ],
+          "rows": [
+            [
+              "When unemployment benefits start",
+              "Proceeds right after the 7-day waiting period",
+              "Usually includes a restriction period before payments begin"
+            ],
+            [
+              "Benefit duration",
+              "Often longer depending on age and tenure",
+              "Usually shorter than company reasons"
+            ],
+            [
+              "Visa renewal explanation",
+              "Easy to explain objectively as company circumstances",
+              "More likely to require explaining why you quit"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "If handed a Separation Agreement (退職合意書), check for “personal reasons” wording, “no further claims” clauses, or broad non-compete restrictions before signing."
+        }
+      ]
+    },
+    {
+      "heading": "2. How to take it home politely & keep evidence",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Ask to take the papers home</strong><br>「内容が難しい日本語なので、すぐには判断できません。一度家に持ち帰って確認してからお返事します。」",
+            "<strong>Refuse signing “personal reasons”</strong><br>「退職の理由が私の希望ではなく会社からの打診だったので、『一身上の都合』の書類にはサインできません。」"
+          ]
+        },
+        {
+          "t": "ol",
+          "items": [
+            "<strong>Keep a written record</strong>: Note the date and who asked you to leave, and send a polite email asking for the proposed terms in writing.",
+            "<strong>Consult official centers</strong>: Bring your notes to the local Labor Standards Inspection Office or Hello Work."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. 14-day deadlines after leaving",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Immigration notification (within 14 days)</strong>: Work-visa holders must file via the Immigration Services Agency online portal.",
+            "<strong>National Health Insurance & Pension (within 14 days)</strong>: Switch at city hall if there is even a 1-day gap before your next job.",
+            "<strong>Insurance card return (on/after Dec 2, 2025)</strong>: Old plastic health insurance cards no longer need to be returned; return only a <strong>Shikaku Kakuninsho (資格確認書)</strong> if issued."
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "Unpaid Health Insurance or Pension Can Affect Your Visa Renewal (from 2027)",
+              "href": "/en/career/insurance-arrears-visa/"
+            },
+            {
+              "text": "Immigration Services Agency: Online Portal (Japanese)",
+              "href": "https://www.moj.go.jp/isa/applications/online/i-ens_index.html"
+            },
+            {
+              "text": "Immigration Services Agency: Notification FAQ (Japanese)",
+              "href": "https://www.moj.go.jp/isa/applications/procedures/shozokunikansuru_00001.html"
+            },
+            {
+              "text": "Kyokai Kenpo: Returning Insurance Cards (Japanese)",
+              "href": "https://www.kyoukaikenpo.or.jp/shibu/ishikawa/public_relations/010/index.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Sources: Immigration Services Agency, Kyokai Kenpo. Checked: 2026-11-28."
+        }
+      ]
+    }
+  ],
+  "title_vi": "Công ty cho nghỉ nhưng bắt ký “lý do cá nhân”: Cách từ chối và giữ quyền lợi",
+  "description_vi": "Công ty yêu cầu nghỉ việc nhưng nhân sự lại đưa giấy ghi “lý do cá nhân” (一身上の都合) bắt ký? Cách từ chối khéo để mang về xem, ảnh hưởng đến trợ cấp thất nghiệp và gia hạn visa, cùng hạn 14 ngày khai báo cục xuất nhập cảnh.",
+  "checked_vi": "Ngày kiểm tra nội dung: 28/11/2026",
+  "sections_vi": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Công ty báo hết tháng này kết thúc hợp đồng hoặc khuyên bạn nghỉ, nhưng ngày cuối cùng nhân sự lại đưa giấy ghi “nghỉ vì lý do cá nhân” (一身上の都合) bảo ký. Có nên ký ngay cho xong không?"
+        },
+        {
+          "t": "lead",
+          "label": "Kết luận",
+          "text": "<strong>Bạn không bắt buộc phải ký đơn xin nghỉ hay thỏa thuận nghỉ việc ngay tại chỗ.</strong> Bạn hoàn toàn có thể nói “xin mang về xem lại”. Ký thành “lý do cá nhân” khi thực tế do công ty sẽ làm bạn thiệt về <strong>trợ cấp thất nghiệp và giải trình gia hạn visa</strong>."
+        }
+      ]
+    },
+    {
+      "heading": "1. Khác biệt giữa “do công ty” và “do cá nhân”",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Mục",
+            "Do công ty (会社都合)",
+            "Do cá nhân (自己都合)"
+          ],
+          "rows": [
+            [
+              "Thời điểm nhận trợ cấp thất nghiệp",
+              "Sau 7 ngày chờ là tiến hành chi trả ngay",
+              "Thường bị hạn chế thời gian chờ lâu hơn mới được nhận"
+            ],
+            [
+              "Số ngày được nhận",
+              "Thường dài hơn tùy độ tuổi và thâm niên",
+              "Thường ngắn hơn"
+            ],
+            [
+              "Giải trình khi gia hạn visa",
+              "Dễ giải thích khách quan là do hoàn cảnh công ty",
+              "Dễ bị hỏi lý do tự ý nghỉ sớm"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Nếu là Thỏa thuận nghỉ việc (退職合意書), hãy kiểm tra kỹ xem có ghi “tính là tự nghỉ”, “không khiếu nại về sau” hay “cấm sang công ty cùng ngành” không."
+        }
+      ]
+    },
+    {
+      "heading": "2. Câu tiếng Nhật từ chối khéo & giữ bằng chứng",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Xin mang về nhà xem kỹ</strong><br>「内容が難しい日本語なので、すぐには判断できません。一度家に持ち帰って確認してからお返事します。」",
+            "<strong>Từ chối ký mục “lý do cá nhân”</strong><br>「退職の理由が私の希望ではなく会社からの打診だったので、『一身上の都合』の書類にはサインできません。」"
+          ]
+        },
+        {
+          "t": "ol",
+          "items": [
+            "<strong>Lưu bằng chứng</strong>: Ghi lại ngày giờ và gửi email xác nhận lại nội dung công ty đã đề nghị nghỉ việc.",
+            "<strong>Hỏi cơ quan chức năng</strong>: Mang tài liệu tới Phòng Thanh tra Tiêu chuẩn Lao động hoặc Hello Work gần nhất."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. Thủ tục trong 14 ngày sau khi nghỉ",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Khai báo cục xuất nhập cảnh (trong 14 ngày)</strong>: Có thể nộp trực tuyến qua cổng điện tử của Cục Quản lý Xuất nhập cảnh.",
+            "<strong>Chuyển bảo hiểm quốc dân & lương hưu (trong 14 ngày)</strong>: Ra ủy ban nếu có khoảng trống giữa hai công việc.",
+            "<strong>Trả thẻ bảo hiểm (nghỉ từ 2/12/2025)</strong>: Không cần trả thẻ nhựa cũ; chỉ trả nếu được cấp <strong>giấy xác nhận tư cách (資格確認書)</strong>."
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "Nợ phí bảo hiểm, lương hưu ảnh hưởng gia hạn visa (từ 2027)",
+              "href": "/vi/career/insurance-arrears-visa/"
+            },
+            {
+              "text": "Cục Xuất nhập cảnh: Cổng khai báo trực tuyến (tiếng Nhật)",
+              "href": "https://www.moj.go.jp/isa/applications/online/i-ens_index.html"
+            },
+            {
+              "text": "Cục Xuất nhập cảnh: Hỏi đáp khai báo (tiếng Nhật)",
+              "href": "https://www.moj.go.jp/isa/applications/procedures/shozokunikansuru_00001.html"
+            },
+            {
+              "text": "Kyokai Kenpo: Quy định trả thẻ bảo hiểm (tiếng Nhật)",
+              "href": "https://www.kyoukaikenpo.or.jp/shibu/ishikawa/public_relations/010/index.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Nguồn: Cục Quản lý Xuất nhập cảnh Nhật Bản, Kyokai Kenpo. Ngày kiểm tra: 2026-11-28."
+        }
+      ]
+    }
+  ],
+  "title_ko": "회사 사정인데 ‘개인 사정(자기 사정)’으로 서명하라고 할 때 대처법",
+  "description_ko": "회사 권고사직·계약 종료인데 인사팀이 ‘일신상의 사정(자기 사정)’ 퇴직계 서명을 요구할 때 정중히 거절하고 가져오는 법, 실업급여·비자 영향, 증거 남기기, 퇴사 후 14일 이내 입관 신고를 정리했습니다.",
+  "checked_ko": "내용 확인일: 2026년 11월 28일",
+  "sections_ko": [
+    {
+      "heading": null,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "회사에서 계약 종료나 퇴직을 권유해 놓고, 마지막 출근 날 인사팀이 내민 서류에는 ‘일신상의 사정으로 퇴직합니다(一身上の都合)’라고 적혀 있습니다. 이대로 서명해도 될까요?"
+        },
+        {
+          "t": "lead",
+          "label": "결론",
+          "text": "<strong>납득할 수 없는 퇴직계나 퇴직합의서에 그 자리에서 서명할 의무는 없습니다.</strong> “집에 가져가서 확인하겠다”고 말해도 됩니다. 회사 사정인데 ‘자기 사정’으로 처리되면 <strong>실업급여와 다음 비자 갱신 설명에서 불리</strong>해질 수 있습니다."
+        }
+      ]
+    },
+    {
+      "heading": "1. ‘회사 사정’과 ‘자기 사정’의 차이",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "항목",
+            "회사 사정(会社都合)",
+            "자기 사정(自己都合)"
+          ],
+          "rows": [
+            [
+              "실업급여 수급 시작",
+              "대기기간(7일) 후 바로 지급 절차 진행",
+              "원칙적으로 급부 제한 기간이 있어 늦게 받음"
+            ],
+            [
+              "실업급여 수급 일수",
+              "가입 기간·연령에 따라 더 긴 경우가 많음",
+              "회사 사정보다 짧은 경우가 많음"
+            ],
+            [
+              "다음 비자 갱신 설명",
+              "회사 사정으로 객관적 설명이 쉬움",
+              "왜 단기에 그만뒀는지 직접 설명해야 함"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "‘퇴직합의서’를 받았다면 ‘자기 사정 처리’, ‘향후 일체 이의 제기 금지(청산 조항)’, ‘동종 업계 이직 금지’ 조항이 없는지 확인하세요."
+        }
+      ]
+    },
+    {
+      "heading": "2. 무리 없이 서류를 가져오는 일본어와 증거 남기기",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>서류를 집에 가져가서 보겠다고 할 때</strong><br>「内容が難しい日本語なので、すぐには判断できません。一度家に持ち帰って確認してからお返事します。」",
+            "<strong>‘일신상의 사정’ 서명을 거절할 때</strong><br>「退職の理由が私の希望ではなく会社からの打診だったので、『一身上の都合』の書類にはサインできません。」"
+          ]
+        },
+        {
+          "t": "ol",
+          "items": [
+            "<strong>기록 남기기</strong>: 구두 권유 날짜·상대·내용을 메모하고 가능하면 이메일로 조건 서면화를 요청합니다.",
+            "<strong>공식 창구 상담</strong>: 노동기준감독서(종합노동상담코너)나 헬로워크에 상담할 수 있습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. 퇴사 후 14일 이내 수속(비자·보험)",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>입관 ‘소속기관에 관한 신고’(퇴사일로부터 14일 이내)</strong>: 출입국재류관리청 전자신고 시스템으로 온라인 제출 가능.",
+            "<strong>국민건강보험·국민연금 전환(퇴사 다음 날부터 14일 이내)</strong>: 다음 회사까지 하루라도 공백이 있으면 시구정촌 방문.",
+            "<strong>보험증 반납(2025년 12월 2일 이후 퇴사)</strong>: 기존 플라스틱 건강보험증은 반납 불필요, <strong>‘자격확인서’</strong>를 받은 경우만 반납합니다."
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "text": "건강보험·연금 미납이 비자 갱신에 영향(2027년부터)",
+              "href": "/ko/career/insurance-arrears-visa/"
+            },
+            {
+              "text": "출입국재류관리청: 전자신고 시스템(일본어)",
+              "href": "https://www.moj.go.jp/isa/applications/online/i-ens_index.html"
+            },
+            {
+              "text": "출입국재류관리청: 소속기관 신고 Q&A(일본어)",
+              "href": "https://www.moj.go.jp/isa/applications/procedures/shozokunikansuru_00001.html"
+            },
+            {
+              "text": "협회건포: 보험증 반납 안내(일본어)",
+              "href": "https://www.kyoukaikenpo.or.jp/shibu/ishikawa/public_relations/010/index.html"
+            }
+          ]
+        },
+        {
+          "t": "note",
+          "text": "출처: 출입국재류관리청, 협회건포(協会けんぽ). 확인일: 2026-11-28."
+        }
+      ]
+    }
+  ]
+}
