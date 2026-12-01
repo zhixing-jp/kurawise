@@ -79,7 +79,7 @@
             "<strong>取り込み元</strong>を選ぶ（iPhone、SD カード、フォルダなど）",
             "<strong>中身</strong>を確認する（すべて取り込むか、中身を見て選ぶ）",
             "<strong>保存先</strong>のフォルダを選ぶ（前回の保存先も選べます）",
-            "<strong>フォルダの分け方</strong>を選ぶ（年 / 月、年 / 月 / 日、地名付き）",
+            "<strong>フォルダの分け方</strong>を選ぶ（年 / 月、年 / 月 / 日、地名付き、撮影地ごと＝国 / 都道府県 / 市区町村）",
             "<strong>確認</strong>して開始。「試しに確認（ドライラン）」で、実際にはコピーせずに結果だけ見ることもできます"
           ]
         },
@@ -479,7 +479,7 @@
             "Choose the <strong>source</strong> (iPhone, SD card, folder, and so on)",
             "Review the <strong>contents</strong> (import everything, or browse and choose)",
             "Choose the <strong>destination</strong> folder (you can also pick the last one you used)",
-            "Choose the <strong>folder layout</strong> (Year / Month, Year / Month / Day, with place names)",
+            "Choose the <strong>folder layout</strong> (Year / Month, Year / Month / Day, with place names, or by place = Country / State / City)",
             "<strong>Review</strong> and start. With “Trial Run (Dry Run)”, you can see the result without copying anything"
           ]
         },
@@ -879,7 +879,7 @@
             "<strong>Quelle</strong> wählen (iPhone, SD-Karte, Ordner usw.)",
             "<strong>Inhalt</strong> prüfen (alles importieren oder ansehen und auswählen)",
             "<strong>Zielordner</strong> wählen (auch das zuletzt verwendete Ziel ist möglich)",
-            "<strong>Ordnerstruktur</strong> wählen (Jahr / Monat, Jahr / Monat / Tag, mit Ortsnamen)",
+            "<strong>Ordnerstruktur</strong> wählen (Jahr / Monat, Jahr / Monat / Tag, mit Ortsnamen oder nach Aufnahmeort = Land / Region / Stadt)",
             "<strong>Prüfen</strong> und starten. Mit dem „Probelauf“ sehen Sie das Ergebnis, ohne etwas zu kopieren"
           ]
         },
@@ -1279,7 +1279,7 @@
             "Choisissez la <strong>source</strong> (iPhone, carte SD, dossier, etc.)",
             "Vérifiez le <strong>contenu</strong> (tout importer, ou parcourir et choisir)",
             "Choisissez le dossier de <strong>destination</strong> (vous pouvez aussi reprendre le dernier utilisé)",
-            "Choisissez l’<strong>organisation des dossiers</strong> (Année / Mois, Année / Mois / Jour, avec noms de lieux)",
+            "Choisissez l’<strong>organisation des dossiers</strong> (Année / Mois, Année / Mois / Jour, avec noms de lieux ou par lieu = Pays / Région / Ville)",
             "<strong>Vérifiez</strong> et lancez. Avec « Essai (simulation) », vous voyez le résultat sans rien copier"
           ]
         },
@@ -1679,7 +1679,7 @@
             "<strong>가져올 위치</strong>를 선택합니다(iPhone, SD 카드, 폴더 등)",
             "<strong>내용</strong>을 확인합니다(모두 가져오거나, 내용을 보고 선택)",
             "<strong>저장 위치</strong> 폴더를 선택합니다(지난 저장 위치도 선택 가능)",
-            "<strong>폴더 나누는 방법</strong>을 선택합니다(연 / 월, 연 / 월 / 일, 지명 포함)",
+            "<strong>폴더 나누는 방법</strong>을 선택합니다(연 / 월, 연 / 월 / 일, 지명 포함, 촬영지별 = 국가 / 시도 / 시군구)",
             "<strong>확인</strong>하고 시작합니다. ‘시험 확인(드라이런)’으로 실제로 복사하지 않고 결과만 볼 수도 있습니다"
           ]
         },
@@ -2079,7 +2079,7 @@
             "选择<strong>来源</strong>（iPhone、SD 卡、文件夹等）",
             "确认<strong>内容</strong>（全部导入，或查看内容后选择）",
             "选择<strong>保存位置</strong>文件夹（也可选择上次的保存位置）",
-            "选择<strong>文件夹的划分方式</strong>（年 / 月、年 / 月 / 日、含地名）",
+            "选择<strong>文件夹的划分方式</strong>（年 / 月、年 / 月 / 日、含地名、按拍摄地＝国家 / 省 / 市）",
             "<strong>确认</strong>后开始。使用“试运行”，可以不实际复制、仅查看结果"
           ]
         },
@@ -2479,7 +2479,7 @@
             "選擇<strong>來源</strong>（iPhone、SD 卡、資料夾等）",
             "確認<strong>內容</strong>（全部匯入，或查看內容後選擇）",
             "選擇<strong>儲存位置</strong>資料夾（也可選擇上次的儲存位置）",
-            "選擇<strong>資料夾的劃分方式</strong>（年 / 月、年 / 月 / 日、含地名）",
+            "選擇<strong>資料夾的劃分方式</strong>（年 / 月、年 / 月 / 日、含地名、依拍攝地＝國家 / 省縣 / 市區）",
             "<strong>確認</strong>後開始。使用「試行」，可以不實際拷貝、僅查看結果"
           ]
         },

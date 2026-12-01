@@ -140,7 +140,7 @@
           "items": [
             "<strong>書き出し先</strong>：「書き出し先のフォルダを選ぶ」で、SSD などのフォルダを選びます。",
             "<strong>何を書き出すか</strong>：「まだ書き出していないものすべて」（おすすめ）、「期間を選ぶ」、「アルバムを選ぶ」から選びます。「両方｜写真だけ｜動画だけ」も選べます。",
-            "<strong>フォルダの分け方</strong>：年 / 月（おすすめ）、年 / 月 / 日、撮影場所の地名付き、アルバム名から選びます。",
+            "<strong>フォルダの分け方</strong>：年 / 月（おすすめ）、年 / 月 / 日、撮影場所の地名付き、撮影地ごと（国 / 都道府県 / 市区町村）、アルバム名から選びます。",
             "<strong>確認</strong>：件数・大きさ・書き出し先の空き・とばす件数を確かめて、「書き出しを始める」を押します。"
           ]
         },
@@ -501,7 +501,7 @@
           "items": [
             "<strong>Destination</strong>: tap “Choose Export Folder” and pick a folder on your SSD or elsewhere.",
             "<strong>What to export</strong>: everything not yet exported (recommended), a date range, or albums. You can also choose Both, Photos Only, or Videos Only.",
-            "<strong>Folder layout</strong>: Year / Month (recommended), Year / Month / Day, with place names, or by album.",
+            "<strong>Folder layout</strong>: Year / Month (recommended), Year / Month / Day, with place names, by place (Country / State / City), or by album.",
             "<strong>Review</strong>: check the count, size, free space at the destination, and items to skip, then tap “Start Export”."
           ]
         },
@@ -862,7 +862,7 @@
           "items": [
             "<strong>Exportziel</strong>: Tippen Sie auf „Exportordner wählen“ und wählen Sie einen Ordner, z. B. auf Ihrer SSD.",
             "<strong>Was exportiert wird</strong>: „Alles noch nicht Exportierte“ (empfohlen), „Zeitraum wählen“ oder „Alben auswählen“. Außerdem „Beide“, „Nur Fotos“ oder „Nur Videos“.",
-            "<strong>Ordnerstruktur</strong>: Jahr / Monat (empfohlen), Jahr / Monat / Tag, mit Ortsnamen oder nach Album.",
+            "<strong>Ordnerstruktur</strong>: Jahr / Monat (empfohlen), Jahr / Monat / Tag, mit Ortsnamen, nach Aufnahmeort (Land / Region / Stadt) oder nach Album.",
             "<strong>Übersicht</strong>: Anzahl, Größe, freien Speicher am Ziel und zu überspringende Objekte prüfen, dann auf „Export starten“ tippen."
           ]
         },
@@ -1223,7 +1223,7 @@
           "items": [
             "<strong>Destination</strong> : touchez « Choisir le dossier d’export » et choisissez un dossier, par exemple sur votre SSD.",
             "<strong>Que exporter</strong> : « Tout ce qui n’a pas encore été exporté » (recommandé), « Choisir une période » ou « Choisir des albums ». Vous pouvez aussi choisir « Les deux », « Photos uniquement » ou « Vidéos uniquement ».",
-            "<strong>Organisation des dossiers</strong> : Année / Mois (recommandé), Année / Mois / Jour, avec noms de lieux ou par album.",
+            "<strong>Organisation des dossiers</strong> : Année / Mois (recommandé), Année / Mois / Jour, avec noms de lieux, par lieu (Pays / Région / Ville) ou par album.",
             "<strong>Récapitulatif</strong> : vérifiez le nombre, la taille, l’espace libre dans la destination et les éléments ignorés, puis touchez « Démarrer l’export »."
           ]
         },
@@ -1584,7 +1584,7 @@
           "items": [
             "<strong>내보낼 위치</strong>: ‘내보낼 폴더 선택’에서 SSD 등의 폴더를 고릅니다.",
             "<strong>무엇을 내보낼지</strong>: ‘아직 내보내지 않은 항목 모두’(권장), ‘기간 선택’, ‘앨범 선택’ 중에서 고릅니다. ‘둘 다｜사진만｜동영상만’도 고를 수 있습니다.",
-            "<strong>폴더 나누기</strong>: 연 / 월(권장), 연 / 월 / 일, 촬영 장소의 지명 포함, 앨범별 중에서 고릅니다.",
+            "<strong>폴더 나누기</strong>: 연 / 월(권장), 연 / 월 / 일, 촬영 장소의 지명 포함, 촬영지별(국가 / 시도 / 시군구), 앨범별 중에서 고릅니다.",
             "<strong>검토</strong>: 개수·크기·내보낼 위치의 여유 공간·건너뛸 개수를 확인하고 ‘내보내기 시작’을 누릅니다."
           ]
         },
@@ -1945,7 +1945,7 @@
           "items": [
             "<strong>导出位置</strong>：点按“选择导出文件夹”，选择 SSD 等中的文件夹。",
             "<strong>导出什么</strong>：从“所有尚未导出的项目”（推荐）、“选择期间”、“选择相簿”中选择。也可以选择“两者｜仅照片｜仅视频”。",
-            "<strong>文件夹划分</strong>：年 / 月（推荐）、年 / 月 / 日、加拍摄地点、按相簿。",
+            "<strong>文件夹划分</strong>：年 / 月（推荐）、年 / 月 / 日、加拍摄地点、按拍摄地（国家 / 省 / 市）、按相簿。",
             "<strong>确认</strong>：确认数量、大小、导出位置的可用空间和将跳过的数量，然后点按“开始导出”。"
           ]
         },
@@ -2306,7 +2306,7 @@
           "items": [
             "<strong>匯出位置</strong>：點一下「選擇匯出資料夾」，選擇 SSD 等中的資料夾。",
             "<strong>匯出什麼</strong>：從「所有尚未匯出的項目」（推薦）、「選擇期間」、「選擇相簿」中選擇。也可以選擇「兩者｜僅照片｜僅影片」。",
-            "<strong>資料夾劃分</strong>：年 / 月（推薦）、年 / 月 / 日、加拍攝地點、按相簿。",
+            "<strong>資料夾劃分</strong>：年 / 月（推薦）、年 / 月 / 日、加拍攝地點、依拍攝地（國家 / 省縣 / 市區）、按相簿。",
             "<strong>確認</strong>：確認數量、大小、匯出位置的可用空間和將略過的數量，然後點一下「開始匯出」。"
           ]
         },
