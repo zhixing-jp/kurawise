@@ -19,6 +19,24 @@
         "zh-TW": "將照片和影片依拍攝日期整理到資料夾的 Mac、iPhone、iPad App。在 Mac 上從 iPhone、SD 卡、Android 和「照片」App 匯入，在 iPhone、iPad 上匯出到外接 SSD 或 NAS。",
         "ko": "사진과 동영상을 촬영일별 폴더로 정리하는 Mac·iPhone·iPad 앱. Mac에서는 iPhone·SD 카드·Android·‘사진’ 앱에서 가져오고, iPhone·iPad에서는 외장 SSD·NAS로 내보냅니다."
       }
+    },
+    {
+      "id": "kuracollage",
+      "name": "KuraCollage",
+      "icon": "/kuracollage/img/kuracollage-icon-256.png",
+      "url": {
+        "ja": "/kuracollage/",
+        "en": "/kuracollage/en/",
+        "zh": "/kuracollage/zh-hans/",
+        "zh-TW": "/kuracollage/zh-hant/",
+        "ko": "/kuracollage/en/"
+      },
+      "desc": {
+        "ja": "商品写真から、お店の SNS 投稿・値札 POP・チラシを 3 手で作る iPhone・iPad アプリ。広告なし・透かしなし、画像の処理はすべて端末の中。",
+        "en": "An iPhone and iPad app that turns product photos into shop promo images, price-tag POPs and flyers in 3 steps. No ads, no watermarks, all on device.",
+        "zh": "用商品照片3步做出店铺宣传图、价签海报和传单的 iPhone、iPad App。无广告、无水印，全部在设备内处理。",
+        "zh-TW": "用商品照片3步做出店鋪宣傳圖、價錢牌海報和傳單的 iPhone、iPad App。無廣告、無浮水印，全部在裝置內處理。"
+      }
     }
   ]
 }

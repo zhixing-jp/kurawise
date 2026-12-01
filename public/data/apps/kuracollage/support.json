@@ -1,0 +1,591 @@
+{
+  "_note": "KuraCollage のサポートページ（/kuracollage/）。App Store Connect のサポート URL。",
+  "title_ja": "KuraCollage",
+  "head_title_ja": "KuraCollage サポート｜Kurawise",
+  "description_ja": "商品写真から、お店の SNS 投稿・値札 POP・チラシを 3 手で作る iPhone・iPad アプリ KuraCollage のサポートページ。機能、無料版と Pro、よくある質問、お問い合わせ。",
+  "sections_ja": [
+    {
+      "blocks": [
+        {
+          "t": "intro",
+          "text": "商品写真を選ぶだけで、お店の SNS 投稿・値札 POP・チラシが 3 手で完成する iPhone・iPad アプリです。広告なし・透かしなし・登録不要で、画像の処理はすべて端末の中で行います。"
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "プライバシーポリシー",
+              "href": "privacy/",
+              "text": "情報の取り扱いを見る"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "できること",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>並べ方</strong>：最大 9 枚。並べる・大きく見せる・商品棚・雑誌風・段違い・丸・斜め・フィルム・六角形など",
+            "<strong>デザイン</strong>：見出しのデザイン 14 種類と色の組み合わせ。マイひな形に保存して、写真だけ替えて作れます",
+            "<strong>値札</strong>：価格、元の価格の打ち消し、割引（2割引・8折・% OFF）、写真ごとの値札",
+            "<strong>文字スタンプ</strong>：本日特価・新入荷・半額・买一送一など 39 種類。近づいている行事のものが先頭に出ます",
+            "<strong>背景を消す</strong>：商品だけを切り抜き、白い縁取りや影を付けられます",
+            "<strong>補正</strong>：自動補正とフィルター 9 種類（強さを調整できます）",
+            "<strong>QR コード・お店の情報</strong>：LINE・WeChat・地図などの QR コード、店名・営業時間・ロゴ",
+            "<strong>保存</strong>：「写真」に保存・共有。3:4・1:1・9:16・印刷用 A4/A5、AirPrint で印刷"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "無料版と Pro",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "機能",
+            "無料版",
+            "Pro"
+          ],
+          "rows": [
+            [
+              "並べ方・デザイン・文字スタンプ・値札・QR コード・補正",
+              "○",
+              "○"
+            ],
+            [
+              "写真 1 枚ずつ背景を消す",
+              "○",
+              "○"
+            ],
+            [
+              "保存・共有",
+              "1 か月 10 枚まで",
+              "無制限"
+            ],
+            [
+              "いくつかの大きさを一度に保存",
+              "—",
+              "○"
+            ],
+            [
+              "印刷と印刷用の大きさ（A4・A5）",
+              "—",
+              "○"
+            ],
+            [
+              "すべての写真の背景を一度に消す",
+              "—",
+              "○"
+            ],
+            [
+              "マイひな形",
+              "1 つまで",
+              "いくつでも"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Pro は買い切り（月額料金なし）で、同じ Apple アカウントの iPhone と iPad で使え、ファミリー共有にも対応しています。無料版でも、保存した画像に広告や透かしは入りません。価格は App Store でご確認ください。"
+        }
+      ]
+    },
+    {
+      "heading": "動作環境",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "iOS 17・iPadOS 17 以降の iPhone・iPad",
+            "日本語・英語・中国語（簡体字・繁体字）に対応（設定 › アプリ › KuraCollage › 言語 で変えられます）",
+            "背景を消す機能は、端末の Apple の機能（Vision）を使います"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "よくある質問",
+      "blocks": [
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "写真や作った画像が、どこかに送られることはありますか？",
+              "a": "<p>いいえ。写真の読み込み、背景を消す処理、画像の作成はすべて端末の中で行い、外部のサーバーへは送りません。当方はそのようなサーバーを運用していません。</p>"
+            },
+            {
+              "q": "無料版ではどこまで使えますか？",
+              "a": "<p>並べ方・デザイン・文字スタンプ・値札・QR コード・補正・写真 1 枚ずつの背景を消す、はすべて使えます。保存・共有は 1 か月 10 枚までです。</p>"
+            },
+            {
+              "q": "Pro を買ったのに、新しい iPhone・iPad で Pro になりません。",
+              "a": "<p>設定（ホームの右上の歯車）の「購入を復元」を押してください。購入した Apple アカウントでサインインしている必要があります。</p>"
+            },
+            {
+              "q": "背景がうまく消えません。",
+              "a": "<p>商品と背景の色がはっきり違う写真ほど、きれいに切り抜けます。主役が見つからないときは、その写真はそのまま残ります。</p>"
+            },
+            {
+              "q": "作りかけの作品はどこに保存されますか？",
+              "a": "<p>この端末の中に自動で保存され、ホームの「最近つくったもの」から続きを編集できます。アプリを削除すると作品も消えます。</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "お問い合わせ",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "ご質問・不具合のご報告は <a href=\"mailto:info@kurawise.com\">info@kurawise.com</a> までお送りください（件名に「KuraCollage」と入れていただけると助かります）。"
+        }
+      ]
+    }
+  ],
+  "title_en": "KuraCollage",
+  "head_title_en": "KuraCollage Support | Kurawise",
+  "description_en": "Support for KuraCollage, the iPhone and iPad app that turns product photos into shop promo images, price-tag POPs and flyers in 3 steps. Features, Free and Pro, FAQ and contact.",
+  "sections_en": [
+    {
+      "blocks": [
+        {
+          "t": "intro",
+          "text": "An iPhone and iPad app that turns your product photos into shop promo images, price-tag POPs and flyers in 3 steps. No ads, no watermarks, no sign-up, and all image processing happens on your device."
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Privacy Policy",
+              "href": "privacy/",
+              "text": "How information is handled"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Features",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Layouts</strong>: up to 9 photos. Grids, hero, shelf, magazine, brick, circle, diagonal, film, hexagon and more",
+            "<strong>Designs</strong>: 14 headline designs with color sets. Save My Templates and reuse them with new photos",
+            "<strong>Price tags</strong>: price, crossed-out regular price, discounts (% OFF), tags for each photo",
+            "<strong>Text stamps</strong>: 39 stamps such as Today's Deal, NEW and 50% OFF. Stamps for upcoming holidays appear first",
+            "<strong>Remove background</strong>: cut out just the product and add a white outline or shadow",
+            "<strong>Adjust</strong>: auto enhance and 9 filters with adjustable strength",
+            "<strong>QR codes and shop info</strong>: QR codes for LINE, WeChat, maps and more; shop name, hours and logo",
+            "<strong>Save</strong>: save to Photos or share. 3:4, 1:1, 9:16, A4/A5 for print, and AirPrint"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Free and Pro",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Feature",
+            "Free",
+            "Pro"
+          ],
+          "rows": [
+            [
+              "Layouts, designs, text stamps, price tags, QR codes, adjustments",
+              "✓",
+              "✓"
+            ],
+            [
+              "Remove the background of one photo at a time",
+              "✓",
+              "✓"
+            ],
+            [
+              "Save and share",
+              "Up to 10 a month",
+              "Unlimited"
+            ],
+            [
+              "Save several sizes at once",
+              "—",
+              "✓"
+            ],
+            [
+              "Printing and print sizes (A4, A5)",
+              "—",
+              "✓"
+            ],
+            [
+              "Remove all backgrounds at once",
+              "—",
+              "✓"
+            ],
+            [
+              "My Templates",
+              "1",
+              "Unlimited"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Pro is a one-time purchase (no subscription). It works on your iPhone and iPad with the same Apple Account and supports Family Sharing. Saved images never have ads or watermarks, even in the free version. See the App Store for the price."
+        }
+      ]
+    },
+    {
+      "heading": "Requirements",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "iPhone and iPad with iOS 17 / iPadOS 17 or later",
+            "Japanese, English and Chinese (Simplified and Traditional). Change it in Settings › Apps › KuraCollage › Language",
+            "Background removal uses Apple's on-device Vision framework"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "FAQ",
+      "blocks": [
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "Are my photos or images sent anywhere?",
+              "a": "<p>No. Loading photos, removing backgrounds and making images all happen on your device. Nothing is sent to a server, and we don't run one.</p>"
+            },
+            {
+              "q": "What can I do with the free version?",
+              "a": "<p>All layouts, designs, text stamps, price tags, QR codes, adjustments and removing the background of each photo. You can save or share up to 10 images a month.</p>"
+            },
+            {
+              "q": "I bought Pro, but it isn't active on my new iPhone or iPad.",
+              "a": "<p>Tap \"Restore Purchases\" in Settings (the gear at the top right of the home screen). Make sure you're signed in with the Apple Account you used to buy Pro.</p>"
+            },
+            {
+              "q": "The background isn't removed well.",
+              "a": "<p>Photos where the product and background have clearly different colors work best. If no subject is found, that photo stays as it is.</p>"
+            },
+            {
+              "q": "Where are my projects saved?",
+              "a": "<p>They're saved automatically on this device. Continue editing from \"Recent\" on the home screen. Deleting the app also deletes your projects.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Contact",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Send questions or bug reports to <a href=\"mailto:info@kurawise.com\">info@kurawise.com</a> (please include \"KuraCollage\" in the subject)."
+        }
+      ]
+    }
+  ],
+  "title_zh-hans": "KuraCollage",
+  "head_title_zh-hans": "KuraCollage 支持｜Kurawise",
+  "description_zh-hans": "KuraCollage 支持页面。用商品照片3步做出店铺宣传图、价签海报和传单的 iPhone、iPad App。功能、免费版与 Pro、常见问题和联系方式。",
+  "sections_zh-hans": [
+    {
+      "blocks": [
+        {
+          "t": "intro",
+          "text": "选好商品照片，3步做出店铺社交平台宣传图、价签海报和传单的 iPhone、iPad App。无广告、无水印、无需注册，所有图片处理都在设备内完成。"
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "隐私政策",
+              "href": "privacy/",
+              "text": "查看信息的处理方式"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "主要功能",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>排列方式</strong>：最多9张。并排、大图、货架、杂志风、错位、圆形、斜切、胶片、六边形等",
+            "<strong>设计</strong>：14种标题设计和配色。可保存为我的模板，只换照片就能再用",
+            "<strong>价签</strong>：价格、原价划线、折扣（8折、% OFF）、每张照片单独的价签",
+            "<strong>艺术字</strong>：今日特价、新品到货、半价、买一送一等39种。临近的节日会排在最前",
+            "<strong>去背景</strong>：只抠出商品，可加白色描边和阴影",
+            "<strong>美化</strong>：自动美化和9种滤镜（可调强度）",
+            "<strong>二维码和店铺信息</strong>：微信、LINE、地图等二维码，店名、营业时间、Logo",
+            "<strong>保存</strong>：保存到“照片”或分享。3:4、1:1、9:16、打印用A4/A5，支持 AirPrint 打印"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "免费版与 Pro",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "功能",
+            "免费版",
+            "Pro"
+          ],
+          "rows": [
+            [
+              "排列方式、设计、艺术字、价签、二维码、美化",
+              "○",
+              "○"
+            ],
+            [
+              "逐张去背景",
+              "○",
+              "○"
+            ],
+            [
+              "保存和分享",
+              "每月10张",
+              "无限制"
+            ],
+            [
+              "一次保存多个尺寸",
+              "—",
+              "○"
+            ],
+            [
+              "打印和打印尺寸（A4、A5）",
+              "—",
+              "○"
+            ],
+            [
+              "一次去除所有照片的背景",
+              "—",
+              "○"
+            ],
+            [
+              "我的模板",
+              "1个",
+              "不限"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Pro 为一次买断（没有月费），同一 Apple 账户的 iPhone 和 iPad 都能使用，并支持家人共享。免费版保存的图片同样没有广告和水印。价格请在 App Store 查看。"
+        }
+      ]
+    },
+    {
+      "heading": "运行环境",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "iOS 17、iPadOS 17 或更高版本的 iPhone、iPad",
+            "支持日语、英语、中文（简体、繁体）。可在 设置 › App › KuraCollage › 语言 中更改",
+            "去背景功能使用设备上的 Apple Vision 框架"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "常见问题",
+      "blocks": [
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "照片或做好的图片会被上传吗？",
+              "a": "<p>不会。读取照片、去背景、制作图片都在设备内完成，不会发送到任何服务器。我们也没有运营这样的服务器。</p>"
+            },
+            {
+              "q": "免费版可以用到什么程度？",
+              "a": "<p>排列方式、设计、艺术字、价签、二维码、美化以及逐张去背景都可以使用。保存和分享每月最多10张。</p>"
+            },
+            {
+              "q": "买了 Pro，在新的 iPhone、iPad 上却不是 Pro。",
+              "a": "<p>请在设置（首页右上角的齿轮）中点“恢复购买”。需要登录购买时使用的 Apple 账户。</p>"
+            },
+            {
+              "q": "背景去不干净。",
+              "a": "<p>商品和背景颜色差别越明显，抠图越干净。找不到主体时，该照片会保持原样。</p>"
+            },
+            {
+              "q": "做到一半的作品保存在哪里？",
+              "a": "<p>自动保存在本设备中，可从首页的“最近作品”继续编辑。删除 App 后作品也会被删除。</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "联系我们",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "如有疑问或问题反馈，请发送邮件至 <a href=\"mailto:info@kurawise.com\">info@kurawise.com</a>（标题中写上“KuraCollage”会更方便我们处理）。"
+        }
+      ]
+    }
+  ],
+  "title_zh-hant": "KuraCollage",
+  "head_title_zh-hant": "KuraCollage 支援｜Kurawise",
+  "description_zh-hant": "KuraCollage 支援頁面。用商品照片3步做出店鋪宣傳圖、價錢牌海報和傳單的 iPhone、iPad App。功能、免費版與 Pro、常見問題和聯絡方式。",
+  "sections_zh-hant": [
+    {
+      "blocks": [
+        {
+          "t": "intro",
+          "text": "選好商品照片，3步做出店鋪社群宣傳圖、價錢牌海報和傳單的 iPhone、iPad App。無廣告、無浮水印、免註冊，所有圖片處理都在裝置內完成。"
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "隱私權政策",
+              "href": "privacy/",
+              "text": "查看資訊的處理方式"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "主要功能",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>排列方式</strong>：最多9張。並排、大圖、貨架、雜誌風、錯位、圓形、斜切、膠片、六邊形等",
+            "<strong>設計</strong>：14種標題設計和配色。可儲存為我的範本，只換照片就能再用",
+            "<strong>價錢牌</strong>：價格、原價劃線、折扣（8折、% OFF）、每張照片單獨的價錢牌",
+            "<strong>藝術字</strong>：今日特價、新品到貨、半價、買一送一等39種。臨近的節日會排在最前",
+            "<strong>移除背景</strong>：只去背留下商品，可加白色描邊和陰影",
+            "<strong>美化</strong>：自動美化和9種濾鏡（可調強度）",
+            "<strong>QR碼和店鋪資訊</strong>：LINE、WeChat、地圖等 QR碼，店名、營業時間、Logo",
+            "<strong>儲存</strong>：儲存到「照片」或分享。3:4、1:1、9:16、列印用A4/A5，支援 AirPrint 列印"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "免費版與 Pro",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "功能",
+            "免費版",
+            "Pro"
+          ],
+          "rows": [
+            [
+              "排列方式、設計、藝術字、價錢牌、QR碼、美化",
+              "○",
+              "○"
+            ],
+            [
+              "逐張移除背景",
+              "○",
+              "○"
+            ],
+            [
+              "儲存和分享",
+              "每月10張",
+              "無限制"
+            ],
+            [
+              "一次儲存多個尺寸",
+              "—",
+              "○"
+            ],
+            [
+              "列印和列印尺寸（A4、A5）",
+              "—",
+              "○"
+            ],
+            [
+              "一次移除所有照片的背景",
+              "—",
+              "○"
+            ],
+            [
+              "我的範本",
+              "1個",
+              "不限"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Pro 為一次買斷（沒有月費），同一 Apple 帳號的 iPhone 和 iPad 都能使用，並支援家人共享。免費版儲存的圖片同樣沒有廣告和浮水印。價格請在 App Store 查看。"
+        }
+      ]
+    },
+    {
+      "heading": "系統需求",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "iOS 17、iPadOS 17 或更新版本的 iPhone、iPad",
+            "支援日文、英文、中文（簡體、繁體）。可在 設定 › App › KuraCollage › 語言 中更改",
+            "移除背景功能使用裝置上的 Apple Vision 框架"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "常見問題",
+      "blocks": [
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "照片或做好的圖片會被上傳嗎？",
+              "a": "<p>不會。讀取照片、移除背景、製作圖片都在裝置內完成，不會傳送到任何伺服器。我們也沒有營運這樣的伺服器。</p>"
+            },
+            {
+              "q": "免費版可以用到什麼程度？",
+              "a": "<p>排列方式、設計、藝術字、價錢牌、QR碼、美化以及逐張移除背景都可以使用。儲存和分享每月最多10張。</p>"
+            },
+            {
+              "q": "買了 Pro，在新的 iPhone、iPad 上卻不是 Pro。",
+              "a": "<p>請在設定（首頁右上角的齒輪）中點「恢復購買」。需要登入購買時使用的 Apple 帳號。</p>"
+            },
+            {
+              "q": "背景去不乾淨。",
+              "a": "<p>商品和背景顏色差別越明顯，去背越乾淨。找不到主體時，該照片會保持原樣。</p>"
+            },
+            {
+              "q": "做到一半的作品儲存在哪裡？",
+              "a": "<p>自動儲存在本裝置中，可從首頁的「最近作品」繼續編輯。刪除 App 後作品也會被刪除。</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "聯絡我們",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "如有疑問或問題回報，請寄信至 <a href=\"mailto:info@kurawise.com\">info@kurawise.com</a>（標題中寫上「KuraCollage」會更方便我們處理）。"
+        }
+      ]
+    }
+  ]
+}

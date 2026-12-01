@@ -1,0 +1,80 @@
+---
+// KuraCollage（iPhone・iPad アプリ）の公開ページ（2026-12-01、KuraPhoto のページと同じ作り）。
+//   /kuracollage/            サポート       public/data/apps/kuracollage/support.json
+//   /kuracollage/privacy/    プライバシー    public/data/apps/kuracollage/privacy.json
+//   日本語以外は /kuracollage/<言語>/… 。設定（言語・パンくず）は public/data/apps/kuracollage/index.json。
+// 本文は暮らしの記事と同じ形（sections_<言語> ＝ 見出し＋型つきのブロック）で、CareerBlocks で表示する。
+// URL は App Store Connect に登録したサポート URL・プライバシーポリシー URL と同じなので変えない。
+// 不进站内搜索（不加 data-pagefind-body），不计入内容阅读埋点。
+import Base from '../../layouts/Base.astro';
+import CareerBlocks from '../../components/CareerBlocks.astro';
+import conf from '../../../public/data/apps/kuracollage/index.json';
+import { readFileSync } from 'node:fs';
+
+const DIR = 'public/data/apps/kuracollage/';
+
+export function getStaticPaths() {
+  return conf.pages.flatMap((p) => conf.langs.map((l) => {
+    const parts = (l.folder === 'ja' ? '' : l.folder + '/') + p.path;
+    return { params: { path: parts ? parts.replace(/\/$/, '') : undefined }, props: { folder: l.folder, page: p.key } };
+  }));
+}
+
+const { folder, page } = Astro.props as { folder: string; page: string };
+const BASE_URL = 'https://kurawise.com/kuracollage/';
+const pageInfo = conf.pages.find((p) => p.key === page)!;
+const pagePath = (f: string, key: string) => (f === 'ja' ? '' : f + '/') + conf.pages.find((p) => p.key === key)!.path;
+
+const d = JSON.parse(readFileSync(DIR + pageInfo.file, 'utf-8'));
+const title: string = d[`title_${folder}`];
+const headTitle: string = d[`head_title_${folder}`];
+const desc: string = d[`description_${folder}`];
+const sections: any[] = d[`sections_${folder}`];
+
+const langInfo = conf.langs.find((l) => l.folder === folder)!;
+// hreflang：x-default は英語
+const alternates = [
+  ...conf.langs.map((l) => ({ hreflang: l.htmlLang, href: BASE_URL + pagePath(l.folder, page) })),
+  { hreflang: 'x-default', href: BASE_URL + pagePath('en', page) }
+];
+// 页头的语言菜单：换成 KuraCollage 的4种语言，直接跳到同一页面的对应语言版
+const langOptions = conf.langs.map((l) => ({ label: l.label, href: '/kuracollage/' + pagePath(l.folder, page), active: l.folder === folder }));
+
+const crumbs = (conf.crumbs as Record<string, Record<string, string>>)[folder];
+const homeHref = '/kuracollage/' + pagePath(folder, 'support');
+---
+
+<Base
+  title={headTitle}
+  description={desc}
+  ogImage={conf.ogImage}
+  uiLang={langInfo.siteLang}
+  htmlLang={langInfo.htmlLang}
+  alternates={alternates}
+  langOptions={langOptions}
+  articleCss={true}
+  appsCss={true}
+  skipReadTracking={true}
+  breadcrumbs={page === 'support'
+    ? [{ name: crumbs.apps, url: 'https://kurawise.com/apps/' }, { name: 'KuraCollage' }]
+    : [{ name: crumbs.apps, url: 'https://kurawise.com/apps/' }, { name: 'KuraCollage', url: 'https://kurawise.com' + homeHref }, { name: crumbs[page] }]}
+>
+  <nav class="kp-breadcrumb" aria-label="breadcrumb">
+    <a href="/apps/">{crumbs.apps}</a>
+    <span aria-hidden="true">›</span>
+    {page === 'support'
+      ? <span aria-current="page">KuraCollage</span>
+      : <>
+          <a href={homeHref}>KuraCollage</a>
+          <span aria-hidden="true">›</span>
+          <span aria-current="page">{crumbs[page]}</span>
+        </>}
+  </nav>
+  <main class="career-article-page">
+    <div class="app-head">
+      <img src={conf.icon} alt="" width="56" height="56" />
+      <h1 class="career-article-title">{title}</h1>
+    </div>
+    <CareerBlocks sections={sections} lang={langInfo.siteLang} />
+  </main>
+</Base>

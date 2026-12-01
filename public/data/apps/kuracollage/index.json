@@ -1,0 +1,61 @@
+{
+  "_note": "KuraCollage の公開ページ（/kuracollage/）の設定。本文は support.json・privacy.json。URL は App Store Connect に登録するサポート URL・プライバシーポリシー URL と同じなので変えない。",
+  "icon": "/kuracollage/img/kuracollage-icon-256.png",
+  "ogImage": "https://kurawise.com/kuracollage/img/kuracollage-icon-512.png",
+  "pages": [
+    {
+      "key": "support",
+      "path": "",
+      "file": "support.json"
+    },
+    {
+      "key": "privacy",
+      "path": "privacy/",
+      "file": "privacy.json"
+    }
+  ],
+  "langs": [
+    {
+      "folder": "ja",
+      "htmlLang": "ja",
+      "label": "日本語",
+      "siteLang": "ja"
+    },
+    {
+      "folder": "en",
+      "htmlLang": "en",
+      "label": "English",
+      "siteLang": "en"
+    },
+    {
+      "folder": "zh-hans",
+      "htmlLang": "zh-Hans",
+      "label": "简体中文",
+      "siteLang": "zh"
+    },
+    {
+      "folder": "zh-hant",
+      "htmlLang": "zh-Hant",
+      "label": "繁體中文",
+      "siteLang": "zh-TW"
+    }
+  ],
+  "crumbs": {
+    "ja": {
+      "apps": "アプリ",
+      "privacy": "プライバシーポリシー"
+    },
+    "en": {
+      "apps": "Apps",
+      "privacy": "Privacy Policy"
+    },
+    "zh-hans": {
+      "apps": "应用",
+      "privacy": "隐私政策"
+    },
+    "zh-hant": {
+      "apps": "應用程式",
+      "privacy": "隱私權政策"
+    }
+  }
+}
