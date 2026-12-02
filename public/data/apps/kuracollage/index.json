@@ -28,6 +28,24 @@
       "siteLang": "en"
     },
     {
+      "folder": "de",
+      "htmlLang": "de",
+      "label": "Deutsch",
+      "siteLang": "en"
+    },
+    {
+      "folder": "fr",
+      "htmlLang": "fr",
+      "label": "Français",
+      "siteLang": "en"
+    },
+    {
+      "folder": "ko",
+      "htmlLang": "ko",
+      "label": "한국어",
+      "siteLang": "ko"
+    },
+    {
       "folder": "zh-hans",
       "htmlLang": "zh-Hans",
       "label": "简体中文",
@@ -56,6 +74,18 @@
     "zh-hant": {
       "apps": "應用程式",
       "privacy": "隱私權政策"
+    },
+    "de": {
+      "apps": "Apps",
+      "privacy": "Datenschutzerklärung"
+    },
+    "fr": {
+      "apps": "Apps",
+      "privacy": "Politique de confidentialité"
+    },
+    "ko": {
+      "apps": "앱",
+      "privacy": "개인정보 처리방침"
     }
   }
 }

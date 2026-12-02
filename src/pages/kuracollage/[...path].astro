@@ -37,7 +37,7 @@ const alternates = [
   ...conf.langs.map((l) => ({ hreflang: l.htmlLang, href: BASE_URL + pagePath(l.folder, page) })),
   { hreflang: 'x-default', href: BASE_URL + pagePath('en', page) }
 ];
-// 页头的语言菜单：换成 KuraCollage 的4种语言，直接跳到同一页面的对应语言版
+// 页头的语言菜单：换成 KuraCollage 的7种语言，直接跳到同一页面的对应语言版
 const langOptions = conf.langs.map((l) => ({ label: l.label, href: '/kuracollage/' + pagePath(l.folder, page), active: l.folder === folder }));
 
 const crumbs = (conf.crumbs as Record<string, Record<string, string>>)[folder];

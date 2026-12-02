@@ -423,5 +423,323 @@
         }
       ]
     }
+  ],
+  "title_ko": "개인정보 처리방침",
+  "head_title_ko": "KuraCollage 개인정보 처리방침 | Kurawise",
+  "description_ko": "iPhone·iPad 앱 KuraCollage의 개인정보 처리방침. 사진, 작품, 매장 정보는 기기 안에만 있으며 전송하거나 수집하지 않습니다.",
+  "sections_ko": [
+    {
+      "blocks": [
+        {
+          "t": "note",
+          "text": "KuraCollage(iOS·iPadOS 앱) / 시행일: 2026년 12월 1일"
+        },
+        {
+          "t": "p",
+          "text": "Kurawise(이하 \"당사\")는 iPhone·iPad용 KuraCollage(이하 \"본 앱\") 이용자의 개인정보를 존중하며, 정보를 다음과 같이 다룹니다."
+        }
+      ]
+    },
+    {
+      "heading": "1. 요약",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "본 앱은 <strong>이용자의 개인정보, 사진, 작품, 이용 데이터를 전송하거나 수집하지 않습니다</strong>. 그런 서버도 운영하지 않습니다.",
+            "사진 불러오기, 배경 지우기, 이미지 만들기는 <strong>모두 iPhone·iPad 안에서 이루어집니다</strong>.",
+            "광고, 추적, 제3자 분석 도구를 쓰지 않습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. 본 앱이 다루는 정보와 목적",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "정보",
+            "목적",
+            "저장·전송 위치"
+          ],
+          "rows": [
+            [
+              "이용자가 고른 사진",
+              "작품(홍보 이미지)을 만들기 위해. 시스템의 사진 선택 화면에서 고른 사진만 불러옵니다",
+              "기기 안(앱 전용 저장 공간)에만 있습니다. 전송하지 않습니다"
+            ],
+            [
+              "작품(임시 저장), 마이 템플릿, 오려 낸 모양",
+              "이어서 편집하기 위해",
+              "기기 안에만 있습니다"
+            ],
+            [
+              "매장 정보(이름, 영업시간, 주소, SNS 계정, 로고, 매장 색, QR 코드 내용)",
+              "이미지에 매장 정보와 QR 코드를 넣기 위해. 선택 사항",
+              "기기 안에만 있습니다"
+            ],
+            [
+              "만든 이미지",
+              "이용자가 원할 때 사진 앱에 저장하거나 공유하기 위해",
+              "이용자가 고른 저장·공유 위치. 사진 앱에는 허용한 경우에만 추가합니다"
+            ],
+            [
+              "설정(화질, 안내 표시 여부, 무료 저장 횟수)",
+              "설정을 유지하기 위해",
+              "기기 안에만 있습니다"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. 앱 내 구입",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "KuraCollage Pro의 구입과 복원에는 Apple의 App Store(StoreKit)를 사용합니다. 결제 정보는 Apple이 다루며 당사에 전달되지 않습니다. 본 앱이 외부와 통신하는 것은 구입을 확인할 때뿐입니다."
+        }
+      ]
+    },
+    {
+      "heading": "4. 제3자 제공",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "당사는 이용자의 정보를 수집하지 않으므로 누구에게도 제공하지 않습니다."
+        }
+      ]
+    },
+    {
+      "heading": "5. 문의",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "이메일로 문의하시면, 주소와 내용은 답변과 문제 조사에만 사용합니다. 문의: <a href=\"mailto:info@kurawise.com\">info@kurawise.com</a>"
+        }
+      ]
+    },
+    {
+      "heading": "6. 변경",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "이 방침을 변경하는 경우 이 페이지에 게시합니다."
+        }
+      ]
+    }
+  ],
+  "title_de": "Datenschutzerklärung",
+  "head_title_de": "KuraCollage Datenschutzerklärung | Kurawise",
+  "description_de": "Datenschutzerklärung der iPhone- und iPad-App KuraCollage. Fotos, Designs und Ladeninfos bleiben auf deinem Gerät und werden weder gesendet noch erhoben.",
+  "sections_de": [
+    {
+      "blocks": [
+        {
+          "t": "note",
+          "text": "KuraCollage (App für iOS und iPadOS) / Gültig ab: 1. Dezember 2026"
+        },
+        {
+          "t": "p",
+          "text": "Kurawise („wir“) respektiert die Privatsphäre der Nutzer von KuraCollage („die App“) für iPhone und iPad und behandelt Informationen wie folgt."
+        }
+      ]
+    },
+    {
+      "heading": "1. Zusammenfassung",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Die App <strong>sendet oder erhebt keine personenbezogenen Daten, Fotos, Designs oder Nutzungsdaten</strong>. Wir betreiben keinen solchen Server.",
+            "Fotos laden, Hintergründe entfernen und Bilder erstellen passiert <strong>vollständig auf deinem iPhone oder iPad</strong>.",
+            "Es werden keine Werbung, kein Tracking und keine Analysedienste von Dritten verwendet."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. Welche Informationen die App verwendet und wofür",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Information",
+            "Zweck",
+            "Wo sie gespeichert / wohin sie gesendet wird"
+          ],
+          "rows": [
+            [
+              "Von dir gewählte Fotos",
+              "Zum Erstellen deiner Designs (Werbebilder). Es werden nur Fotos geladen, die du in der Fotoauswahl des Systems wählst",
+              "Nur auf deinem Gerät (im Speicher der App). Wird nie gesendet"
+            ],
+            [
+              "Designs (Entwürfe), eigene Vorlagen und Freistellungsformen",
+              "Damit du weiter bearbeiten kannst",
+              "Nur auf deinem Gerät"
+            ],
+            [
+              "Ladeninfos (Name, Öffnungszeiten, Adresse, Social-Media-Konto, Logo, Ladenfarbe, Inhalt des QR-Codes)",
+              "Um Ladeninfos und QR-Codes in Bilder einzufügen. Freiwillig",
+              "Nur auf deinem Gerät"
+            ],
+            [
+              "Erstellte Bilder",
+              "Zum Sichern in Fotos oder Teilen, wenn du es möchtest",
+              "Dort, wo du sie sicherst oder teilst. In Fotos nur mit deiner Erlaubnis"
+            ],
+            [
+              "Einstellungen (Qualität, angezeigte Tipps, Anzahl kostenloser Sicherungen)",
+              "Um deine Einstellungen zu behalten",
+              "Nur auf deinem Gerät"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. In-App-Kauf",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Kauf und Wiederherstellung von KuraCollage Pro laufen über Apples App Store (StoreKit). Zahlungsdaten werden von Apple verarbeitet und erreichen uns nie. Nur beim Prüfen von Käufen kommuniziert die App mit einem externen Dienst."
+        }
+      ]
+    },
+    {
+      "heading": "4. Weitergabe an Dritte",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Da wir deine Informationen nicht erheben, geben wir sie auch an niemanden weiter."
+        }
+      ]
+    },
+    {
+      "heading": "5. Kontakt",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Wenn du uns eine E-Mail schreibst, verwenden wir deine Adresse und Nachricht nur, um zu antworten und Probleme zu untersuchen. Kontakt: <a href=\"mailto:info@kurawise.com\">info@kurawise.com</a>"
+        }
+      ]
+    },
+    {
+      "heading": "6. Änderungen",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Wenn wir diese Erklärung ändern, veröffentlichen wir die neue Fassung auf dieser Seite."
+        }
+      ]
+    }
+  ],
+  "title_fr": "Politique de confidentialité",
+  "head_title_fr": "Politique de confidentialité de KuraCollage | Kurawise",
+  "description_fr": "Politique de confidentialité de l’app iPhone et iPad KuraCollage. Les photos, créations et infos de la boutique restent sur votre appareil et ne sont ni envoyées ni collectées.",
+  "sections_fr": [
+    {
+      "blocks": [
+        {
+          "t": "note",
+          "text": "KuraCollage (app iOS et iPadOS) / En vigueur : 1er décembre 2026"
+        },
+        {
+          "t": "p",
+          "text": "Kurawise (« nous ») respecte la vie privée des utilisateurs de KuraCollage (« l’app ») pour iPhone et iPad et traite les informations comme suit."
+        }
+      ]
+    },
+    {
+      "heading": "1. Résumé",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "L’app <strong>n’envoie ni ne collecte d’informations personnelles, de photos, de créations ou de données d’utilisation</strong>. Nous n’exploitons aucun serveur de ce type.",
+            "Le chargement des photos, la suppression des arrière-plans et la création des images se font <strong>entièrement sur votre iPhone ou iPad</strong>.",
+            "Aucune publicité, aucun pistage et aucun outil d’analyse tiers ne sont utilisés."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. Informations traitées par l’app et finalités",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Information",
+            "Finalité",
+            "Où elle est stockée / envoyée"
+          ],
+          "rows": [
+            [
+              "Photos que vous choisissez",
+              "Pour réaliser vos créations (visuels promo). Seules les photos choisies dans le sélecteur de photos du système sont chargées",
+              "Uniquement sur votre appareil (stockage propre à l’app). Jamais envoyées"
+            ],
+            [
+              "Créations (brouillons), Mes modèles et formes détourées",
+              "Pour continuer à modifier",
+              "Uniquement sur votre appareil"
+            ],
+            [
+              "Infos de la boutique (nom, horaires, adresse, compte de réseau social, logo, couleur, contenu du code QR)",
+              "Pour ajouter les infos de la boutique et des codes QR aux images. Facultatif",
+              "Uniquement sur votre appareil"
+            ],
+            [
+              "Images créées",
+              "Pour les enregistrer dans Photos ou les partager quand vous le souhaitez",
+              "Là où vous choisissez de les enregistrer ou partager. Ajout à Photos uniquement avec votre autorisation"
+            ],
+            [
+              "Réglages (qualité, conseils affichés, nombre d’enregistrements gratuits)",
+              "Pour conserver vos réglages",
+              "Uniquement sur votre appareil"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. Achat intégré",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "L’achat et la restauration de KuraCollage Pro passent par l’App Store d’Apple (StoreKit). Les informations de paiement sont traitées par Apple et ne nous parviennent jamais. La vérification des achats est le seul moment où l’app communique avec un service externe."
+        }
+      ]
+    },
+    {
+      "heading": "4. Partage avec des tiers",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Comme nous ne collectons pas vos informations, nous ne les partageons avec personne."
+        }
+      ]
+    },
+    {
+      "heading": "5. Contact",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Si vous nous écrivez, nous utilisons votre adresse et votre message uniquement pour répondre et examiner les problèmes. Contact : <a href=\"mailto:info@kurawise.com\">info@kurawise.com</a>"
+        }
+      ]
+    },
+    {
+      "heading": "6. Modifications",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Si nous modifions cette politique, nous publierons la mise à jour sur cette page."
+        }
+      ]
+    }
   ]
 }
