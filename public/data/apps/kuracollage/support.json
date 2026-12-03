@@ -142,7 +142,7 @@
       "blocks": [
         {
           "t": "p",
-          "text": "ご質問・不具合のご報告は <a href=\"mailto:info@kurawise.com\">info@kurawise.com</a> までお送りください（件名に「KuraCollage」と入れていただけると助かります）。"
+          "text": "ご質問・不具合のご報告は <a href=\"mailto:kuracollage@kurawise.com\">kuracollage@kurawise.com</a> までお送りください（件名に「KuraCollage」と入れていただけると助かります）。"
         }
       ]
     }
@@ -289,7 +289,7 @@
       "blocks": [
         {
           "t": "p",
-          "text": "Send questions or bug reports to <a href=\"mailto:info@kurawise.com\">info@kurawise.com</a> (please include \"KuraCollage\" in the subject)."
+          "text": "Send questions or bug reports to <a href=\"mailto:kuracollage@kurawise.com\">kuracollage@kurawise.com</a> (please include \"KuraCollage\" in the subject)."
         }
       ]
     }
@@ -436,7 +436,7 @@
       "blocks": [
         {
           "t": "p",
-          "text": "如有疑问或问题反馈，请发送邮件至 <a href=\"mailto:info@kurawise.com\">info@kurawise.com</a>（标题中写上“KuraCollage”会更方便我们处理）。"
+          "text": "如有疑问或问题反馈，请发送邮件至 <a href=\"mailto:kuracollage@kurawise.com\">kuracollage@kurawise.com</a>（标题中写上“KuraCollage”会更方便我们处理）。"
         }
       ]
     }
@@ -583,7 +583,7 @@
       "blocks": [
         {
           "t": "p",
-          "text": "如有疑問或問題回報，請寄信至 <a href=\"mailto:info@kurawise.com\">info@kurawise.com</a>（標題中寫上「KuraCollage」會更方便我們處理）。"
+          "text": "如有疑問或問題回報，請寄信至 <a href=\"mailto:kuracollage@kurawise.com\">kuracollage@kurawise.com</a>（標題中寫上「KuraCollage」會更方便我們處理）。"
         }
       ]
     }
@@ -730,7 +730,7 @@
       "blocks": [
         {
           "t": "p",
-          "text": "질문이나 버그 신고는 <a href=\"mailto:info@kurawise.com\">info@kurawise.com</a>으로 보내 주세요(제목에 \"KuraCollage\"를 넣어 주세요)."
+          "text": "질문이나 버그 신고는 <a href=\"mailto:kuracollage@kurawise.com\">kuracollage@kurawise.com</a>으로 보내 주세요(제목에 \"KuraCollage\"를 넣어 주세요)."
         }
       ]
     }
@@ -877,7 +877,7 @@
       "blocks": [
         {
           "t": "p",
-          "text": "Fragen oder Fehlermeldungen bitte an <a href=\"mailto:info@kurawise.com\">info@kurawise.com</a> (bitte „KuraCollage“ in den Betreff schreiben)."
+          "text": "Fragen oder Fehlermeldungen bitte an <a href=\"mailto:kuracollage@kurawise.com\">kuracollage@kurawise.com</a> (bitte „KuraCollage“ in den Betreff schreiben)."
         }
       ]
     }
@@ -1024,7 +1024,7 @@
       "blocks": [
         {
           "t": "p",
-          "text": "Envoyez vos questions ou signalements de bugs à <a href=\"mailto:info@kurawise.com\">info@kurawise.com</a> (merci d’indiquer « KuraCollage » dans l’objet)."
+          "text": "Envoyez vos questions ou signalements de bugs à <a href=\"mailto:kuracollage@kurawise.com\">kuracollage@kurawise.com</a> (merci d’indiquer « KuraCollage » dans l’objet)."
         }
       ]
     }
