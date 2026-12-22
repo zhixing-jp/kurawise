@@ -1,0 +1,808 @@
+{
+  "_note": "KuraReceipt のプライバシーポリシー（/kurareceipt/privacy/）。App Store Connect のプライバシーポリシー URL。",
+  "title_ja": "プライバシーポリシー",
+  "head_title_ja": "KuraReceipt プライバシーポリシー｜Kurawise",
+  "description_ja": "iPhone・iPad アプリ KuraReceipt のプライバシーポリシー。レシートの画像・内容・帳簿は端末の中だけで扱い、当方が収集することはありません。",
+  "sections_ja": [
+    {
+      "blocks": [
+        {
+          "t": "note",
+          "text": "KuraReceipt（iOS・iPadOS アプリ）／ 制定日：2026年12月22日"
+        },
+        {
+          "t": "p",
+          "text": "Kurawise（以下「当方」）は、iPhone・iPad 用のアプリ「KuraReceipt」（以下「本アプリ」）の利用者のプライバシーを尊重し、次のとおり取り扱います。"
+        }
+      ]
+    },
+    {
+      "heading": "1. 要約",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "本アプリは、<strong>利用者の個人情報・レシートの画像と内容・利用状況を、当方のサーバーへ送信・収集しません</strong>。当方はそのようなサーバーを運用していません。",
+            "レシートの読み取り、データの保存、ファイルの作成は、<strong>すべて利用者の iPhone・iPad の中だけで行います</strong>。",
+            "アカウントの登録、広告、トラッキング、外部の解析サービスはありません。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. 本アプリが扱う情報と目的",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "情報",
+            "目的",
+            "保存場所・送信先"
+          ],
+          "rows": [
+            [
+              "カメラで撮影したレシート",
+              "レシートを読み取るため。カメラは、利用者が許可した場合に撮影の画面でだけ使います",
+              "利用者の端末の中だけ"
+            ],
+            [
+              "利用者が選んだ写真",
+              "レシートを読み取るため。iOS の写真の選択画面で、利用者が選んだものだけを読み込みます",
+              "利用者の端末の中だけ"
+            ],
+            [
+              "読み取った内容・入力した内容（日付・店名・金額・登録番号・勘定科目・メモ）と帳簿",
+              "確認・修正、集計、書き出しのため",
+              "利用者の端末の中だけ"
+            ],
+            [
+              "書き出したファイル（CSV・Excel・PDF）",
+              "利用者の操作で保存・共有するため",
+              "利用者が選んだ保存先・共有先。共有先での取り扱いは、そのサービスの方針によります"
+            ],
+            [
+              "設定と読み取った日時",
+              "次回も同じ設定で使うため。無料版の枚数を数えるため",
+              "利用者の端末の中だけ"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. 端末のバックアップとデータの削除",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "iPhone・iPad のバックアップ（iCloud またはパソコン）を利用者が有効にしている場合、本アプリのデータもそのバックアップに含まれます。バックアップは Apple の仕組みで行われ、当方が見ることはできません。本アプリを削除すると、端末の中のデータは消えます。"
+        }
+      ]
+    },
+    {
+      "heading": "4. App 内課金",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "KuraReceipt Pro の購入・復元・更新の確認は、Apple の App Store の仕組み（StoreKit）で行います。支払いの情報は Apple が扱い、当方には届きません。本アプリが自分から外部と通信するのは、この購入に関するときだけです。"
+        }
+      ]
+    },
+    {
+      "heading": "5. 第三者への提供",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "当方は利用者の情報を収集しないため、第三者へ提供することもありません。"
+        }
+      ]
+    },
+    {
+      "heading": "6. お問い合わせ",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "お問い合わせのメールを送っていただいた場合、そのメールアドレスと内容を、返信と不具合の調査のためだけに使います。連絡先：<a href=\"mailto:kurareceipt@kurawise.com\">kurareceipt@kurawise.com</a>"
+        }
+      ]
+    },
+    {
+      "heading": "7. 改定",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "本ポリシーを改定する場合は、このページでお知らせします。"
+        }
+      ]
+    }
+  ],
+  "title_en": "Privacy Policy",
+  "head_title_en": "KuraReceipt Privacy Policy｜Kurawise",
+  "description_en": "Privacy policy for KuraReceipt, an iPhone and iPad app. Receipt images, contents and ledgers stay on your device, and we collect nothing.",
+  "sections_en": [
+    {
+      "blocks": [
+        {
+          "t": "note",
+          "text": "KuraReceipt (iOS and iPadOS app) / Effective December 22, 2026"
+        },
+        {
+          "t": "p",
+          "text": "Kurawise (“we”) respects the privacy of people who use the iPhone and iPad app “KuraReceipt” (“the app”) and handles information as follows."
+        }
+      ]
+    },
+    {
+      "heading": "1. Summary",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "The app <strong>does not send your personal information, receipt images or contents, or usage to our servers, and we do not collect them</strong>. We do not run such servers.",
+            "Reading receipts, storing data and creating files <strong>all happen only on your iPhone or iPad</strong>.",
+            "There are no accounts, ads, tracking or third-party analytics."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. Information the app uses and why",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Information",
+            "Purpose",
+            "Where it is kept or sent"
+          ],
+          "rows": [
+            [
+              "Receipts you scan with the camera",
+              "To read receipts. The camera is used only on the scanning screen, with your permission",
+              "Only on your device"
+            ],
+            [
+              "Photos you choose",
+              "To read receipts. The app loads only the photos you pick in the iOS photo picker",
+              "Only on your device"
+            ],
+            [
+              "Details read or entered (date, store, amounts, registration number, category, note) and ledgers",
+              "To check, edit, total and export them",
+              "Only on your device"
+            ],
+            [
+              "Exported files (CSV, Excel, PDF)",
+              "To save or share when you choose",
+              "Where you choose to save or share. How they are handled there depends on that service"
+            ],
+            [
+              "Settings and the times of your scans",
+              "To keep your settings and count free scans",
+              "Only on your device"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. Device backups and deleting data",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "If you have turned on backups of your iPhone or iPad (iCloud or a computer), the app’s data is included in them. Backups are made by Apple’s system, and we cannot see them. Deleting the app deletes its data on the device."
+        }
+      ]
+    },
+    {
+      "heading": "4. In-app purchases",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Buying, restoring and renewing KuraReceipt Pro uses Apple’s App Store (StoreKit). Payment information is handled by Apple and never reaches us. These purchases are the only reason the app itself communicates with an outside service."
+        }
+      ]
+    },
+    {
+      "heading": "5. Sharing with third parties",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Since we don’t collect your information, we don’t share it with anyone."
+        }
+      ]
+    },
+    {
+      "heading": "6. Contact",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "If you email us, we use your address and message only to reply and to investigate problems. Contact: <a href=\"mailto:kurareceipt@kurawise.com\">kurareceipt@kurawise.com</a>"
+        }
+      ]
+    },
+    {
+      "heading": "7. Changes",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "If we change this policy, we’ll post the update on this page."
+        }
+      ]
+    }
+  ],
+  "title_de": "Datenschutzerklärung",
+  "head_title_de": "KuraReceipt Datenschutzerklärung｜Kurawise",
+  "description_de": "Datenschutzerklärung für KuraReceipt, eine App für iPhone und iPad. Belegbilder, Inhalte und Kassenbücher bleiben auf Ihrem Gerät, wir erheben nichts.",
+  "sections_de": [
+    {
+      "blocks": [
+        {
+          "t": "note",
+          "text": "KuraReceipt (App für iOS und iPadOS) / Gültig ab 22. Dezember 2026"
+        },
+        {
+          "t": "p",
+          "text": "Kurawise („wir“) achtet die Privatsphäre der Nutzerinnen und Nutzer der App „KuraReceipt“ für iPhone und iPad („die App“) und geht mit Informationen wie folgt um."
+        }
+      ]
+    },
+    {
+      "heading": "1. Zusammenfassung",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Die App <strong>sendet weder persönliche Daten noch Belegbilder, Inhalte oder Nutzungsdaten an unsere Server, und wir erheben sie nicht</strong>. Wir betreiben keine solchen Server.",
+            "Belege lesen, Daten speichern und Dateien erstellen <strong>geschieht ausschließlich auf Ihrem iPhone oder iPad</strong>.",
+            "Es gibt keine Konten, keine Werbung, kein Tracking und keine Analysedienste Dritter."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. Welche Informationen die App nutzt und wozu",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Information",
+            "Zweck",
+            "Speicherort / Empfänger"
+          ],
+          "rows": [
+            [
+              "Mit der Kamera gescannte Belege",
+              "Zum Lesen der Belege. Die Kamera wird nur im Scan-Bildschirm und mit Ihrer Erlaubnis genutzt",
+              "Nur auf Ihrem Gerät"
+            ],
+            [
+              "Von Ihnen gewählte Fotos",
+              "Zum Lesen der Belege. Es werden nur Fotos geladen, die Sie in der iOS-Fotoauswahl wählen",
+              "Nur auf Ihrem Gerät"
+            ],
+            [
+              "Gelesene oder eingegebene Angaben (Datum, Geschäft, Beträge, Registriernummer, Konto, Notiz) und Kassenbücher",
+              "Zum Prüfen, Bearbeiten, Summieren und Exportieren",
+              "Nur auf Ihrem Gerät"
+            ],
+            [
+              "Exportierte Dateien (CSV, Excel, PDF)",
+              "Zum Sichern oder Teilen auf Ihren Wunsch",
+              "Dort, wo Sie sichern oder teilen. Der weitere Umgang richtet sich nach dem jeweiligen Dienst"
+            ],
+            [
+              "Einstellungen und Zeitpunkte der Scans",
+              "Um Einstellungen zu behalten und Gratis-Scans zu zählen",
+              "Nur auf Ihrem Gerät"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. Gerätebackups und Löschen der Daten",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Wenn Sie Backups Ihres iPhone oder iPad aktiviert haben (iCloud oder Computer), sind die Daten der App darin enthalten. Die Backups erstellt das System von Apple, wir können sie nicht einsehen. Wenn Sie die App löschen, werden ihre Daten auf dem Gerät gelöscht."
+        }
+      ]
+    },
+    {
+      "heading": "4. In-App-Käufe",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Kauf, Wiederherstellung und Verlängerung von KuraReceipt Pro laufen über den App Store von Apple (StoreKit). Zahlungsdaten verarbeitet Apple, sie erreichen uns nie. Nur für diese Käufe kommuniziert die App selbst mit einem externen Dienst."
+        }
+      ]
+    },
+    {
+      "heading": "5. Weitergabe an Dritte",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Da wir keine Informationen erheben, geben wir auch keine an Dritte weiter."
+        }
+      ]
+    },
+    {
+      "heading": "6. Kontakt",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Wenn Sie uns eine E-Mail senden, nutzen wir Ihre Adresse und Nachricht nur zum Antworten und zur Fehlersuche. Kontakt: <a href=\"mailto:kurareceipt@kurawise.com\">kurareceipt@kurawise.com</a>"
+        }
+      ]
+    },
+    {
+      "heading": "7. Änderungen",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Änderungen dieser Erklärung veröffentlichen wir auf dieser Seite."
+        }
+      ]
+    }
+  ],
+  "title_fr": "Politique de confidentialité",
+  "head_title_fr": "KuraReceipt Politique de confidentialité｜Kurawise",
+  "description_fr": "Politique de confidentialité de KuraReceipt, une app pour iPhone et iPad. Les images, le contenu et les registres restent sur votre appareil, et nous ne collectons rien.",
+  "sections_fr": [
+    {
+      "blocks": [
+        {
+          "t": "note",
+          "text": "KuraReceipt (app iOS et iPadOS) / En vigueur le 22 décembre 2026"
+        },
+        {
+          "t": "p",
+          "text": "Kurawise (« nous ») respecte la vie privée des utilisateurs de l’app « KuraReceipt » pour iPhone et iPad (« l’app ») et traite les informations comme suit."
+        }
+      ]
+    },
+    {
+      "heading": "1. En bref",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "L’app <strong>n’envoie à nos serveurs ni vos informations personnelles, ni les images ou le contenu de vos reçus, ni vos données d’utilisation, et nous ne les collectons pas</strong>. Nous n’exploitons pas de tels serveurs.",
+            "La lecture des reçus, l’enregistrement des données et la création des fichiers <strong>se font uniquement sur votre iPhone ou iPad</strong>.",
+            "Il n’y a ni compte, ni publicité, ni suivi, ni service d’analyse tiers."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. Informations utilisées par l’app et finalités",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Information",
+            "Finalité",
+            "Lieu de conservation / destinataire"
+          ],
+          "rows": [
+            [
+              "Reçus scannés avec l’appareil photo",
+              "Lire les reçus. L’appareil photo sert uniquement sur l’écran de scan, avec votre autorisation",
+              "Uniquement sur votre appareil"
+            ],
+            [
+              "Photos que vous choisissez",
+              "Lire les reçus. Seules les photos choisies dans le sélecteur d’iOS sont chargées",
+              "Uniquement sur votre appareil"
+            ],
+            [
+              "Informations lues ou saisies (date, commerce, montants, numéro d’enregistrement, catégorie, note) et registres",
+              "Les vérifier, les corriger, les totaliser et les exporter",
+              "Uniquement sur votre appareil"
+            ],
+            [
+              "Fichiers exportés (CSV, Excel, PDF)",
+              "Les enregistrer ou les partager à votre demande",
+              "Là où vous choisissez de les enregistrer ou de les partager. Leur traitement dépend ensuite de ce service"
+            ],
+            [
+              "Réglages et dates des scans",
+              "Conserver vos réglages et compter les scans gratuits",
+              "Uniquement sur votre appareil"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. Sauvegardes de l’appareil et suppression des données",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Si vous avez activé la sauvegarde de votre iPhone ou iPad (iCloud ou ordinateur), les données de l’app y sont incluses. Ces sauvegardes sont gérées par le système d’Apple et nous ne pouvons pas les consulter. Supprimer l’app supprime ses données sur l’appareil."
+        }
+      ]
+    },
+    {
+      "heading": "4. Achats intégrés",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "L’achat, la restauration et le renouvellement de KuraReceipt Pro passent par l’App Store d’Apple (StoreKit). Les informations de paiement sont traitées par Apple et ne nous parviennent jamais. L’app ne communique elle-même avec un service extérieur que pour ces achats."
+        }
+      ]
+    },
+    {
+      "heading": "5. Partage avec des tiers",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Comme nous ne collectons pas vos informations, nous ne les partageons avec personne."
+        }
+      ]
+    },
+    {
+      "heading": "6. Contact",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Si vous nous écrivez, nous utilisons votre adresse et votre message uniquement pour vous répondre et étudier les problèmes. Contact : <a href=\"mailto:kurareceipt@kurawise.com\">kurareceipt@kurawise.com</a>"
+        }
+      ]
+    },
+    {
+      "heading": "7. Modifications",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Toute modification de cette politique sera publiée sur cette page."
+        }
+      ]
+    }
+  ],
+  "title_ko": "개인정보 처리방침",
+  "head_title_ko": "KuraReceipt 개인정보 처리방침｜Kurawise",
+  "description_ko": "iPhone·iPad 앱 KuraReceipt의 개인정보 처리방침. 영수증 이미지·내용·장부는 기기 안에서만 다루며 수집하지 않습니다.",
+  "sections_ko": [
+    {
+      "blocks": [
+        {
+          "t": "note",
+          "text": "KuraReceipt(iOS·iPadOS 앱) / 제정일: 2026년 12월 22일"
+        },
+        {
+          "t": "p",
+          "text": "Kurawise(이하 ‘당사’)는 iPhone·iPad용 앱 ‘KuraReceipt’(이하 ‘본 앱’) 이용자의 개인정보를 존중하며 다음과 같이 다룹니다."
+        }
+      ]
+    },
+    {
+      "heading": "1. 요약",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "본 앱은 <strong>이용자의 개인정보, 영수증 이미지와 내용, 이용 상황을 당사 서버로 전송하거나 수집하지 않습니다</strong>. 당사는 그러한 서버를 운영하지 않습니다.",
+            "영수증 인식, 데이터 저장, 파일 생성은 <strong>모두 이용자의 iPhone·iPad 안에서만 이루어집니다</strong>.",
+            "계정 등록, 광고, 추적, 외부 분석 서비스는 없습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. 본 앱이 다루는 정보와 목적",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "정보",
+            "목적",
+            "저장 위치·전송 대상"
+          ],
+          "rows": [
+            [
+              "카메라로 촬영한 영수증",
+              "영수증을 인식하기 위해. 카메라는 이용자가 허용한 경우 촬영 화면에서만 사용합니다",
+              "이용자의 기기 안에만"
+            ],
+            [
+              "이용자가 선택한 사진",
+              "영수증을 인식하기 위해. iOS 사진 선택 화면에서 이용자가 고른 것만 불러옵니다",
+              "이용자의 기기 안에만"
+            ],
+            [
+              "인식하거나 입력한 내용(날짜·상호·금액·등록번호·계정과목·메모)과 장부",
+              "확인·수정, 집계, 내보내기를 위해",
+              "이용자의 기기 안에만"
+            ],
+            [
+              "내보낸 파일(CSV·Excel·PDF)",
+              "이용자의 조작으로 저장·공유하기 위해",
+              "이용자가 선택한 저장·공유 위치. 그 후의 취급은 해당 서비스의 방침에 따릅니다"
+            ],
+            [
+              "설정과 인식한 일시",
+              "다음에도 같은 설정을 쓰고 무료 사용량을 세기 위해",
+              "이용자의 기기 안에만"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. 기기 백업과 데이터 삭제",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "이용자가 iPhone·iPad 백업(iCloud 또는 컴퓨터)을 켜 둔 경우 본 앱의 데이터도 백업에 포함됩니다. 백업은 Apple의 시스템으로 이루어지며 당사는 볼 수 없습니다. 본 앱을 삭제하면 기기 안의 데이터가 삭제됩니다."
+        }
+      ]
+    },
+    {
+      "heading": "4. 앱 내 구입",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "KuraReceipt Pro의 구입·복원·갱신 확인은 Apple의 App Store(StoreKit)를 통해 이루어집니다. 결제 정보는 Apple이 처리하며 당사에 전달되지 않습니다. 본 앱이 스스로 외부와 통신하는 것은 이 구입과 관련된 경우뿐입니다."
+        }
+      ]
+    },
+    {
+      "heading": "5. 제3자 제공",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "당사는 이용자의 정보를 수집하지 않으므로 제3자에게 제공하지도 않습니다."
+        }
+      ]
+    },
+    {
+      "heading": "6. 문의",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "문의 메일을 보내 주신 경우, 메일 주소와 내용은 답변과 문제 조사에만 사용합니다. 연락처: <a href=\"mailto:kurareceipt@kurawise.com\">kurareceipt@kurawise.com</a>"
+        }
+      ]
+    },
+    {
+      "heading": "7. 개정",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "본 방침을 개정하는 경우 이 페이지에서 알려 드립니다."
+        }
+      ]
+    }
+  ],
+  "title_zh-hans": "隐私政策",
+  "head_title_zh-hans": "KuraReceipt 隐私政策｜Kurawise",
+  "description_zh-hans": "iPhone、iPad App KuraReceipt 的隐私政策。小票的图片、内容和账本只在设备内处理，我们不会收集。",
+  "sections_zh-hans": [
+    {
+      "blocks": [
+        {
+          "t": "note",
+          "text": "KuraReceipt（iOS、iPadOS App）／ 制定日期：2026年12月22日"
+        },
+        {
+          "t": "p",
+          "text": "Kurawise（以下简称“我们”）尊重 iPhone、iPad App“KuraReceipt”（以下简称“本 App”）用户的隐私，并按以下方式处理信息。"
+        }
+      ]
+    },
+    {
+      "heading": "1. 概要",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "本 App <strong>不会将用户的个人信息、小票的图片和内容、使用情况发送或收集到我们的服务器</strong>。我们也没有运营这样的服务器。",
+            "识别小票、保存数据和制作文件<strong>全部在用户的 iPhone、iPad 内完成</strong>。",
+            "没有账户注册、广告、追踪或第三方分析服务。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. 本 App 处理的信息及目的",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "信息",
+            "目的",
+            "保存位置／发送对象"
+          ],
+          "rows": [
+            [
+              "用相机拍摄的小票",
+              "用于识别小票。仅在用户允许时，在拍摄界面使用相机",
+              "仅在用户设备内"
+            ],
+            [
+              "用户选择的照片",
+              "用于识别小票。只读取用户在系统照片选择器中选择的照片",
+              "仅在用户设备内"
+            ],
+            [
+              "识别或输入的内容（日期、店名、金额、登记编号、会计科目、备注）和账本",
+              "用于确认、修改、统计和导出",
+              "仅在用户设备内"
+            ],
+            [
+              "导出的文件（CSV、Excel、PDF）",
+              "根据用户的操作保存或分享",
+              "用户选择的保存或分享位置。之后的处理以该服务的政策为准"
+            ],
+            [
+              "设置和识别的时间",
+              "以便下次使用相同设置，并统计免费版的张数",
+              "仅在用户设备内"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. 设备备份与数据删除",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "如果用户开启了 iPhone、iPad 的备份（iCloud 或电脑），本 App 的数据也会包含在备份中。备份由 Apple 的系统进行，我们无法查看。删除本 App 后，设备内的数据会被删除。"
+        }
+      ]
+    },
+    {
+      "heading": "4. App 内购买",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "购买、恢复和续订 KuraReceipt Pro 通过 Apple App Store 的机制（StoreKit）进行。支付信息由 Apple 处理，不会发送给我们。本 App 自身仅在与购买有关时与外部通信。"
+        }
+      ]
+    },
+    {
+      "heading": "5. 向第三方提供",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "由于我们不收集用户信息，因此也不会向第三方提供。"
+        }
+      ]
+    },
+    {
+      "heading": "6. 联系我们",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "如果您发送邮件联系我们，我们仅将您的邮箱地址和内容用于回复及调查问题。联系方式：<a href=\"mailto:kurareceipt@kurawise.com\">kurareceipt@kurawise.com</a>"
+        }
+      ]
+    },
+    {
+      "heading": "7. 修订",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "如修订本政策，将在此页面公告。"
+        }
+      ]
+    }
+  ],
+  "title_zh-hant": "隱私權政策",
+  "head_title_zh-hant": "KuraReceipt 隱私權政策｜Kurawise",
+  "description_zh-hant": "iPhone、iPad App KuraReceipt 的隱私權政策。收據的圖片、內容和帳本只在裝置內處理，我們不會收集。",
+  "sections_zh-hant": [
+    {
+      "blocks": [
+        {
+          "t": "note",
+          "text": "KuraReceipt（iOS、iPadOS App）／ 制定日期：2026年12月22日"
+        },
+        {
+          "t": "p",
+          "text": "Kurawise（以下簡稱「我們」）尊重 iPhone、iPad App「KuraReceipt」（以下簡稱「本 App」）使用者的隱私，並依以下方式處理資訊。"
+        }
+      ]
+    },
+    {
+      "heading": "1. 概要",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "本 App <strong>不會將使用者的個人資訊、收據的圖片和內容、使用情況傳送或收集到我們的伺服器</strong>。我們也沒有營運這樣的伺服器。",
+            "辨識收據、儲存資料和製作檔案<strong>全部在使用者的 iPhone、iPad 內完成</strong>。",
+            "沒有帳號註冊、廣告、追蹤或第三方分析服務。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. 本 App 處理的資訊及目的",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "資訊",
+            "目的",
+            "儲存位置／傳送對象"
+          ],
+          "rows": [
+            [
+              "用相機拍攝的收據",
+              "用於辨識收據。僅在使用者允許時，在拍攝畫面使用相機",
+              "僅在使用者裝置內"
+            ],
+            [
+              "使用者選擇的照片",
+              "用於辨識收據。只讀取使用者在系統照片選擇器中選擇的照片",
+              "僅在使用者裝置內"
+            ],
+            [
+              "辨識或輸入的內容（日期、店名、金額、登錄編號、會計科目、備註）和帳本",
+              "用於確認、修改、統計和匯出",
+              "僅在使用者裝置內"
+            ],
+            [
+              "匯出的檔案（CSV、Excel、PDF）",
+              "依使用者的操作儲存或分享",
+              "使用者選擇的儲存或分享位置。之後的處理以該服務的政策為準"
+            ],
+            [
+              "設定和辨識的時間",
+              "以便下次使用相同設定，並統計免費版的張數",
+              "僅在使用者裝置內"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. 裝置備份與資料刪除",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "如果使用者開啟了 iPhone、iPad 的備份（iCloud 或電腦），本 App 的資料也會包含在備份中。備份由 Apple 的系統進行，我們無法查看。刪除本 App 後，裝置內的資料會被刪除。"
+        }
+      ]
+    },
+    {
+      "heading": "4. App 內購買",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "購買、回復和續訂 KuraReceipt Pro 透過 Apple App Store 的機制（StoreKit）進行。付款資訊由 Apple 處理，不會傳送給我們。本 App 本身僅在與購買有關時與外部通訊。"
+        }
+      ]
+    },
+    {
+      "heading": "5. 向第三方提供",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "由於我們不收集使用者資訊，因此也不會向第三方提供。"
+        }
+      ]
+    },
+    {
+      "heading": "6. 聯絡我們",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "如果您寄信聯絡我們，我們僅將您的信箱地址和內容用於回覆及調查問題。聯絡方式：<a href=\"mailto:kurareceipt@kurawise.com\">kurareceipt@kurawise.com</a>"
+        }
+      ]
+    },
+    {
+      "heading": "7. 修訂",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "如修訂本政策，將在此頁面公告。"
+        }
+      ]
+    }
+  ]
+}

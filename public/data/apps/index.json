@@ -37,6 +37,25 @@
         "zh": "用商品照片3步做出店铺宣传图、价签海报和传单的 iPhone、iPad App。无广告、无水印，全部在设备内处理。",
         "zh-TW": "用商品照片3步做出店鋪宣傳圖、價錢牌海報和傳單的 iPhone、iPad App。無廣告、無浮水印，全部在裝置內處理。"
       }
+    },
+    {
+      "id": "kurareceipt",
+      "name": "KuraReceipt",
+      "icon": "/kurareceipt/img/kurareceipt-icon-256.png",
+      "url": {
+        "ja": "/kurareceipt/",
+        "en": "/kurareceipt/en/",
+        "zh": "/kurareceipt/zh-hans/",
+        "zh-TW": "/kurareceipt/zh-hant/",
+        "ko": "/kurareceipt/ko/"
+      },
+      "desc": {
+        "ja": "【近日公開】日本のレシートを撮るだけで、日付・店名・合計・税率の内訳を読み取り、CSV・Excel・PDF に書き出す iPhone・iPad アプリ。登録不要、読み取りはすべて端末の中。",
+        "en": "Coming soon. An iPhone and iPad app that reads Japanese receipts and exports them to CSV, Excel and PDF. No sign-up, all on device.",
+        "zh": "【即将推出】识别日本小票的日期、店名、总金额和税率明细，并导出 CSV、Excel、PDF 的 iPhone、iPad App。无需注册，全部在设备上识别。",
+        "zh-TW": "【即將推出】辨識日本收據的日期、店名、總金額和稅率明細，並匯出 CSV、Excel、PDF 的 iPhone、iPad App。免註冊，全部在裝置上辨識。",
+        "ko": "[출시 예정] 일본 영수증의 날짜·상호·총액·세율 내역을 인식해 CSV·Excel·PDF로 내보내는 iPhone·iPad 앱. 가입 불필요, 인식은 모두 기기 안에서."
+      }
     }
   ]
 }

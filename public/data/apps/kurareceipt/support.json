@@ -1,0 +1,1039 @@
+{
+  "_note": "KuraReceipt のサポートページ（/kurareceipt/）。App Store Connect のサポート URL。",
+  "title_ja": "KuraReceipt",
+  "head_title_ja": "KuraReceipt サポート｜Kurawise",
+  "description_ja": "日本のレシートを撮って、端末の中で読み取り、CSV・Excel・PDF に書き出す iPhone・iPad アプリ KuraReceipt のサポートページ。機能、無料版と Pro、よくある質問、お問い合わせ。",
+  "sections_ja": [
+    {
+      "blocks": [
+        {
+          "t": "intro",
+          "text": "レシートを撮るだけで、日付・店名・合計・税率の内訳を読み取り、確定申告や経費の集計に使えるファイルに書き出す iPhone・iPad アプリです。登録不要で、読み取りはすべて端末の中で行います。"
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "プライバシーポリシー",
+              "href": "privacy/",
+              "text": "情報の取り扱いを見る"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "できること",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>撮影・取り込み</strong>：続けて何枚でも撮影。写真アプリの画像からも追加できます",
+            "<strong>読み取り</strong>：日付・店名・合計・税率 8%／10% の内訳・登録番号（T＋13桁）。勘定科目の候補も出します",
+            "<strong>確認・修正</strong>：画像を拡大・回転しながら修正。読み取りに自信がない項目は「要確認」でお知らせ",
+            "<strong>重複のお知らせ</strong>：同じ日付・金額のレシートがあると知らせます",
+            "<strong>書き出し</strong>：汎用 CSV、会計ソフト用 CSV（freee 会計・マネーフォワード クラウド・やよいの青色申告 オンラインの形式）、Excel、PDF",
+            "<strong>帳簿</strong>：事業用・店舗用など、用途ごとに分けられます"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "無料版と Pro",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "機能",
+            "無料版",
+            "Pro"
+          ],
+          "rows": [
+            [
+              "レシートの読み取り",
+              "1 か月 10 枚まで",
+              "無制限"
+            ],
+            [
+              "確認・修正、重複のお知らせ",
+              "○",
+              "○"
+            ],
+            [
+              "汎用 CSV の書き出し",
+              "○",
+              "○"
+            ],
+            [
+              "会計ソフト用 CSV・Excel",
+              "—",
+              "○"
+            ],
+            [
+              "PDF のまとめて保存（ZIP）",
+              "—",
+              "○"
+            ],
+            [
+              "帳簿",
+              "1 冊",
+              "いくつでも"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Pro は年額（7 日間の無料トライアル付き）・月額・買い切りから選べます。同じ Apple アカウントの iPhone と iPad で使えます。価格は App Store でご確認ください。"
+        }
+      ]
+    },
+    {
+      "heading": "動作環境",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "iOS 17・iPadOS 17 以降の iPhone・iPad",
+            "日本で発行されたレシート・領収書用です。ほかの国のレシートには対応していません",
+            "画面の言語：日本語・英語・ドイツ語・フランス語・韓国語・中国語（簡体字・繁体字）"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "よくある質問",
+      "blocks": [
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "レシートの画像や内容が、どこかに送られることはありますか？",
+              "a": "<p>いいえ。読み取りも保存もすべて端末の中で行い、サーバーへは送りません。書き出したファイルは、ご自身が選んだ場所にだけ保存・共有されます。</p>"
+            },
+            {
+              "q": "うまく読み取れません。",
+              "a": "<p>明るい場所で、レシート全体が入るように、しわを伸ばして撮ってください。色あせた文字や手書きは読み違えることがあります。書き出す前に、確認画面で内容をご確認ください。</p>"
+            },
+            {
+              "q": "登録番号が有効かどうかも確認できますか？",
+              "a": "<p>いいえ。確認するのは形式（T＋13桁）だけです。登録の有無は、国税庁の適格請求書発行事業者公表サイトでご確認ください。</p>"
+            },
+            {
+              "q": "PDF を保存すれば、紙のレシートは捨ててよいですか？",
+              "a": "<p>PDF の書き出しは、探しやすく整理するための補助機能です。タイムスタンプの付与や JIIMA 認証には対応していません。紙の原本の扱いは、税務署または税理士にご確認ください。</p>"
+            },
+            {
+              "q": "サブスクリプションを解約するには？",
+              "a": "<p>iPhone・iPad の「設定」› 自分の名前 ›「サブスクリプション」から解約できます。アプリを削除しただけでは解約されません。買い切りを購入したあとも、年額・月額は自動では止まらないので、解約の手続きをしてください。</p>"
+            },
+            {
+              "q": "Pro を購入したのに、新しい iPhone・iPad で Pro になりません。",
+              "a": "<p>設定（ホームの右上の歯車）の「購入を復元」を押してください。購入した Apple アカウントでサインインしている必要があります。</p>"
+            },
+            {
+              "q": "データはどこに保存されますか？",
+              "a": "<p>この端末の中だけです。端末どうしの同期はありません。アプリを削除すると、レシートと帳簿も消えます。必要なものは、先に書き出しておいてください。</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "お問い合わせ",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "ご質問・不具合のご報告は <a href=\"mailto:kurareceipt@kurawise.com\">kurareceipt@kurawise.com</a> までお送りください。レシートの画像を添付するときは、見せたくない情報を隠してください。"
+        }
+      ]
+    }
+  ],
+  "title_en": "KuraReceipt",
+  "head_title_en": "KuraReceipt Support｜Kurawise",
+  "description_en": "Support page for KuraReceipt, an iPhone and iPad app that reads Japanese receipts on your device and exports CSV, Excel and PDF. Features, Free and Pro, FAQ and contact.",
+  "sections_en": [
+    {
+      "blocks": [
+        {
+          "t": "intro",
+          "text": "An iPhone and iPad app for receipts issued in Japan. Scan a receipt to read its date, store, total and tax breakdown, then export files for your Japanese tax return or bookkeeping. No sign-up, and everything is read on your device."
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Privacy Policy",
+              "href": "privacy/",
+              "text": "How we handle information"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What you can do",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Scan or import</strong>: scan one receipt after another, or add images from Photos",
+            "<strong>Read</strong>: date, store, total, 8%/10% tax breakdown and registration number (T + 13 digits), with a suggested category",
+            "<strong>Check and correct</strong>: zoom and rotate the image while you edit. Uncertain fields are marked “Needs review”",
+            "<strong>Duplicate warning</strong>: tells you when a receipt with the same date and amount exists",
+            "<strong>Export</strong>: standard CSV, CSV in the formats of freee Accounting, Money Forward Cloud and Yayoi Blue Return Online, Excel and PDF",
+            "<strong>Ledgers</strong>: keep your business, shop and other uses apart"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Free and Pro",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Feature",
+            "Free",
+            "Pro"
+          ],
+          "rows": [
+            [
+              "Reading receipts",
+              "Up to 10 a month",
+              "Unlimited"
+            ],
+            [
+              "Checking, editing, duplicate warnings",
+              "○",
+              "○"
+            ],
+            [
+              "Standard CSV export",
+              "○",
+              "○"
+            ],
+            [
+              "CSV for accounting software, Excel",
+              "—",
+              "○"
+            ],
+            [
+              "All receipts as PDF (ZIP)",
+              "—",
+              "○"
+            ],
+            [
+              "Ledgers",
+              "1",
+              "Unlimited"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Choose yearly (with a 7-day free trial), monthly or a one-time lifetime purchase. Pro works on your iPhone and iPad with the same Apple Account. See the App Store for prices."
+        }
+      ]
+    },
+    {
+      "heading": "Requirements",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "iPhone or iPad with iOS 17 / iPadOS 17 or later",
+            "Made for receipts issued in Japan. Receipts from other countries are not supported",
+            "App languages: English, Japanese, German, French, Korean, Chinese (Simplified and Traditional)"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "FAQ",
+      "blocks": [
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "Are my receipt images or contents sent anywhere?",
+              "a": "<p>No. Reading and storage both happen on your device, and nothing is sent to a server. Exported files go only where you choose to save or share them.</p>"
+            },
+            {
+              "q": "Receipts aren’t read correctly.",
+              "a": "<p>Scan in good light, flatten the receipt and keep all of it in the frame. Faded print and handwriting can be misread, so please check the results before exporting.</p>"
+            },
+            {
+              "q": "Does the app check whether a registration number is valid?",
+              "a": "<p>No, only its format (T + 13 digits). To confirm a registration, use the National Tax Agency’s website for qualified invoice issuers in Japan.</p>"
+            },
+            {
+              "q": "Can I throw away paper receipts once I have PDFs?",
+              "a": "<p>PDF export helps you organize receipts. It does not add timestamps and is not JIIMA certified. Please ask your tax office or tax accountant in Japan about paper originals.</p>"
+            },
+            {
+              "q": "How do I cancel a subscription?",
+              "a": "<p>Go to Settings › your name › Subscriptions on your iPhone or iPad. Deleting the app does not cancel it. If you buy the lifetime version, please cancel your yearly or monthly plan too, because it doesn’t stop automatically.</p>"
+            },
+            {
+              "q": "I bought Pro, but my new iPhone or iPad doesn’t have it.",
+              "a": "<p>Tap “Restore Purchases” in Settings (the gear icon at the top right of the home screen). You need to be signed in with the Apple Account you used for the purchase.</p>"
+            },
+            {
+              "q": "Where is my data stored?",
+              "a": "<p>Only on this device. There is no sync between devices. Deleting the app also deletes your receipts and ledgers, so export what you need first.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Contact",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Questions and bug reports: <a href=\"mailto:kurareceipt@kurawise.com\">kurareceipt@kurawise.com</a>. If you attach a receipt image, please hide anything you don’t want us to see."
+        }
+      ]
+    }
+  ],
+  "title_de": "KuraReceipt",
+  "head_title_de": "KuraReceipt Support｜Kurawise",
+  "description_de": "Support-Seite für KuraReceipt, die App für iPhone und iPad, die japanische Belege auf dem Gerät liest und als CSV, Excel und PDF exportiert. Funktionen, Kostenlos und Pro, FAQ und Kontakt.",
+  "sections_de": [
+    {
+      "blocks": [
+        {
+          "t": "intro",
+          "text": "Eine App für iPhone und iPad für Belege, die in Japan ausgestellt wurden. Sie liest Datum, Geschäft, Gesamtbetrag und Steueraufteilung und exportiert Dateien für die japanische Steuererklärung oder Buchhaltung. Ohne Anmeldung, Erkennung nur auf dem Gerät."
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Datenschutzerklärung",
+              "href": "privacy/",
+              "text": "So gehen wir mit Informationen um"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Funktionen",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Scannen oder importieren</strong>: mehrere Belege nacheinander scannen oder Bilder aus Fotos hinzufügen",
+            "<strong>Lesen</strong>: Datum, Geschäft, Gesamtbetrag, Aufteilung 8 %/10 % und Registriernummer (T + 13 Ziffern), mit Kontovorschlag",
+            "<strong>Prüfen und korrigieren</strong>: Bild beim Bearbeiten vergrößern und drehen. Unsichere Angaben sind mit „Zu prüfen“ markiert",
+            "<strong>Duplikatwarnung</strong>: Hinweis, wenn es einen Beleg mit gleichem Datum und Betrag gibt",
+            "<strong>Export</strong>: Standard-CSV, CSV in den Formaten von freee Accounting, Money Forward Cloud und Yayoi Blue Return Online, Excel und PDF",
+            "<strong>Kassenbücher</strong>: Geschäft, Laden und andere Zwecke trennen"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Kostenlos und Pro",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Funktion",
+            "Kostenlos",
+            "Pro"
+          ],
+          "rows": [
+            [
+              "Belege lesen",
+              "Bis zu 10 pro Monat",
+              "Unbegrenzt"
+            ],
+            [
+              "Prüfen, Bearbeiten, Duplikatwarnung",
+              "○",
+              "○"
+            ],
+            [
+              "Export als Standard-CSV",
+              "○",
+              "○"
+            ],
+            [
+              "CSV für Buchhaltungssoftware, Excel",
+              "—",
+              "○"
+            ],
+            [
+              "Alle Belege als PDF (ZIP)",
+              "—",
+              "○"
+            ],
+            [
+              "Kassenbücher",
+              "1",
+              "Beliebig viele"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Pro gibt es jährlich (mit 7 Tagen kostenloser Testphase), monatlich oder als Einmalkauf. Es gilt auf iPhone und iPad mit demselben Apple Account. Die Preise finden Sie im App Store."
+        }
+      ]
+    },
+    {
+      "heading": "Voraussetzungen",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "iPhone oder iPad mit iOS 17 / iPadOS 17 oder neuer",
+            "Für in Japan ausgestellte Belege. Belege aus anderen Ländern werden nicht unterstützt",
+            "Sprachen der App: Deutsch, Englisch, Japanisch, Französisch, Koreanisch, Chinesisch (vereinfacht und traditionell)"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Häufige Fragen",
+      "blocks": [
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "Werden Bilder oder Inhalte meiner Belege irgendwohin gesendet?",
+              "a": "<p>Nein. Erkennung und Speicherung erfolgen auf Ihrem Gerät, nichts wird an einen Server gesendet. Exportierte Dateien landen nur dort, wo Sie sie sichern oder teilen.</p>"
+            },
+            {
+              "q": "Belege werden nicht richtig gelesen.",
+              "a": "<p>Scannen Sie bei gutem Licht, glätten Sie den Beleg und nehmen Sie ihn vollständig auf. Verblasste oder handschriftliche Texte können falsch gelesen werden. Bitte prüfen Sie die Ergebnisse vor dem Export.</p>"
+            },
+            {
+              "q": "Prüft die App, ob eine Registriernummer gültig ist?",
+              "a": "<p>Nein, nur das Format (T + 13 Ziffern). Die Registrierung können Sie auf der Website der japanischen Steuerbehörde für qualifizierte Rechnungsaussteller prüfen.</p>"
+            },
+            {
+              "q": "Kann ich Papierbelege wegwerfen, wenn ich PDFs habe?",
+              "a": "<p>Der PDF-Export hilft beim Ordnen. Es werden keine Zeitstempel vergeben, und es besteht keine JIIMA-Zertifizierung. Fragen Sie dazu bitte Ihr Finanzamt oder Ihre Steuerberatung in Japan.</p>"
+            },
+            {
+              "q": "Wie kündige ich ein Abo?",
+              "a": "<p>Auf dem iPhone oder iPad unter Einstellungen › Ihr Name › Abonnements. Das Löschen der App kündigt das Abo nicht. Kündigen Sie Ihr Abo auch nach dem Einmalkauf, da es nicht automatisch endet.</p>"
+            },
+            {
+              "q": "Ich habe Pro gekauft, aber auf meinem neuen iPhone oder iPad fehlt es.",
+              "a": "<p>Tippen Sie in den Einstellungen (Zahnrad oben rechts auf der Startseite) auf „Käufe wiederherstellen“. Sie müssen mit dem Apple Account angemeldet sein, mit dem Sie gekauft haben.</p>"
+            },
+            {
+              "q": "Wo werden meine Daten gespeichert?",
+              "a": "<p>Nur auf diesem Gerät. Es gibt keine Synchronisierung. Beim Löschen der App werden auch Belege und Kassenbücher gelöscht. Exportieren Sie vorher, was Sie brauchen.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Kontakt",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Fragen und Fehlermeldungen: <a href=\"mailto:kurareceipt@kurawise.com\">kurareceipt@kurawise.com</a>. Wenn Sie ein Belegbild anhängen, verdecken Sie bitte alles, was wir nicht sehen sollen."
+        }
+      ]
+    }
+  ],
+  "title_fr": "KuraReceipt",
+  "head_title_fr": "KuraReceipt Assistance｜Kurawise",
+  "description_fr": "Page d’assistance de KuraReceipt, l’app iPhone et iPad qui lit les reçus japonais sur votre appareil et les exporte en CSV, Excel et PDF. Fonctions, version gratuite et Pro, FAQ et contact.",
+  "sections_fr": [
+    {
+      "blocks": [
+        {
+          "t": "intro",
+          "text": "Une app iPhone et iPad pour les reçus émis au Japon. Elle lit la date, le commerce, le total et la répartition des taxes, puis exporte des fichiers pour votre déclaration fiscale ou votre comptabilité japonaise. Sans inscription, avec une lecture entièrement sur l’appareil."
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Politique de confidentialité",
+              "href": "privacy/",
+              "text": "Comment nous traitons les informations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Fonctions",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>Scanner ou importer</strong> : scannez vos reçus à la suite ou ajoutez des images depuis Photos",
+            "<strong>Lire</strong> : date, commerce, total, répartition 8 %/10 % et numéro d’enregistrement (T + 13 chiffres), avec une catégorie proposée",
+            "<strong>Vérifier et corriger</strong> : agrandissez et pivotez l’image pendant la saisie. Les champs incertains sont signalés « À vérifier »",
+            "<strong>Alerte de doublon</strong> : vous prévient si un reçu avec la même date et le même montant existe",
+            "<strong>Exporter</strong> : CSV standard, CSV aux formats de freee Accounting, Money Forward Cloud et Yayoi Blue Return Online, Excel et PDF",
+            "<strong>Registres</strong> : séparez votre activité, votre boutique et vos autres usages"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Gratuit et Pro",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Fonction",
+            "Gratuit",
+            "Pro"
+          ],
+          "rows": [
+            [
+              "Lecture des reçus",
+              "10 par mois",
+              "Illimitée"
+            ],
+            [
+              "Vérification, correction, alerte de doublon",
+              "○",
+              "○"
+            ],
+            [
+              "Export CSV standard",
+              "○",
+              "○"
+            ],
+            [
+              "CSV comptable, Excel",
+              "—",
+              "○"
+            ],
+            [
+              "Tous les reçus en PDF (ZIP)",
+              "—",
+              "○"
+            ],
+            [
+              "Registres",
+              "1",
+              "Illimités"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Pro est proposé à l’année (avec 7 jours d’essai gratuit), au mois ou en achat unique. Il fonctionne sur iPhone et iPad avec le même compte Apple. Consultez les prix sur l’App Store."
+        }
+      ]
+    },
+    {
+      "heading": "Configuration requise",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "iPhone ou iPad avec iOS 17 / iPadOS 17 ou version ultérieure",
+            "Conçu pour les reçus émis au Japon. Les reçus d’autres pays ne sont pas pris en charge",
+            "Langues de l’app : français, anglais, japonais, allemand, coréen, chinois (simplifié et traditionnel)"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Questions fréquentes",
+      "blocks": [
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "Les images ou le contenu de mes reçus sont-ils envoyés quelque part ?",
+              "a": "<p>Non. La lecture et l’enregistrement se font sur votre appareil et rien n’est envoyé à un serveur. Les fichiers exportés vont uniquement là où vous choisissez de les enregistrer ou de les partager.</p>"
+            },
+            {
+              "q": "Les reçus sont mal lus.",
+              "a": "<p>Scannez avec un bon éclairage, un reçu bien à plat et entièrement visible. Les textes effacés ou manuscrits peuvent être mal lus : vérifiez les résultats avant l’export.</p>"
+            },
+            {
+              "q": "L’app vérifie-t-elle si un numéro d’enregistrement est valide ?",
+              "a": "<p>Non, seulement son format (T + 13 chiffres). Pour confirmer un enregistrement, consultez le site de l’administration fiscale japonaise consacré aux émetteurs de factures qualifiées.</p>"
+            },
+            {
+              "q": "Puis-je jeter les reçus papier une fois les PDF enregistrés ?",
+              "a": "<p>L’export PDF aide à classer vos reçus. Il n’ajoute pas d’horodatage et n’est pas certifié JIIMA. Pour les originaux papier, consultez votre centre des impôts ou votre conseiller fiscal au Japon.</p>"
+            },
+            {
+              "q": "Comment résilier un abonnement ?",
+              "a": "<p>Sur votre iPhone ou iPad, dans Réglages › votre nom › Abonnements. Supprimer l’app ne résilie pas l’abonnement. Après un achat unique, pensez aussi à résilier votre abonnement : il ne s’arrête pas automatiquement.</p>"
+            },
+            {
+              "q": "J’ai acheté Pro, mais il n’apparaît pas sur mon nouvel iPhone ou iPad.",
+              "a": "<p>Touchez « Restaurer les achats » dans les réglages (roue dentée en haut à droite de l’écran d’accueil). Vous devez être connecté avec le compte Apple utilisé pour l’achat.</p>"
+            },
+            {
+              "q": "Où sont enregistrées mes données ?",
+              "a": "<p>Uniquement sur cet appareil. Il n’y a pas de synchronisation. Supprimer l’app supprime aussi vos reçus et vos registres : exportez d’abord ce dont vous avez besoin.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Contact",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Questions et signalements de problèmes : <a href=\"mailto:kurareceipt@kurawise.com\">kurareceipt@kurawise.com</a>. Si vous joignez l’image d’un reçu, masquez ce que vous ne souhaitez pas nous montrer."
+        }
+      ]
+    }
+  ],
+  "title_ko": "KuraReceipt",
+  "head_title_ko": "KuraReceipt 지원｜Kurawise",
+  "description_ko": "일본 영수증을 기기 안에서 인식해 CSV·Excel·PDF로 내보내는 iPhone·iPad 앱 KuraReceipt의 지원 페이지. 기능, 무료 버전과 Pro, 자주 묻는 질문, 문의.",
+  "sections_ko": [
+    {
+      "blocks": [
+        {
+          "t": "intro",
+          "text": "일본에서 발행된 영수증을 위한 iPhone·iPad 앱입니다. 찍기만 하면 날짜·상호·총액·세율 내역을 인식해, 일본의 세금 신고나 경비 정리에 쓸 수 있는 파일로 내보냅니다. 가입이 필요 없고 인식은 모두 기기 안에서 이루어집니다."
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "개인정보 처리방침",
+              "href": "privacy/",
+              "text": "정보를 다루는 방법 보기"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "할 수 있는 일",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>촬영·가져오기</strong>: 여러 장을 연속으로 촬영하거나 사진 앱의 이미지를 추가할 수 있습니다",
+            "<strong>인식</strong>: 날짜·상호·총액·세율 8%/10% 내역·등록번호(T + 13자리). 계정과목 후보도 제안합니다",
+            "<strong>확인·수정</strong>: 이미지를 확대·회전하면서 수정. 확실하지 않은 항목은 ‘확인 필요’로 표시합니다",
+            "<strong>중복 알림</strong>: 날짜와 금액이 같은 영수증이 있으면 알려 줍니다",
+            "<strong>내보내기</strong>: 일반 CSV, 회계 소프트웨어용 CSV(freee 회계·머니포워드 클라우드·야요이 청색신고 온라인 형식), Excel, PDF",
+            "<strong>장부</strong>: 사업용·매장용 등 용도별로 나눌 수 있습니다"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "무료 버전과 Pro",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "기능",
+            "무료",
+            "Pro"
+          ],
+          "rows": [
+            [
+              "영수증 인식",
+              "월 10장까지",
+              "무제한"
+            ],
+            [
+              "확인·수정, 중복 알림",
+              "○",
+              "○"
+            ],
+            [
+              "일반 CSV 내보내기",
+              "○",
+              "○"
+            ],
+            [
+              "회계 소프트웨어용 CSV·Excel",
+              "—",
+              "○"
+            ],
+            [
+              "PDF 한꺼번에 저장(ZIP)",
+              "—",
+              "○"
+            ],
+            [
+              "장부",
+              "1권",
+              "무제한"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Pro는 연간(7일 무료 체험 포함)·월간·평생 이용권 중에서 선택할 수 있습니다. 같은 Apple 계정의 iPhone과 iPad에서 사용할 수 있습니다. 가격은 App Store에서 확인해 주세요."
+        }
+      ]
+    },
+    {
+      "heading": "사용 환경",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "iOS 17·iPadOS 17 이상의 iPhone·iPad",
+            "일본에서 발행된 영수증 전용입니다. 다른 나라의 영수증은 지원하지 않습니다",
+            "앱 언어: 한국어·일본어·영어·독일어·프랑스어·중국어(간체·번체)"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "자주 묻는 질문",
+      "blocks": [
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "영수증 이미지나 내용이 어딘가로 전송되나요?",
+              "a": "<p>아니요. 인식도 저장도 모두 기기 안에서 이루어지며 서버로 보내지 않습니다. 내보낸 파일은 직접 선택한 위치에만 저장·공유됩니다.</p>"
+            },
+            {
+              "q": "제대로 인식되지 않습니다.",
+              "a": "<p>밝은 곳에서 영수증을 펴고 전체가 들어오도록 찍어 주세요. 흐려진 글자나 손글씨는 잘못 인식될 수 있으니 내보내기 전에 내용을 확인해 주세요.</p>"
+            },
+            {
+              "q": "등록번호가 유효한지도 확인하나요?",
+              "a": "<p>아니요. 형식(T + 13자리)만 확인합니다. 등록 여부는 일본 국세청의 적격청구서 발행사업자 공표 사이트에서 확인해 주세요.</p>"
+            },
+            {
+              "q": "PDF로 저장하면 종이 영수증을 버려도 되나요?",
+              "a": "<p>PDF 내보내기는 정리를 돕는 기능입니다. 타임스탬프 부여나 JIIMA 인증은 지원하지 않습니다. 종이 원본은 일본의 세무서나 세무사에게 확인해 주세요.</p>"
+            },
+            {
+              "q": "구독을 해지하려면?",
+              "a": "<p>iPhone·iPad의 ‘설정’ › 사용자 이름 › ‘구독’에서 해지할 수 있습니다. 앱을 삭제해도 해지되지 않습니다. 평생 이용권을 구입한 뒤에도 연간·월간 구독은 자동으로 끝나지 않으므로 직접 해지해 주세요.</p>"
+            },
+            {
+              "q": "Pro를 구입했는데 새 iPhone·iPad에서 Pro가 되지 않습니다.",
+              "a": "<p>설정(홈 오른쪽 위의 톱니바퀴)에서 ‘구입 복원’을 눌러 주세요. 구입한 Apple 계정으로 로그인되어 있어야 합니다.</p>"
+            },
+            {
+              "q": "데이터는 어디에 저장되나요?",
+              "a": "<p>이 기기 안에만 저장됩니다. 기기 간 동기화는 없습니다. 앱을 삭제하면 영수증과 장부도 삭제되므로 필요한 것은 먼저 내보내 주세요.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "문의",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "질문이나 문제 신고는 <a href=\"mailto:kurareceipt@kurawise.com\">kurareceipt@kurawise.com</a> 로 보내 주세요. 영수증 이미지를 첨부할 때는 보이고 싶지 않은 정보를 가려 주세요."
+        }
+      ]
+    }
+  ],
+  "title_zh-hans": "KuraReceipt",
+  "head_title_zh-hans": "KuraReceipt 支持｜Kurawise",
+  "description_zh-hans": "KuraReceipt 支持页面。在设备上识别日本小票，并导出 CSV、Excel、PDF 的 iPhone、iPad App。功能、免费版与 Pro、常见问题和联系方式。",
+  "sections_zh-hans": [
+    {
+      "blocks": [
+        {
+          "t": "intro",
+          "text": "专为在日本开具的小票设计的 iPhone、iPad App。拍照即可识别日期、店名、总金额和税率明细，并导出用于日本报税和经费整理的文件。无需注册，识别全部在设备上完成。"
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "隐私政策",
+              "href": "privacy/",
+              "text": "查看信息的处理方式"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "主要功能",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>拍摄和导入</strong>：可连续拍摄多张，也可从照片中添加",
+            "<strong>识别</strong>：日期、店名、总金额、8%/10% 税率明细、登记编号（T＋13 位），并给出会计科目建议",
+            "<strong>确认和修改</strong>：可一边放大、旋转图片一边修改。没有把握的项目会标为“需确认”",
+            "<strong>重复提醒</strong>：已有日期和金额相同的小票时会提醒",
+            "<strong>导出</strong>：通用 CSV、会计软件用 CSV（freee 会计、Money Forward Cloud、弥生青色申告 Online 的格式）、Excel、PDF",
+            "<strong>账本</strong>：可按业务、店铺等用途分开"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "免费版与 Pro",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "功能",
+            "免费版",
+            "Pro"
+          ],
+          "rows": [
+            [
+              "识别小票",
+              "每月 10 张",
+              "无限制"
+            ],
+            [
+              "确认、修改、重复提醒",
+              "○",
+              "○"
+            ],
+            [
+              "导出通用 CSV",
+              "○",
+              "○"
+            ],
+            [
+              "会计软件用 CSV、Excel",
+              "—",
+              "○"
+            ],
+            [
+              "批量保存 PDF（ZIP）",
+              "—",
+              "○"
+            ],
+            [
+              "账本",
+              "1 本",
+              "不限"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Pro 可选择年度（含 7 天免费试用）、月度或买断。使用同一 Apple 账户的 iPhone 和 iPad 都能使用。价格请在 App Store 查看。"
+        }
+      ]
+    },
+    {
+      "heading": "运行环境",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "iOS 17、iPadOS 17 或更高版本的 iPhone、iPad",
+            "适用于在日本开具的小票和收据，不支持其他国家和地区的小票",
+            "界面语言：简体中文、繁体中文、日语、英语、德语、法语、韩语"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "常见问题",
+      "blocks": [
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "小票的图片或内容会被发送到别处吗？",
+              "a": "<p>不会。识别和保存都在设备上完成，不会发送到服务器。导出的文件只会保存或分享到您自己选择的位置。</p>"
+            },
+            {
+              "q": "识别不准确。",
+              "a": "<p>请在明亮的地方，把小票展平并完整拍入画面。褪色或手写的文字可能识别错误，导出前请在确认界面核对内容。</p>"
+            },
+            {
+              "q": "能确认登记编号是否有效吗？",
+              "a": "<p>不能，只检查格式（T＋13 位）。是否已登记，请在日本国税厅的合格发票开具者公布网站上确认。</p>"
+            },
+            {
+              "q": "保存了 PDF，纸质小票可以扔掉吗？",
+              "a": "<p>PDF 导出是便于整理的辅助功能，不提供时间戳，也未取得 JIIMA 认证。纸质原件的处理请向日本的税务署或税理士确认。</p>"
+            },
+            {
+              "q": "如何取消订阅？",
+              "a": "<p>可在 iPhone、iPad 的“设置”› 您的姓名 ›“订阅”中取消。仅删除 App 不会取消订阅。买断后，年度和月度订阅也不会自动停止，请自行取消。</p>"
+            },
+            {
+              "q": "买了 Pro，在新的 iPhone、iPad 上却不是 Pro。",
+              "a": "<p>请在设置（首页右上角的齿轮）中点“恢复购买”。需要登录购买时使用的 Apple 账户。</p>"
+            },
+            {
+              "q": "数据保存在哪里？",
+              "a": "<p>仅保存在本设备中，设备之间不会同步。删除 App 后，小票和账本也会被删除，请先导出需要的内容。</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "联系我们",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "如有疑问或问题反馈，请发送邮件至 <a href=\"mailto:kurareceipt@kurawise.com\">kurareceipt@kurawise.com</a>。附上小票图片时，请遮住不想让我们看到的信息。"
+        }
+      ]
+    }
+  ],
+  "title_zh-hant": "KuraReceipt",
+  "head_title_zh-hant": "KuraReceipt 支援｜Kurawise",
+  "description_zh-hant": "KuraReceipt 支援頁面。在裝置上辨識日本收據，並匯出 CSV、Excel、PDF 的 iPhone、iPad App。功能、免費版與 Pro、常見問題和聯絡方式。",
+  "sections_zh-hant": [
+    {
+      "blocks": [
+        {
+          "t": "intro",
+          "text": "專為在日本開立的收據設計的 iPhone、iPad App。拍照即可辨識日期、店名、總金額和稅率明細，並匯出用於日本報稅和經費整理的檔案。免註冊，辨識全部在裝置上完成。"
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "隱私權政策",
+              "href": "privacy/",
+              "text": "查看資訊的處理方式"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "主要功能",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "<strong>拍攝和匯入</strong>：可連續拍攝多張，也可從照片中加入",
+            "<strong>辨識</strong>：日期、店名、總金額、8%/10% 稅率明細、登錄編號（T＋13 位），並提供會計科目建議",
+            "<strong>確認和修改</strong>：可一邊放大、旋轉圖片一邊修改。沒有把握的項目會標示「需確認」",
+            "<strong>重複提醒</strong>：已有日期和金額相同的收據時會提醒",
+            "<strong>匯出</strong>：通用 CSV、會計軟體用 CSV（freee 會計、Money Forward Cloud、彌生青色申告 Online 的格式）、Excel、PDF",
+            "<strong>帳本</strong>：可依業務、店鋪等用途分開"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "免費版與 Pro",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "功能",
+            "免費版",
+            "Pro"
+          ],
+          "rows": [
+            [
+              "辨識收據",
+              "每月 10 張",
+              "無限制"
+            ],
+            [
+              "確認、修改、重複提醒",
+              "○",
+              "○"
+            ],
+            [
+              "匯出通用 CSV",
+              "○",
+              "○"
+            ],
+            [
+              "會計軟體用 CSV、Excel",
+              "—",
+              "○"
+            ],
+            [
+              "批次儲存 PDF（ZIP）",
+              "—",
+              "○"
+            ],
+            [
+              "帳本",
+              "1 本",
+              "不限"
+            ]
+          ]
+        },
+        {
+          "t": "note",
+          "text": "Pro 可選擇年度（含 7 天免費試用）、月度或買斷。使用同一 Apple 帳號的 iPhone 和 iPad 都能使用。價格請在 App Store 查看。"
+        }
+      ]
+    },
+    {
+      "heading": "系統需求",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "iOS 17、iPadOS 17 或更新版本的 iPhone、iPad",
+            "適用於在日本開立的收據，不支援其他國家和地區的收據",
+            "介面語言：繁體中文、簡體中文、日文、英文、德文、法文、韓文"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "常見問題",
+      "blocks": [
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "收據的圖片或內容會被傳送到別處嗎？",
+              "a": "<p>不會。辨識和儲存都在裝置上完成，不會傳送到伺服器。匯出的檔案只會儲存或分享到您自己選擇的位置。</p>"
+            },
+            {
+              "q": "辨識不準確。",
+              "a": "<p>請在明亮的地方，把收據攤平並完整拍入畫面。褪色或手寫的文字可能辨識錯誤，匯出前請在確認畫面核對內容。</p>"
+            },
+            {
+              "q": "能確認登錄編號是否有效嗎？",
+              "a": "<p>不能，只檢查格式（T＋13 位）。是否已登錄，請在日本國稅廳的合格發票開立者公布網站上確認。</p>"
+            },
+            {
+              "q": "儲存了 PDF，紙本收據可以丟掉嗎？",
+              "a": "<p>PDF 匯出是方便整理的輔助功能，不提供時間戳記，也未取得 JIIMA 認證。紙本正本的處理請向日本的稅務署或稅理士確認。</p>"
+            },
+            {
+              "q": "如何取消訂閱？",
+              "a": "<p>可在 iPhone、iPad 的「設定」› 您的姓名 ›「訂閱項目」中取消。只刪除 App 不會取消訂閱。買斷後，年度和月度訂閱也不會自動停止，請自行取消。</p>"
+            },
+            {
+              "q": "買了 Pro，在新的 iPhone、iPad 上卻不是 Pro。",
+              "a": "<p>請在設定（首頁右上角的齒輪）中點「回復購買」。需要登入購買時使用的 Apple 帳號。</p>"
+            },
+            {
+              "q": "資料儲存在哪裡？",
+              "a": "<p>僅儲存在本裝置中，裝置之間不會同步。刪除 App 後，收據和帳本也會被刪除，請先匯出需要的內容。</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "聯絡我們",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "如有疑問或問題回報，請寄信至 <a href=\"mailto:kurareceipt@kurawise.com\">kurareceipt@kurawise.com</a>。附上收據圖片時，請遮住不想讓我們看到的資訊。"
+        }
+      ]
+    }
+  ]
+}
