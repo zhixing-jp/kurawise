@@ -1,8 +1,9 @@
 // 特定商取引法に基づく表記（/tokushoho/）。2026-10-25 制定。
-// 対象は医療コーディネートサービス（受診の同行・通訳、電話の代行、書類の説明）だけ。
+// 対象は、医療コーディネートサービス（MEDICAL_BODY、このファイル）と、アプリの有料機能（tokushohoApps.ts、2026-12-26 追加）。
 // 日本語が正本。他の言語は参考訳。料金・支払・キャンセルを変えたときは、
 // public/data/medical/referral.json（同行サービスのページの料金表）と、ここの両方を必ず直す。
 import type { Block } from './aboutCopy';
+import { TOKU_INTRO, TOKU_MEDICAL_HEADING, TOKU_APPS_HEADING, TOKU_APPS } from './tokushohoApps';
 
 type L = 'ja' | 'zh' | 'zh-TW' | 'en' | 'vi' | 'ko';
 const MAIL = '<a href="mailto:info@kurawise.com">info@kurawise.com</a>';
@@ -16,7 +17,7 @@ export const TOKU_TITLES: Record<L, string> = {
   ko: '특정상거래법에 따른 표기'
 };
 
-export const TOKU_BODY: Record<L, Block[]> = {
+const MEDICAL_BODY: Record<L, Block[]> = {
   ja: [
     { t: 'p', text: '医療コーディネートサービス（受診の同行・通訳、電話の代行、書類・検査結果の説明）についての表記です。' },
     { t: 'h2', text: '役務提供者' },
@@ -52,7 +53,7 @@ export const TOKU_BODY: Record<L, Block[]> = {
     { t: 'p', text: '本サービスは、言葉と手続きのサポートです。診断・治療・どの科にかかるかなどの医療上の判断は行いません。急な病気やけがで救急車が必要なときは、まず119に電話してください。' }
   ],
   zh: [
-    { t: 'p', text: '本页说明医疗协调服务（陪同就诊・口译、代打电话、文件・检查结果说明）的相关事项。以日文版为正本，本页为参考译文。' },
+    { t: 'p', text: '关于医疗协调服务（陪同就诊・口译、代打电话、文件・检查结果说明）的标示。' },
     { t: 'h2', text: '服务提供者' },
     { t: 'p', text: 'Kurawise 运营者 智行（个人）。如有需要，姓名、地址、电话会及时告知。' },
     { t: 'h2', text: '联系方式' },
@@ -86,7 +87,7 @@ export const TOKU_BODY: Record<L, Block[]> = {
     { t: 'p', text: '本服务是语言和手续方面的协助，不做诊断、治疗、看哪个科等医疗判断。突发疾病或受伤需要救护车时，请先拨打119。' }
   ],
   'zh-TW': [
-    { t: 'p', text: '本頁說明醫療協調服務（陪同就診・口譯、代打電話、文件・檢查結果說明）的相關事項。以日文版為正本，本頁為參考譯文。' },
+    { t: 'p', text: '關於醫療協調服務（陪同就診・口譯、代打電話、文件・檢查結果說明）的標示。' },
     { t: 'h2', text: '服務提供者' },
     { t: 'p', text: 'Kurawise 營運者 智行（個人）。如有需要，姓名、地址、電話會及時告知。' },
     { t: 'h2', text: '聯絡方式' },
@@ -120,7 +121,7 @@ export const TOKU_BODY: Record<L, Block[]> = {
     { t: 'p', text: '本服務是語言和手續方面的協助，不做診斷、治療、看哪一科等醫療判斷。突發疾病或受傷需要救護車時，請先撥打119。' }
   ],
   en: [
-    { t: 'p', text: 'This page covers the medical coordination service (hospital visits with an interpreter, phone calls on your behalf, explaining documents and test results). The Japanese version is authoritative; this is a reference translation.' },
+    { t: 'p', text: 'This section covers the medical coordination service (hospital visits with an interpreter, phone calls on your behalf, explaining documents and test results).' },
     { t: 'h2', text: 'Service provider' },
     { t: 'p', text: 'Zhixing, operator of Kurawise (individual). Full name, address and phone number will be disclosed without delay upon request.' },
     { t: 'h2', text: 'Contact' },
@@ -154,7 +155,7 @@ export const TOKU_BODY: Record<L, Block[]> = {
     { t: 'p', text: 'This service helps with language and procedures. We do not make medical judgments such as diagnosis, treatment, or which department to visit. If you need an ambulance for a sudden illness or injury, call 119 first.' }
   ],
   vi: [
-    { t: 'p', text: 'Trang này nói về dịch vụ điều phối y tế (đi cùng khám bệnh・phiên dịch, gọi điện thay, giải thích giấy tờ・kết quả xét nghiệm). Bản tiếng Nhật là bản chính; đây là bản dịch tham khảo.' },
+    { t: 'p', text: 'Phần này nói về dịch vụ điều phối y tế (đi cùng khám bệnh・phiên dịch, gọi điện thay, giải thích giấy tờ・kết quả xét nghiệm).' },
     { t: 'h2', text: 'Người cung cấp dịch vụ' },
     { t: 'p', text: 'Zhixing, người vận hành Kurawise (cá nhân). Họ tên, địa chỉ và số điện thoại sẽ được cung cấp ngay khi có yêu cầu.' },
     { t: 'h2', text: 'Liên hệ' },
@@ -188,7 +189,7 @@ export const TOKU_BODY: Record<L, Block[]> = {
     { t: 'p', text: 'Dịch vụ này hỗ trợ về ngôn ngữ và thủ tục. Chúng tôi không đưa ra phán đoán y khoa như chẩn đoán, điều trị hay nên khám khoa nào. Khi cần xe cứu thương vì bệnh đột ngột hoặc chấn thương, hãy gọi 119 trước.' }
   ],
   ko: [
-    { t: 'p', text: '의료 코디네이트 서비스(진료 동행・통역, 전화 대행, 서류・검사 결과 설명)에 관한 표기입니다. 일본어판이 정본이며, 이 페이지는 참고 번역입니다.' },
+    { t: 'p', text: '의료 코디네이트 서비스(진료 동행・통역, 전화 대행, 서류・검사 결과 설명)에 관한 표기입니다.' },
     { t: 'h2', text: '서비스 제공자' },
     { t: 'p', text: 'Kurawise 운영자 즈싱(개인). 성명・주소・전화번호는 요청하시면 지체 없이 공개합니다.' },
     { t: 'h2', text: '연락처' },
@@ -222,3 +223,13 @@ export const TOKU_BODY: Record<L, Block[]> = {
     { t: 'p', text: '본 서비스는 언어와 절차를 돕는 서비스입니다. 진단・치료・어느 과로 갈지 등 의료 판단은 하지 않습니다. 갑작스러운 질병이나 부상으로 구급차가 필요할 때는 먼저 119에 전화하세요.' }
   ]
 };
+
+// 2 つのサービスを 1 ページに並べる（それぞれの項目は、サービスの見出しの下の小見出しにする）
+const sub = (blocks: Block[]): Block[] => blocks.map((b) => (b.t === 'h2' ? { t: 'h3', text: b.text } : b));
+export const TOKU_BODY = Object.fromEntries((Object.keys(MEDICAL_BODY) as L[]).map((l) => [l, [
+  { t: 'p', text: TOKU_INTRO[l] },
+  { t: 'h2', text: TOKU_MEDICAL_HEADING[l], id: 'medical' },
+  ...sub(MEDICAL_BODY[l]),
+  { t: 'h2', text: TOKU_APPS_HEADING[l], id: 'apps' },
+  ...TOKU_APPS[l]
+]])) as Record<L, Block[]>;

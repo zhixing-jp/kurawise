@@ -8,6 +8,7 @@
 // 不进站内搜索（不加 data-pagefind-body），不计入内容阅读埋点。
 import Base from '../../layouts/Base.astro';
 import CareerBlocks from '../../components/CareerBlocks.astro';
+import TokushohoLink from '../../components/TokushohoLink.astro';
 import conf from '../../../public/data/apps/kuracollage/index.json';
 import { readFileSync } from 'node:fs';
 
@@ -76,5 +77,6 @@ const homeHref = '/kuracollage/' + pagePath(folder, 'support');
       <h1 class="career-article-title">{title}</h1>
     </div>
     <CareerBlocks sections={sections} lang={langInfo.siteLang} />
+    {page === 'support' && <TokushohoLink folder={folder} />}
   </main>
 </Base>

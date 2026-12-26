@@ -21,7 +21,8 @@ const sectionHref = (key: string, l: string) =>
 
 function render(blocks: Block[], l: string): string {
   return blocks.map((b) => {
-    if (b.t === 'h2') return `<h2 class="copy-h2">${b.text}</h2>`;
+    if (b.t === 'h2') return `<h2 class="copy-h2"${b.id ? ` id="${b.id}"` : ''}>${b.text}</h2>`;
+    if (b.t === 'h3') return `<h3 class="copy-h3">${b.text}</h3>`;
     if (b.t === 'p') return `<p class="copy-p">${b.text}</p>`;
     if (b.t === 'ul') return `<ul class="copy-ul">${b.items.map((i) => `<li>${i}</li>`).join('')}</ul>`;
     return `<ul class="copy-sections">${b.items.map((i) =>
@@ -41,6 +42,8 @@ for (const l of Object.keys(bodies)) html[l] = render(bodies[l], l);
   .copy-title { font-size: 22px; font-weight: 700; margin-bottom: 20px; }
   .copy-body { font-size: 15px; line-height: 1.9; color: var(--text, #333); }
   .copy-body .copy-h2 { font-size: 17px; font-weight: 700; margin: 28px 0 10px; }
+  .copy-body .copy-h2[id] { scroll-margin-top: 80px; }
+  .copy-body .copy-h3 { font-size: 15px; font-weight: 700; margin: 20px 0 6px; }
   .copy-body .copy-p { margin-bottom: 14px; }
   .copy-body .copy-ul { padding-left: 1.2em; margin-bottom: 14px; }
   .copy-body .copy-ul li { margin-bottom: 6px; }
@@ -59,6 +62,11 @@ for (const l of Object.keys(bodies)) html[l] = render(bodies[l], l);
     document.title = (titles[lang] || titles.ja) + ' | Kurawise';
     if (b) b.innerHTML = html[lang] || html.ja;
   }
-  window.addEventListener('DOMContentLoaded', () => { setTimeout(renderCopyPage, 0); });
+  // 本文を入れ替えると #apps などの位置が消えるので、開いたときだけ合わせ直す
+  window.addEventListener('DOMContentLoaded', () => { setTimeout(() => {
+    renderCopyPage();
+    const target = location.hash && document.getElementById(location.hash.slice(1));
+    if (target) target.scrollIntoView();
+  }, 0); });
   document.addEventListener('langChanged', renderCopyPage);
 </script>

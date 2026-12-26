@@ -1,0 +1,18 @@
+---
+// アプリのサポートページの下に出す「特定商取引法に基づく表記」へのリンク。2026-12-26。
+const { folder } = Astro.props as { folder: string };
+const LABEL: Record<string, string> = {
+  ja: '特定商取引法に基づく表記',
+  en: 'Notation under Japan’s Specified Commercial Transactions Act',
+  de: 'Angaben nach dem japanischen Gesetz über bestimmte Handelsgeschäfte (Englisch)',
+  fr: 'Mentions prévues par la loi japonaise sur certaines transactions commerciales (en anglais)',
+  ko: '특정상거래법에 따른 표기',
+  'zh-hans': '特定商取引法规定的标示',
+  'zh-hant': '特定商取引法規定的標示'
+};
+---
+<p class="app-tokushoho"><a href="/tokushoho/#apps">{LABEL[folder] ?? LABEL.en} ›</a></p>
+<style>
+  .app-tokushoho { margin-top: 32px; font-size: 14px; }
+  .app-tokushoho a { color: var(--accent, #2a6df4); }
+</style>

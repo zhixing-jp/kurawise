@@ -4,7 +4,8 @@
 // ブロックの種類：h2（見出し）／p（段落）／ul（箇条書き。文字列の中の <a> はそのまま使う）／sections（5つのセクションの一覧）
 
 export type Block =
-  | { t: 'h2'; text: string }
+  | { t: 'h2'; text: string; id?: string }
+  | { t: 'h3'; text: string }
   | { t: 'p'; text: string }
   | { t: 'ul'; items: string[] }
   | { t: 'sections'; items: { key: 'rescue' | 'medical' | 'career' | 'kurashi' | 'apps'; text: string }[] };
